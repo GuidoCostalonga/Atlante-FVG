@@ -1,8 +1,32 @@
 {
- "generato": "2026-11-25",
+ "generato": "2026-11-29",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-11-29",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i bandi e gli avvisi della Regione del 29/11/2026",
+   "descrizione": "Bandi: 112 voci (15 con misure contributive), 4 nuove e 5 tolte rispetto a prima.",
+   "interessa": [
+    {
+     "nome": "Bandi e avvisi della Regione",
+     "collegamento": "../bandi/"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Bandi e avvisi della Regione",
+     "misura": "voci",
+     "prima": 113,
+     "dopo": 112,
+     "differenza": -1,
+     "collegamento": "../bandi/"
+    }
+   ],
+   "commit": "10677cc041"
+  },
   {
    "data": "2026-11-25",
    "tipo": "dati",
@@ -25,7 +49,7 @@
      "collegamento": "../bandi/"
     }
    ],
-   "commit": "4f5390197a"
+   "commit": "e18b04f4cd"
   },
   {
    "data": "2026-11-25",
