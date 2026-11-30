@@ -1,28 +1,95 @@
 {
+ "https://asfo.sanita.fvg.it/it/medici/": {
+  "Last-Modified": "Mon, 30 Nov 2026 17:11:27 GMT"
+ },
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_mop_prg_mon_reg06_01_9999": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2024": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2025": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2026": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2024": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2025": {},
+ "https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2026": {},
+ "https://data.open-contracting.org/en/publication/117": {},
+ "https://demo.istat.it/app/?i=POS": {},
+ "https://demo.istat.it/app/?i=POS&a=2019": {},
+ "https://demo.istat.it/app/?i=POS&a=2020": {},
+ "https://demo.istat.it/app/?i=POS&a=2021": {},
+ "https://demo.istat.it/app/?i=POS&a=2022": {},
+ "https://demo.istat.it/app/?i=POS&a=2023": {},
+ "https://demo.istat.it/app/?i=POS&a=2024": {},
+ "https://demo.istat.it/app/?i=POS&a=2025": {},
+ "https://demo.istat.it/app/?i=POS&a=2026": {},
+ "https://geo.agcom.it/reportistica/desi/Survey_Italy_IT_DESI_2026_Data_2025_v2_pub.xlsx": {
+  "Content-Length": "62961",
+  "ETag": "\"ed17887a8f96dc1:0\"",
+  "Last-Modified": "Thu, 05 Feb 2026 11:06:29 GMT"
+ },
  "https://idrogeo.isprambiente.it/app/": {
   "Content-Length": "11423",
-  "Last-Modified": "Mon, 28 Sep 2026 19:22:34 GMT"
+  "Last-Modified": "Mon, 09 Nov 2026 18:11:34 GMT"
  },
+ "https://openbdap.rgs.mef.gov.it/it/FET/analizza": {},
  "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti": {},
  "https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti": {},
+ "https://serviziogc.regione.fvg.it/geoserver/RIS_ENERG/wfs?version=1.0.0&service=wfs&request=GetFeature&typeName=RIS_ENERG:imp_ftv_agriftv&outputFormat=application/json&srsName=EPSG:4326": {},
  "https://usrfvg.regione.fvg.it/export/sites/default/it/home/menu/uffici/Direzione/allegati-direzione/allegati-direzione-2026/ELENCO-scuole-2026-2027.xlsx": {
   "Content-Length": "35713",
   "ETag": "W/\"35713-1790154039000\"",
   "Last-Modified": "Wed, 23 Sep 2026 09:00:39 GMT"
  },
+ "https://www.comune.drenchia.ud.it/media/files/030034/attachment/ALLEGATI_DELIBERA_CC_06.2026_APPROVAZIONE_CONSUNTIVO_2025.zip": {
+  "Content-Length": "3407602",
+  "ETag": "\"6ac76958-33fef2\"",
+  "Last-Modified": "Thu, 08 Oct 2026 09:58:48 GMT"
+ },
  "https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html": {
-  "Last-Modified": "Tue, 06 Oct 2026 20:27:40 GMT"
+  "Last-Modified": "Mon, 30 Nov 2026 17:11:59 GMT"
  },
  "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx": {},
  "https://www.fidal.it/mappa.php?regione=FVG": {},
+ "https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/consumo_di_suolo_estratto_dati_2025_anni_2006_2024.xlsx": {
+  "Content-Length": "1725183",
+  "Last-Modified": "Fri, 24 Oct 2025 05:35:29 GMT"
+ },
+ "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip": {
+  "Content-Length": "10450609",
+  "ETag": "\"69aaa29d-9f76b1\"",
+  "Last-Modified": "Fri, 06 Mar 2026 09:47:09 GMT"
+ },
  "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv": {
   "Content-Length": "1126843",
-  "ETag": "\"65b38a82-1131bb:dtagent10345260810170330MNHI:dtagent10345260810170330MNHI\"",
+  "ETag": "\"65b38a82-1131bb:dtagent10349261020121938M1rm:dtagent10349261020121938M1rm\"",
   "Last-Modified": "Fri, 26 Jan 2024 10:33:36 GMT"
+ },
+ "https://www.protezionecivile.fvg.it/en/associazioni": {},
+ "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA27/allegati/20261008_Strutture_per_registro_Regionale_Ottobre_26.xlsx": {
+  "Content-Length": "66246",
+  "Last-Modified": "Thu, 08 Oct 2026 10:34:28 GMT"
  },
  "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/FOGLIA125/allegati/Tavole_e_grafici_2026.zip": {
   "Content-Length": "19543332",
-  "ETag": "W/\"19543332-1789562303000\"",
-  "Last-Modified": "Wed, 16 Sep 2026 12:38:23 GMT"
- }
+  "ETag": "W/\"19543332-1789981299000\"",
+  "Last-Modified": "Mon, 21 Sep 2026 09:01:39 GMT"
+ },
+ "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ANAGRAFICHE.zip": {
+  "Content-Length": "862260",
+  "ETag": "\"d2834-661338edf3003\"",
+  "Last-Modified": "Thu, 26 Nov 2026 20:12:08 GMT"
+ },
+ "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ENTRATE.2026.zip": {
+  "Content-Length": "36433428",
+  "ETag": "\"22bee14-661338ee5e6c5\"",
+  "Last-Modified": "Thu, 26 Nov 2026 20:12:08 GMT"
+ },
+ "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2025.zip": {
+  "Content-Length": "78276462",
+  "ETag": "\"4aa676e-661338eeb0b2e\"",
+  "Last-Modified": "Thu, 26 Nov 2026 20:12:09 GMT"
+ },
+ "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2026.zip": {
+  "Content-Length": "75640828",
+  "ETag": "\"4822ffc-661338eed7077\"",
+  "Last-Modified": "Thu, 26 Nov 2026 20:12:09 GMT"
+ },
+ "https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm": {}
 }

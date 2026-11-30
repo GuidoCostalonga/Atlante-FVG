@@ -1,7 +1,7 @@
 {
- "aggiornati": "2026-10-01",
+ "aggiornati": "2026-11-15",
  "annoRecenti": 2022,
- "righe": 63817,
+ "righe": 64356,
  "files": [
   "dati/Opere_pubbliche_OpenCUP_0.txt",
   "dati/Opere_pubbliche_OpenCUP_1.txt",
@@ -23,6 +23,6 @@
   "Comuni coinvolti",
   "Data del CUP"
  ],
- "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-10-01, licenza CC BY 4.0",
- "consultazione": "2026-10-06"
+ "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-11-15, licenza CC BY 4.0",
+ "consultazione": "2026-11-30"
 }

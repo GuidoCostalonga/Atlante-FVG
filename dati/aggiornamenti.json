@@ -1,8 +1,52 @@
 {
- "generato": "2026-11-29",
+ "generato": "2026-11-30",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-11-30",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo 4 del 30/11/2026",
+   "descrizione": "Gruppo da aggiornare: 4\nGruppo da aggiornare: 4\nNessun foglio cambiato (9 controllati, uguali alla fonte).\nAutobus: rete aggiornata alla versione 20261101-2330+busone-provisional-20261130: 7944 fermate e 652 percorsi (prima 7944 fermate e 652 percorsi).\nOrari: versione 20261101-2330+busone-provisional-20261130, validi dal 20261101 al 20270228, 652 linee e 46182 corse; 642 file di linea riscritti, 0 tolti, indice aggiornato.\nOpere pubbliche: 55880 progetti, 64356 righe per comune, 33506 attivi; dati OpenCUP aggiornati al 2026-11-15.\nFonti da aggiornare a mano controllate: 40.\n\nFonti con una versione nuova (i fogli indicati vanno aggiornati a mano):\n- Rischio_idrogeologico_ISPRA: https://idrogeo.isprambiente.it/app/ (prima {\"Content-Length\": \"11423\", \"Last-Modified\": \"Mon, 28 Sep 2026 19:22:34 GMT\"}, ora {\"Last-Modified\": \"Mon, 09 Nov 2026 18:11:34 GMT\", \"Content-Length\": \"11423\"})\n- Sport_CONI_2026: https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html (prima {\"Last-Modified\": \"Tue, 06 Oct 2026 20:27:40 GMT\"}, ora {\"Last-Modified\": \"Mon, 30 Nov 2026 17:11:59 GMT\"})\n- Comuni: https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv (prima {\"Content-Length\": \"1126843\", \"ETag\": \"\\\"65b38a82-1131bb:dtagent10345260810170330MNHI:dtagent10345260810170330MNHI\\\"\", \"Last-Modified\": \"Fri, 26 Jan 2024 10:33:36 GMT\"}, ora {\"Last-Modified\": \"Fri, 26 Jan 2024 10:33:36 GMT\", \"ETag\": \"\\\"65b38a82-1131bb:dtagent10349261020121938M1rm:dtagent10349261020121938M1rm\\\"\", \"Content-Length\": \"1126843\"})\n- Traffico_autostradale, C26_01_territorio, C26_02_ambiente, C26_03_trasporti, C26_04_operepubbliche, C26_05_energia, C26_06_agricoltura, C26_07_impreseeinnovazione, C26_08_credito, C26_09_commerciointerno, C26_10_commercioestero, C26_11_lavoro, C26_12_turismo, C26_13_contabilitaeconomic, C26_14_elezioni, C26_15_giustizia, C26_16_saluteprotezionesoc, C26_17_istruzione, C26_18_cultura, C26_19_popolazione, C26_20_comportamentifamigl, C26_21_comunitalinguistich, C26_22_confrontiinternazio, Catalogo_tavole_2026: https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/FOGLIA125/allegati/Tavole_e_grafici_2026.zip (prima {\"Content-Length\": \"19543332\", \"ETag\": \"W/\\\"19543332-1789562303000\\\"\", \"Last-Modified\": \"Wed, 16 Sep 2026 12:38:23 GMT\"}, ora {\"Last-Modified\": \"Mon, 21 Sep 2026 09:01:39 GMT\", \"ETag\": \"W/\\\"19543332-1789981299000\\\"\", \"Content-Length\": \"19543332\"})\n\nFonti che non hanno risposto:\n- PC_ASSOCIAZIONI: https://www.protezionecivile.fvg.it/en/associazioni (risposta <urlopen error timed out>)\n\nFonti che non dichiarano data o versione (non verificabili in automatico):\n- MOP_PROGETTI, MOP_PAGAMENTI, MOP_COSTI, MOP_LOCALIZZAZIONI: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_mop_prg_mon_reg06_01_9999\n- SIOPE_ENTRATE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2024\n- SIOPE_ENTRATE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2025\n- SIOPE_ENTRATE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2026\n- SIOPE_SPESE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2024\n- SIOPE_SPESE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2025\n- SIOPE_SPESE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2026\n- APP_ENTI, APP_PROCEDURE, APP_LOTTI, APP_AGGIUDICAZIONI, APP_FORNITORI, APP_CONTRATTI, APP_TAPPE, APP_ESTRAZIONE: https://data.open-contracting.org/en/publication/117\n- INFANZIA_DATI, INFANZIA_0_2: https://demo.istat.it/app/?i=POS\n- ETA_2019: https://demo.istat.it/app/?i=POS&a=2019\n- ETA_2020: https://demo.istat.it/app/?i=POS&a=2020\n- ETA_2021: https://demo.istat.it/app/?i=POS&a=2021\n- ETA_2022: https://demo.istat.it/app/?i=POS&a=2022\n- ETA_2023: https://demo.istat.it/app/?i=POS&a=2023\n- ETA_2024: https://demo.istat.it/app/?i=POS&a=2024\n- ETA_2025: https://demo.istat.it/app/?i=POS&a=2025\n- ETA_2026: https://demo.istat.it/app/?i=POS&a=2026\n- BD18_S01, BD18_S02, BD18_S03, BD18_S04, BD18_S05, BD18_S06, BD18_S07, BD18_S09, BD18_S10, BD18_S11, BD18_S12, BD18_S13, BD18_S14, BD18_S15, BD18_S16, BD18_S17, BD18_S18, BD18_S19, BD18_S20, BD18_S22, BD18_S23, BD18_S24, BD18_S25, BD18_S26, BD18_S27, BD18_S28, BD18_S29, BD18_S31, BD18_S32, BD18_S33, BD18_S34, BD18_S35, BD18_S36, BD18_S37, BD18_S38, BD18_S39, BD18_S40, BD18_S41, BD18_S42, BD18_S43, BD19_S01, BD19_S03, BD19_S04, BD19_S05, BD19_S06, BD19_S07, BD19_S08, BD19_S09, BD19_S10, BD19_S11, BD19_S12, BD19_S14, BD19_S15, BD19_S16, BD19_S17, BD19_S18, BD19_S19, BD19_S20, BD19_S21, BD19_S22, BD19_S23, BD19_S24, BD19_S25, BD19_S27, BD19_S28, BD19_S29, BD19_S30, BD19_S31, BD19_S32, BD19_S33, BD19_S34, BD19_S36, BD19_S37, BD19_S38, BD19_S39, BD19_S40, BD19_S41, BD19_S42, BD19_S43, BD19_S44, BD19_S45, BD19_S46, BD19_S47, BD19_S48, BD19_S49, BD20_S01, BD20_S03, BD20_S04, BD20_S05, BD20_S06, BD20_S07, BD20_S08, BD20_S09, BD20_S10, BD20_S11, BD20_S12, BD20_S14, BD20_S15, BD20_S16, BD20_S17, BD20_S18, BD20_S19, BD20_S20, BD20_S21, BD20_S22, BD20_S23, BD20_S24, BD20_S25, BD20_S27, BD20_S28, BD20_S29, BD20_S30, BD20_S31, BD20_S32, BD20_S33, BD20_S34, BD20_S36, BD20_S37, BD20_S38, BD20_S39, BD20_S40, BD20_S41, BD20_S42, BD20_S43, BD20_S44, BD20_S45, BD20_S46, BD20_S47, BD20_S48, BD20_S49, BD21_S01, BD21_S03, BD21_S04, BD21_S05, BD21_S06, BD21_S07, BD21_S08, BD21_S09, BD21_S10, BD21_S11, BD21_S12, BD21_S14, BD21_S15, BD21_S16, BD21_S17, BD21_S18, BD21_S19, BD21_S20, BD21_S21, BD21_S22, BD21_S23, BD21_S24, BD21_S25, BD21_S27, BD21_S28, BD21_S29, BD21_S30, BD21_S31, BD21_S32, BD21_S33, BD21_S34, BD21_S36, BD21_S37, BD21_S38, BD21_S39, BD21_S40, BD21_S41, BD21_S42, BD21_S43, BD21_S44, BD21_S45, BD21_S46, BD21_S47, BD21_S48, BD21_S49, BD22_S01, BD22_S03, BD22_S04, BD22_S05, BD22_S06, BD22_S07, BD22_S08, BD22_S09, BD22_S10, BD22_S11, BD22_S12, BD22_S14, BD22_S15, BD22_S16, BD22_S17, BD22_S18, BD22_S19, BD22_S20, BD22_S21, BD22_S22, BD22_S23, BD22_S24, BD22_S25, BD22_S27, BD22_S28, BD22_S29, BD22_S30, BD22_S31, BD22_S32, BD22_S33, BD22_S34, BD22_S36, BD22_S37, BD22_S38, BD22_S39, BD22_S40, BD22_S41, BD22_S42, BD22_S43, BD22_S44, BD22_S45, BD22_S46, BD22_S47, BD22_S48, BD22_S49, BD23_S01, BD23_S03, BD23_S04, BD23_S05, BD23_S06, BD23_S07, BD23_S08, BD23_S09, BD23_S10, BD23_S11, BD23_S12, BD23_S14, BD23_S15, BD23_S16, BD23_S17, BD23_S18, BD23_S19, BD23_S20, BD23_S21, BD23_S22, BD23_S23, BD23_S24, BD23_S25, BD23_S27, BD23_S28, BD23_S29, BD23_S30, BD23_S31, BD23_S32, BD23_S33, BD23_S34, BD23_S36, BD23_S37, BD23_S38, BD23_S39, BD23_S40, BD23_S41, BD23_S42, BD23_S43, BD23_S44, BD23_S45, BD23_S46, BD23_S47, BD23_S48, BD23_S49, BD24_S01, BD24_S03, BD24_S04, BD24_S05, BD24_S06, BD24_S07, BD24_S08, BD24_S09, BD24_S10, BD24_S11, BD24_S12, BD24_S14, BD24_S15, BD24_S16, BD24_S17, BD24_S18, BD24_S19, BD24_S20, BD24_S21, BD24_S22, BD24_S23, BD24_S24, BD24_S25, BD24_S27, BD24_S28, BD24_S29, BD24_S30, BD24_S31, BD24_S32, BD24_S33, BD24_S34, BD24_S36, BD24_S37, BD24_S38, BD24_S39, BD24_S40, BD24_S41, BD24_S42, BD24_S43, BD24_S44, BD24_S45, BD24_S46, BD24_S47, BD24_S48, BD24_S49, BD24_I01, BD24_I03, BD24_I04, BD24_I07, BD25_S01, BD25_S03, BD25_S04, BD25_S05, BD25_S06, BD25_S07, BD25_S08, BD25_S09, BD25_S10, BD25_S11, BD25_S12, BD25_S14, BD25_S15, BD25_S16, BD25_S17, BD25_S18, BD25_S19, BD25_S20, BD25_S21, BD25_S22, BD25_S23, BD25_S24, BD25_S25, BD25_S27, BD25_S28, BD25_S29, BD25_S30, BD25_S31, BD25_S32, BD25_S33, BD25_S34, BD25_S36, BD25_S37, BD25_S38, BD25_S39, BD25_S40, BD25_S41, BD25_S42, BD25_S43, BD25_S44, BD25_S45, BD25_S46, BD25_S47, BD25_S48, BD25_S49, BD25_I01, BD25_I03, BD25_I04, BD25_I07: https://openbdap.rgs.mef.gov.it/it/FET/analizza\n- RUNTS_FVG: https://servizi.lavoro.gov.it/runts/it-it/Lista-enti\n- RUNTS_dettagli_set_2026: https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti\n- ENERGIA_AUE, ENERGIA_COMUNI, ENERGIA_VERTICI: https://serviziogc.regione.fvg.it/geoserver/RIS_ENERG/wfs?version=1.0.0&service=wfs&request=GetFeature&typeName=RIS_ENERG:imp_ftv_agriftv&outputFormat=application/json&srsName=EPSG:4326\n- Consiglio_regionale: https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx\n- Sport_FIDAL: https://www.fidal.it/mappa.php?regione=FVG\n- OMI_COMUNI_FONTE, OMI_ZONE, OMI_QUOTAZIONI, OMI_CONTROLLI: https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Opere pubbliche OpenCUP",
+     "collegamento": "../?pagina=archivio&foglio=Opere_pubbliche_OpenCUP"
+    },
+    {
+     "nome": "Rete degli autobus",
+     "collegamento": "../?pagina=autobus"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Rete degli autobus (GTFS 20261101-2330+busone-provisional-20261130)",
+     "misura": "fermate",
+     "prima": 7944,
+     "dopo": 7944,
+     "differenza": 0,
+     "collegamento": "../?pagina=autobus"
+    },
+    {
+     "cosa": "Rete degli autobus (GTFS 20261101-2330+busone-provisional-20261130)",
+     "misura": "percorsi",
+     "prima": 652,
+     "dopo": 652,
+     "differenza": 0,
+     "collegamento": "../?pagina=autobus"
+    },
+    {
+     "cosa": "Opere pubbliche (OpenCUP)",
+     "misura": "progetti",
+     "prima": null,
+     "dopo": 55880,
+     "differenza": null,
+     "collegamento": "../?pagina=archivio&foglio=Opere_pubbliche_OpenCUP"
+    }
+   ],
+   "commit": "df857269dc"
+  },
   {
    "data": "2026-11-29",
    "tipo": "dati",
@@ -25,7 +69,7 @@
      "collegamento": "../bandi/"
     }
    ],
-   "commit": "10677cc041"
+   "commit": "683674fcca"
   },
   {
    "data": "2026-11-25",
@@ -3962,15 +4006,6 @@
    "consultazione": "2026-10-06",
    "periodo": "anno 2022",
    "fonte": "Ministero dell'interno, Eligendo, open data «camera-2022-Italia-livcomune»"
-  },
-  {
-   "id": "Opere_pubbliche_OpenCUP",
-   "nome": "Opere pubbliche OpenCUP",
-   "ambito": "Governo e settore pubblico",
-   "righe": 63817,
-   "consultazione": "2026-10-06",
-   "periodo": null,
-   "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-10-01, licenza CC BY 4.0"
   },
   {
    "id": "Radon_scuole_ARPA",
@@ -7913,6 +7948,15 @@
    "consultazione": "2026-10-13",
    "periodo": null,
    "fonte": ""
+  },
+  {
+   "id": "Opere_pubbliche_OpenCUP",
+   "nome": "Opere pubbliche OpenCUP",
+   "ambito": "Governo e settore pubblico",
+   "righe": 64356,
+   "consultazione": "2026-11-30",
+   "periodo": null,
+   "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-11-15, licenza CC BY 4.0"
   }
  ]
 }
