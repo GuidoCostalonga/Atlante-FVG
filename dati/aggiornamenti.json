@@ -1,8 +1,32 @@
 {
- "generato": "2026-12-01",
+ "generato": "2026-12-03",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-03",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i finanziamenti regionali del 03/12/2026",
+   "descrizione": "Finanziamenti: 1751 righe lette dal 2026-10-24 al 2026-12-03, 345 nuove; archivio di 44295 righe in 36 mesi, 0 righe con problemi, 0 finestre non scaricate, 0 arretrate recuperate.",
+   "interessa": [
+    {
+     "nome": "Finanziamenti regionali",
+     "collegamento": "../finanziamenti/"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Finanziamenti regionali (Amministrazione trasparente)",
+     "misura": "righe in archivio",
+     "prima": 43950,
+     "dopo": 44295,
+     "differenza": 345,
+     "collegamento": "../finanziamenti/"
+    }
+   ],
+   "commit": "af936b1fd4"
+  },
   {
    "data": "2026-12-01",
    "tipo": "dati",
@@ -25,7 +49,7 @@
      "collegamento": "../bandi/"
     }
    ],
-   "commit": "215090835e"
+   "commit": "d0638f141d"
   },
   {
    "data": "2026-11-30",

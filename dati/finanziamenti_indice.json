@@ -205,10 +205,16 @@
    "atti": 675
   },
   "2026-11": {
-   "righe": 1073,
-   "concesso": 26853231.15,
+   "righe": 1374,
+   "concesso": 29757700.41,
    "erogato": 0,
-   "atti": 585
+   "atti": 718
+  },
+  "2026-12": {
+   "righe": 44,
+   "concesso": 754475.7,
+   "erogato": 0,
+   "atti": 35
   }
  },
  "errori": [
@@ -226,20 +232,20 @@
  "mesiMancanti": [],
  "finestreNonScaricate": [],
  "fonte": "https://amministrazionetrasparente.regione.fvg.it/AmministrazioneTrasparente/ricerca.html",
- "generato": "2026-11-25",
+ "generato": "2026-12-03",
  "ultimaLettura": {
-  "data": "2026-11-25",
-  "da": "2026-10-16",
-  "a": "2026-11-25",
+  "data": "2026-12-03",
+  "da": "2026-10-24",
+  "a": "2026-12-03",
   "esito": "letta",
-  "righeLette": 1675,
-  "righeNuove": 327,
+  "righeLette": 1751,
+  "righeNuove": 345,
   "problemi": []
  },
  "enti": {
   "Comune di Pordenone": {
-   "righe": 2818,
-   "concesso": 75686024.3,
+   "righe": 2841,
+   "concesso": 76346414.05,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -253,15 +259,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 776,
-     "concesso": 21745288.64,
+     "righe": 799,
+     "concesso": 22405678.39,
      "erogato": 0.0
     }
    }
   },
   "Comune di Muggia": {
-   "righe": 1784,
-   "concesso": 10171780.27,
+   "righe": 1795,
+   "concesso": 10224009.24,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -275,8 +281,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 540,
-     "concesso": 4062243.62,
+     "righe": 551,
+     "concesso": 4114472.59,
      "erogato": 0.0
     }
    }
@@ -348,8 +354,8 @@
    }
   },
   "AZIENDA SANITARIA UNIVERSITARIA GIULIANO ISONTINA (ASU GI)": {
-   "righe": 768,
-   "concesso": 29587294.06,
+   "righe": 804,
+   "concesso": 29722622.96,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -363,15 +369,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 224,
-     "concesso": 20314421.6,
+     "righe": 260,
+     "concesso": 20449750.5,
      "erogato": 0.0
     }
    }
   },
   "AZIENDA SANITARIA FRIULI OCCIDENTALE (AS FO)": {
-   "righe": 876,
-   "concesso": 260645909.36,
+   "righe": 883,
+   "concesso": 260749867.48,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -385,15 +391,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 299,
-     "concesso": 40847936.48,
+     "righe": 306,
+     "concesso": 40951894.6,
      "erogato": 0.0
     }
    }
   },
   "Comune di Udine": {
-   "righe": 1794,
-   "concesso": 94988270.19,
+   "righe": 1807,
+   "concesso": 95305738.1,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -407,15 +413,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 603,
-     "concesso": 31139247.33,
+     "righe": 616,
+     "concesso": 31456715.24,
      "erogato": 0.0
     }
    }
   },
   "Comune di Tavagnacco": {
-   "righe": 354,
-   "concesso": 1990275.98,
+   "righe": 358,
+   "concesso": 2233899.84,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -429,15 +435,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 123,
-     "concesso": 551920.44,
+     "righe": 127,
+     "concesso": 795544.3,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI FIUME VENETO": {
-   "righe": 990,
-   "concesso": 1703998.56,
+   "righe": 991,
+   "concesso": 1704412.01,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -451,15 +457,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 308,
-     "concesso": 695220.58,
+     "righe": 309,
+     "concesso": 695634.03,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI AZZANO DECIMO": {
-   "righe": 1771,
-   "concesso": 3243423.44,
+   "righe": 1811,
+   "concesso": 3259880.49,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -473,15 +479,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 598,
-     "concesso": 986838.16,
+     "righe": 638,
+     "concesso": 1003295.21,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI MANIAGO": {
-   "righe": 218,
-   "concesso": 2314273.95,
+   "righe": 221,
+   "concesso": 2346273.95,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -495,15 +501,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 58,
-     "concesso": 575054.53,
+     "righe": 61,
+     "concesso": 607054.53,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI DUINO-AURISINA": {
-   "righe": 468,
-   "concesso": 2088755.12,
+   "righe": 469,
+   "concesso": 2091755.12,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -517,15 +523,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 139,
-     "concesso": 1084237.05,
+     "righe": 140,
+     "concesso": 1087237.05,
      "erogato": 0.0
     }
    }
   },
   "Comune di Rivignano Teor": {
-   "righe": 93,
-   "concesso": 209675.15,
+   "righe": 94,
+   "concesso": 212675.15,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -539,15 +545,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 12,
-     "concesso": 44515.85,
+     "righe": 13,
+     "concesso": 47515.85,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI RONCHI DEI LEGIONARI": {
-   "righe": 519,
-   "concesso": 661692.1,
+   "righe": 535,
+   "concesso": 663691.39,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -561,15 +567,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 444,
-     "concesso": 471629.62,
+     "righe": 460,
+     "concesso": 473628.91,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI MOGGIO UDINESE": {
-   "righe": 103,
-   "concesso": 242778.57,
+   "righe": 104,
+   "concesso": 244051.3,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -583,15 +589,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 32,
-     "concesso": 31329.66,
+     "righe": 33,
+     "concesso": 32602.39,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI LIGNANO SABBIADORO": {
-   "righe": 275,
-   "concesso": 1925259.58,
+   "righe": 276,
+   "concesso": 1929759.58,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -605,8 +611,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 75,
-     "concesso": 555717.67,
+     "righe": 76,
+     "concesso": 560217.67,
      "erogato": 0.0
     }
    }
@@ -634,8 +640,8 @@
    }
   },
   "COMUNE DI ROVEREDO IN PIANO": {
-   "righe": 141,
-   "concesso": 1514175.82,
+   "righe": 145,
+   "concesso": 1518958.71,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -649,15 +655,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 40,
-     "concesso": 418480.67,
+     "righe": 44,
+     "concesso": 423263.56,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI LATISANA": {
-   "righe": 1100,
-   "concesso": 31356717.08,
+   "righe": 1104,
+   "concesso": 31961386.74,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -671,15 +677,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 287,
-     "concesso": 6794677.15,
+     "righe": 291,
+     "concesso": 7399346.81,
      "erogato": 0.0
     }
    }
   },
   "AZIENDA SANITARIA UNIVERSITARIA FRIULI CENTRALE (ASU FC)": {
-   "righe": 500,
-   "concesso": 32727695.99,
+   "righe": 504,
+   "concesso": 32741391.92,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -693,15 +699,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 198,
-     "concesso": 10370886.93,
+     "righe": 202,
+     "concesso": 10384582.86,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI SAN GIORGIO DI NOGARO": {
-   "righe": 192,
-   "concesso": 1283802.56,
+   "righe": 193,
+   "concesso": 1284288.56,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -715,8 +721,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 38,
-     "concesso": 263064.61,
+     "righe": 39,
+     "concesso": 263550.61,
      "erogato": 0.0
     }
    }
@@ -788,8 +794,8 @@
    }
   },
   "Comune di Sacile": {
-   "righe": 1009,
-   "concesso": 11763089.48,
+   "righe": 1010,
+   "concesso": 11898326.72,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -803,8 +809,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 116,
-     "concesso": 1127088.22,
+     "righe": 117,
+     "concesso": 1262325.46,
      "erogato": 0.0
     }
    }
@@ -854,8 +860,8 @@
    }
   },
   "COMUNE DI PRAVISDOMINI": {
-   "righe": 104,
-   "concesso": 324293.35,
+   "righe": 107,
+   "concesso": 360980.96,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -869,15 +875,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 31,
-     "concesso": 107470.95,
+     "righe": 34,
+     "concesso": 144158.56,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI GRADO": {
-   "righe": 479,
-   "concesso": 3704760.82,
+   "righe": 480,
+   "concesso": 3705160.82,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -891,8 +897,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 103,
-     "concesso": 843599.56,
+     "righe": 104,
+     "concesso": 843999.56,
      "erogato": 0.0
     }
    }
@@ -1086,8 +1092,8 @@
    }
   },
   "COMUNE DI CANEVA": {
-   "righe": 269,
-   "concesso": 974027.05,
+   "righe": 271,
+   "concesso": 974372.55,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1101,15 +1107,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 66,
-     "concesso": 304335.2,
+     "righe": 68,
+     "concesso": 304680.7,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI SAN VITO AL TAGLIAMENTO": {
-   "righe": 176,
-   "concesso": 1682041.19,
+   "righe": 177,
+   "concesso": 1697041.19,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1123,8 +1129,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 72,
-     "concesso": 722157.56,
+     "righe": 73,
+     "concesso": 737157.56,
      "erogato": 0.0
     }
    }
@@ -1152,8 +1158,8 @@
    }
   },
   "COMUNE DI GRADISCA D'ISONZO": {
-   "righe": 126,
-   "concesso": 263974.86,
+   "righe": 127,
+   "concesso": 264030.53,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1167,8 +1173,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 13,
-     "concesso": 40830.0,
+     "righe": 14,
+     "concesso": 40885.67,
      "erogato": 0.0
     }
    }
@@ -1279,8 +1285,8 @@
    }
   },
   "COMUNE DI RAGOGNA": {
-   "righe": 245,
-   "concesso": 288956.52,
+   "righe": 248,
+   "concesso": 289773.52,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1294,8 +1300,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 51,
-     "concesso": 54399.74,
+     "righe": 54,
+     "concesso": 55216.74,
      "erogato": 0.0
     }
    }
@@ -1401,8 +1407,8 @@
    }
   },
   "COMUNE DI PAVIA DI UDINE": {
-   "righe": 609,
-   "concesso": 1007338.79,
+   "righe": 610,
+   "concesso": 1012716.49,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1416,8 +1422,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 162,
-     "concesso": 279619.06,
+     "righe": 163,
+     "concesso": 284996.76,
      "erogato": 0.0
     }
    }
@@ -1440,8 +1446,8 @@
    }
   },
   "COMUNE DI CASARSA DELLA DELIZIA": {
-   "righe": 307,
-   "concesso": 890956.55,
+   "righe": 312,
+   "concesso": 896154.47,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1455,8 +1461,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 40,
-     "concesso": 116235.05,
+     "righe": 45,
+     "concesso": 121432.97,
      "erogato": 0.0
     }
    }
@@ -1484,8 +1490,8 @@
    }
   },
   "ARLEF - AGENZIA REGIONALE PER LA LINGUA FRIULANA": {
-   "righe": 272,
-   "concesso": 4354447.49,
+   "righe": 273,
+   "concesso": 4409447.49,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1499,8 +1505,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 87,
-     "concesso": 884677.95,
+     "righe": 88,
+     "concesso": 939677.95,
      "erogato": 0.0
     }
    }
@@ -1562,8 +1568,8 @@
    }
   },
   "COMUNE DI MARTIGNACCO": {
-   "righe": 546,
-   "concesso": 883750.96,
+   "righe": 572,
+   "concesso": 886194.51,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1577,15 +1583,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 213,
-     "concesso": 323286.75,
+     "righe": 239,
+     "concesso": 325730.3,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI ZOPPOLA": {
-   "righe": 89,
-   "concesso": 2905639.24,
+   "righe": 90,
+   "concesso": 2909741.74,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1599,8 +1605,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 28,
-     "concesso": 596231.74,
+     "righe": 29,
+     "concesso": 600334.24,
      "erogato": 0.0
     }
    }
@@ -1628,8 +1634,8 @@
    }
   },
   "COMUNE DI FORNI DI SOPRA": {
-   "righe": 125,
-   "concesso": 493152.98,
+   "righe": 127,
+   "concesso": 493552.98,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1643,8 +1649,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 42,
-     "concesso": 165849.61,
+     "righe": 44,
+     "concesso": 166249.61,
      "erogato": 0.0
     }
    }
@@ -1672,8 +1678,8 @@
    }
   },
   "COMUNE DI BUJA": {
-   "righe": 754,
-   "concesso": 1172532.87,
+   "righe": 758,
+   "concesso": 1179674.93,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1687,8 +1693,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 215,
-     "concesso": 266717.03,
+     "righe": 219,
+     "concesso": 273859.09,
      "erogato": 0.0
     }
    }
@@ -1738,8 +1744,8 @@
    }
   },
   "COMUNE DI SEDEGLIANO": {
-   "righe": 121,
-   "concesso": 148415.28,
+   "righe": 122,
+   "concesso": 152890.28,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1753,15 +1759,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 14,
-     "concesso": 31910.4,
+     "righe": 15,
+     "concesso": 36385.4,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI PASIANO DI PORDENONE": {
-   "righe": 155,
-   "concesso": 2253435.92,
+   "righe": 158,
+   "concesso": 2413693.97,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1775,15 +1781,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 46,
-     "concesso": 633332.95,
+     "righe": 49,
+     "concesso": 793591.0,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI TRASAGHIS": {
-   "righe": 69,
-   "concesso": 268569.16,
+   "righe": 70,
+   "concesso": 274379.16,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1797,15 +1803,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 11,
-     "concesso": 103342.21,
+     "righe": 12,
+     "concesso": 109152.21,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI PAULARO": {
-   "righe": 128,
-   "concesso": 785805.7,
+   "righe": 129,
+   "concesso": 787805.7,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1819,8 +1825,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 39,
-     "concesso": 266361.82,
+     "righe": 40,
+     "concesso": 268361.82,
      "erogato": 0.0
     }
    }
@@ -1909,8 +1915,8 @@
    }
   },
   "CONSIGLIO REGIONALE F.V.G.": {
-   "righe": 1752,
-   "concesso": 7734662.98,
+   "righe": 1754,
+   "concesso": 7746702.98,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -1924,8 +1930,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 807,
-     "concesso": 4328608.04,
+     "righe": 809,
+     "concesso": 4340648.04,
      "erogato": 0.0
     }
    }
@@ -1997,8 +2003,8 @@
    }
   },
   "COMUNE DI RIGOLATO": {
-   "righe": 73,
-   "concesso": 76809.24,
+   "righe": 83,
+   "concesso": 78500.79,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2012,8 +2018,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 18,
-     "concesso": 4288.49,
+     "righe": 28,
+     "concesso": 5980.04,
      "erogato": 0.0
     }
    }
@@ -2041,8 +2047,8 @@
    }
   },
   "COMUNE DI SAN PIER D'ISONZO": {
-   "righe": 219,
-   "concesso": 211169.71,
+   "righe": 224,
+   "concesso": 215942.4,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2056,8 +2062,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 66,
-     "concesso": 59057.92,
+     "righe": 71,
+     "concesso": 63830.61,
      "erogato": 0.0
     }
    }
@@ -2151,8 +2157,8 @@
    }
   },
   "COMUNE DI FIUMICELLO VILLA VICENTINA": {
-   "righe": 116,
-   "concesso": 307726.91,
+   "righe": 126,
+   "concesso": 369606.91,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2166,15 +2172,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 15,
-     "concesso": 23030.0,
+     "righe": 25,
+     "concesso": 84910.0,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI PREONE": {
-   "righe": 37,
-   "concesso": 22279.94,
+   "righe": 42,
+   "concesso": 23363.55,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2188,15 +2194,15 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 18,
-     "concesso": 11861.94,
+     "righe": 23,
+     "concesso": 12945.55,
      "erogato": 0.0
     }
    }
   },
   "COMUNE DI SAN QUIRINO": {
-   "righe": 67,
-   "concesso": 390779.98,
+   "righe": 73,
+   "concesso": 399413.0,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2210,8 +2216,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 8,
-     "concesso": 48474.91,
+     "righe": 14,
+     "concesso": 57107.93,
      "erogato": 0.0
     }
    }
@@ -2239,8 +2245,8 @@
    }
   },
   "COMUNE DI VILLESSE": {
-   "righe": 23,
-   "concesso": 29283.02,
+   "righe": 24,
+   "concesso": 33783.02,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2254,8 +2260,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 1,
-     "concesso": 250.0,
+     "righe": 2,
+     "concesso": 4750.0,
      "erogato": 0.0
     }
    }
@@ -2283,8 +2289,8 @@
    }
   },
   "COMUNE DI TRAMONTI DI SOPRA": {
-   "righe": 17,
-   "concesso": 30437.35,
+   "righe": 18,
+   "concesso": 30737.35,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2293,8 +2299,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 9,
-     "concesso": 24652.7,
+     "righe": 10,
+     "concesso": 24952.7,
      "erogato": 0.0
     }
    }
@@ -2344,8 +2350,8 @@
    }
   },
   "AZIENDA REGIONALE DI COORDINAMENTO PER LA SALUTE (ARCS)": {
-   "righe": 111,
-   "concesso": 7584532.38,
+   "righe": 117,
+   "concesso": 7995288.38,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2359,8 +2365,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 29,
-     "concesso": 1907277.2,
+     "righe": 35,
+     "concesso": 2318033.2,
      "erogato": 0.0
     }
    }
@@ -2388,8 +2394,8 @@
    }
   },
   "COMUNE DI CERCIVENTO": {
-   "righe": 23,
-   "concesso": 33288.04,
+   "righe": 24,
+   "concesso": 34824.27,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2403,8 +2409,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 8,
-     "concesso": 9661.0,
+     "righe": 9,
+     "concesso": 11197.23,
      "erogato": 0.0
     }
    }
@@ -2454,8 +2460,8 @@
    }
   },
   "COMUNITÀ DI MONTAGNA DEL NATISONE E TORRE": {
-   "righe": 442,
-   "concesso": 1060545.25,
+   "righe": 460,
+   "concesso": 1117118.11,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2469,8 +2475,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 151,
-     "concesso": 321671.73,
+     "righe": 169,
+     "concesso": 378244.59,
      "erogato": 0.0
     }
    }
@@ -2771,8 +2777,8 @@
    }
   },
   "COMUNE DI ERTO E CASSO": {
-   "righe": 18,
-   "concesso": 12612.6,
+   "righe": 19,
+   "concesso": 21384.35,
    "erogato": 0.0,
    "anni": {
     "2024": {
@@ -2781,8 +2787,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 13,
-     "concesso": 6372.6,
+     "righe": 14,
+     "concesso": 15144.35,
      "erogato": 0.0
     }
    }
@@ -3105,8 +3111,8 @@
    }
   },
   "COMUNE DI SPILIMBERGO": {
-   "righe": 247,
-   "concesso": 567909.88,
+   "righe": 250,
+   "concesso": 578639.88,
    "erogato": 0.0,
    "anni": {
     "2025": {
@@ -3115,8 +3121,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 106,
-     "concesso": 157585.08,
+     "righe": 109,
+     "concesso": 168315.08,
      "erogato": 0.0
     }
    }
@@ -3260,7 +3266,7 @@
    }
   },
   "COMUNE DI SAN VITO AL TORRE": {
-   "righe": 70,
+   "righe": 71,
    "concesso": 23369.93,
    "erogato": 0.0,
    "anni": {
@@ -3270,7 +3276,7 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 34,
+     "righe": 35,
      "concesso": 17181.85,
      "erogato": 0.0
     }
@@ -3306,8 +3312,8 @@
    }
   },
   "FVG PLUS S.P.A.": {
-   "righe": 2162,
-   "concesso": 25190668.26,
+   "righe": 2206,
+   "concesso": 25610271.2,
    "erogato": 0.0,
    "anni": {
     "2025": {
@@ -3316,8 +3322,8 @@
      "erogato": 0.0
     },
     "2026": {
-     "righe": 2135,
-     "concesso": 25181768.55,
+     "righe": 2179,
+     "concesso": 25601371.49,
      "erogato": 0.0
     }
    }
@@ -3376,13 +3382,13 @@
    }
   },
   "COMUNE DI POLCENIGO": {
-   "righe": 6,
-   "concesso": 109500.0,
+   "righe": 8,
+   "concesso": 125550.0,
    "erogato": 0.0,
    "anni": {
     "2026": {
-     "righe": 6,
-     "concesso": 109500.0,
+     "righe": 8,
+     "concesso": 125550.0,
      "erogato": 0.0
     }
    }
@@ -3414,44 +3420,44 @@
  },
  "settori": {
   "Altro": {
-   "righe": 15485,
-   "concesso": 302947294.97
+   "righe": 15574,
+   "concesso": 303271742.44
   },
   "Salute e sociale": {
-   "righe": 10816,
-   "concesso": 518365404.36
+   "righe": 10937,
+   "concesso": 519827141.32
   },
   "Casa": {
-   "righe": 2496,
-   "concesso": 31744352.36
+   "righe": 2539,
+   "concesso": 33011831.53
   },
   "Autonomie locali e sicurezza": {
-   "righe": 389,
-   "concesso": 1789216.64
+   "righe": 395,
+   "concesso": 1797849.66
   },
   "Cultura e sport": {
-   "righe": 4582,
-   "concesso": 47893341.22
+   "righe": 4597,
+   "concesso": 48044786.38
   },
   "Lavoro, formazione e istruzione": {
-   "righe": 1981,
-   "concesso": 16763753.42
+   "righe": 1992,
+   "concesso": 16875265.48
   },
   "Infrastrutture, territorio e trasporti": {
-   "righe": 3070,
-   "concesso": 15391097.69
+   "righe": 3091,
+   "concesso": 15483790.63
   },
   "Attività produttive e turismo": {
    "righe": 479,
    "concesso": 3518313.24
   },
   "Agricoltura, foreste e pesca": {
-   "righe": 1455,
-   "concesso": 176866630.28
+   "righe": 1473,
+   "concesso": 176923203.14
   },
   "Istituzioni e organizzazione": {
-   "righe": 2935,
-   "concesso": 160689241.61
+   "righe": 2956,
+   "concesso": 160873666.93
   },
   "Ambiente ed energia": {
    "righe": 262,
@@ -3459,10 +3465,10 @@
   }
  },
  "totali": {
-  "concesso": 1278505428.48,
+  "concesso": 1282164373.44,
   "erogato": 960.0,
-  "righe": 43950,
-  "atti": 26849
+  "righe": 44295,
+  "atti": 27017
  },
  "colonne": [
   "id",
@@ -3493,8 +3499,8 @@
   "comuneIstat"
  ],
  "controlli": {
-  "righeLetteGrezze": 2547,
-  "duplicatiScartati": 872,
+  "righeLetteGrezze": 2843,
+  "duplicatiScartati": 1092,
   "erroriLettura": 0
  },
  "nota": "Una riga è un beneficiario in un atto. Importi concessi ed erogati sono quelli pubblicati dalla fonte e si sommano solo fra loro; stanziamenti e impegni non sono pubblicati. Le persone fisiche compaiono senza nome né codice fiscale. Il territorio è attribuito solo con un criterio documentato, mai dalla sede del beneficiario."
