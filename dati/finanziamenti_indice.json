@@ -234,13 +234,19 @@
  "fonte": "https://amministrazionetrasparente.regione.fvg.it/AmministrazioneTrasparente/ricerca.html",
  "generato": "2026-12-03",
  "ultimaLettura": {
-  "data": "2026-12-03",
-  "da": "2026-10-24",
-  "a": "2026-12-03",
-  "esito": "letta",
-  "righeLette": 1751,
-  "righeNuove": 345,
-  "problemi": []
+  "data": "2026-12-09",
+  "esito": "fonte non raggiungibile: dati non aggiornati",
+  "problemi": [
+   "esportazione non riuscita per 2026-10-30-2026-11-03",
+   "esportazione non riuscita per 2026-11-04-2026-11-08",
+   "esportazione non riuscita per 2026-11-09-2026-11-13",
+   "esportazione non riuscita per 2026-11-14-2026-11-18",
+   "esportazione non riuscita per 2026-11-19-2026-11-23",
+   "esportazione non riuscita per 2026-11-24-2026-11-28",
+   "esportazione non riuscita per 2026-11-29-2026-12-03",
+   "esportazione non riuscita per 2026-12-04-2026-12-08",
+   "esportazione non riuscita per 2026-12-09-2026-12-09"
+  ]
  },
  "enti": {
   "Comune di Pordenone": {
