@@ -1,8 +1,40 @@
 {
- "generato": "2026-12-09",
+ "generato": "2026-12-14",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-14",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo 2 del 14/12/2026",
+   "descrizione": "Gruppo da aggiornare: 2\nGruppo da aggiornare: 2\nNessun foglio cambiato (13 controllati, uguali alla fonte).\nAutobus: rete aggiornata alla versione 20261123-0103+busone-provisional-20261214: 7949 fermate e 647 percorsi (prima 7944 fermate e 652 percorsi).\nOrari: versione 20261123-0103+busone-provisional-20261214, validi dal 20261124 al 20270228, 647 linee e 34257 corse; 643 file di linea riscritti, 5 tolti, indice aggiornato.\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Rete degli autobus",
+     "collegamento": "../?pagina=autobus"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Rete degli autobus (GTFS 20261123-0103+busone-provisional-20261214)",
+     "misura": "fermate",
+     "prima": 7944,
+     "dopo": 7949,
+     "differenza": 5,
+     "collegamento": "../?pagina=autobus"
+    },
+    {
+     "cosa": "Rete degli autobus (GTFS 20261123-0103+busone-provisional-20261214)",
+     "misura": "percorsi",
+     "prima": 652,
+     "dopo": 647,
+     "differenza": -5,
+     "collegamento": "../?pagina=autobus"
+    }
+   ],
+   "commit": "c2787e4a9b"
+  },
   {
    "data": "2026-12-09",
    "tipo": "dati",
@@ -16,7 +48,7 @@
     }
    ],
    "valori": [],
-   "commit": "2e744c82d1"
+   "commit": "89301e50d9"
   },
   {
    "data": "2026-12-07",
