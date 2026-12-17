@@ -366,7 +366,7 @@ def main(precedente_file, nuovo_file):
     risultato = {
         'aggiornato': ora,
         'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva', 'nota', 'googleNews', 'server')} for f in fonti],
-        'stato': {k: v for k, v in stato.items() if any(f['id'] == k for f in fonti)},
+        'stato': {k: v for k, v in stato.items() if any(f['id'] == k for f in attive)},
         'notizie': notizie,
     }
     with open(nuovo_file, 'w', encoding='utf-8') as out:
