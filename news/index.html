@@ -63,6 +63,7 @@
   .fonti .ok { color: var(--verde); font-size: 13px; }
   .fonti .ko { color: var(--rosso); font-size: 13px; }
   .fonti .spenta { color: var(--testo-3); font-size: 13px; }
+.etichetta .suggerimento { font-weight: 400; }
 </style>
 </head>
 <body>
@@ -87,7 +88,7 @@
       <div class="chips" role="group" aria-labelledby="etTipo" id="tipi"></div>
     </div>
     <div class="gruppo">
-      <span class="etichetta" id="etFonte">Testata o fonte</span>
+      <span class="etichetta" id="etFonte">Testata o fonte <span class="suggerimento">(se ne possono scegliere più di una)</span></span>
       <div class="chips" role="group" aria-labelledby="etFonte" id="fontiFiltro"></div>
     </div>
     <div class="gruppo">
@@ -168,7 +169,7 @@
   }
 
   let D = null, mostrate = PER_PAGINA;
-  const ST = { tipo: '', fonte: '', argomento: '', periodo: '2', soloNuove: false };
+  const ST = { tipo: '', fonti: [], argomento: '', periodo: '2', soloNuove: false };
   let GRUPPI = {};
   let ultimaVisita = 0;
   try { ultimaVisita = +localStorage.getItem(CHIAVE_VISITA) || 0; } catch (e) { /* memoria non disponibile */ }
@@ -176,7 +177,7 @@
   function leggiURL() {
     const p = new URLSearchParams(location.search);
     ST.tipo = TIPI.some(t => t[0] === p.get('tipo')) ? p.get('tipo') : '';
-    ST.fonte = p.get('fonte') || '';
+    ST.fonti = (p.get('fonte') || '').split(',').filter(Boolean);
     ST.argomento = ARGOMENTI.includes(p.get('argomento')) ? p.get('argomento') : '';
     ST.periodo = ['oggi', '2', ''].includes(p.get('periodo') ?? 'x') ? p.get('periodo') : '2';
     ST.soloNuove = p.get('nuove') === '1';
@@ -185,7 +186,7 @@
     const u = new URL(location.href), p = u.searchParams;
     ['tipo', 'fonte', 'argomento', 'periodo', 'nuove'].forEach(k => p.delete(k));
     if (ST.tipo) p.set('tipo', ST.tipo);
-    if (ST.fonte) p.set('fonte', ST.fonte);
+    if (ST.fonti.length) p.set('fonte', ST.fonti.join(','));
     if (ST.argomento) p.set('argomento', ST.argomento);
     if (ST.periodo !== '2') p.set('periodo', ST.periodo);
     if (ST.soloNuove) p.set('nuove', '1');
@@ -211,7 +212,7 @@
     return D.notizie.filter(n => {
       const f = fonteById(n.fonte); if (!f) return false;
       if (ignora !== 'tipo' && ST.tipo && f.categoria !== ST.tipo) return false;
-      if (ignora !== 'fonte' && ST.fonte && n.fonte !== ST.fonte) return false;
+      if (ignora !== 'fonte' && ST.fonti.length && !ST.fonti.includes(n.fonte)) return false;
       if (ignora !== 'argomento' && ST.argomento && !(n.argomenti || []).includes(ST.argomento)) return false;
       if (!dentroPeriodo(n)) return false;
       if (ST.soloNuove && !(n.salvata > ultimaVisita)) return false;
@@ -227,11 +228,11 @@
     }).join('');
     const perFonte = filtrate('fonte');
     const visibili = fontiDi().filter(f => !ST.tipo || f.categoria === ST.tipo);
-    if (ST.fonte && !visibili.some(f => f.id === ST.fonte)) ST.fonte = '';
-    $('fontiFiltro').innerHTML = `<button type="button" data-fonte="" aria-pressed="${!ST.fonte}">Tutte <span class="n num">${perFonte.filter(x => !ST.tipo || (fonteById(x.fonte) || {}).categoria === ST.tipo).length}</span></button>` +
+    ST.fonti = ST.fonti.filter(id => visibili.some(f => f.id === id));
+    $('fontiFiltro').innerHTML = `<button type="button" data-fonte="" aria-pressed="${!ST.fonti.length}">Tutte <span class="n num">${perFonte.filter(x => !ST.tipo || (fonteById(x.fonte) || {}).categoria === ST.tipo).length}</span></button>` +
       visibili.map(f => {
         const n = perFonte.filter(x => x.fonte === f.id).length;
-        return `<button type="button" data-fonte="${esc(f.id)}" aria-pressed="${ST.fonte === f.id}" title="${esc(f.nome)}"><span class="punto" style="background:${esc(f.colore)}" aria-hidden="true"></span>${esc(f.sigla)} <span class="n num">${n}</span></button>`;
+        return `<button type="button" data-fonte="${esc(f.id)}" aria-pressed="${ST.fonti.includes(f.id)}" title="${esc(f.nome)}"><span class="punto" style="background:${esc(f.colore)}" aria-hidden="true"></span>${esc(f.sigla)} <span class="n num">${n}</span></button>`;
       }).join('');
     const perArg = filtrate('argomento');
     $('argomenti').innerHTML = `<button type="button" data-arg="" aria-pressed="${!ST.argomento}">Tutti <span class="n num">${perArg.length}</span></button>` +
@@ -353,12 +354,18 @@
   }
 
   $('tipi').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.tipo = b.dataset.tipo; mostrate = PER_PAGINA; disegna(); });
-  $('fontiFiltro').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.fonte = b.dataset.fonte; mostrate = PER_PAGINA; disegna(); });
+  // più testate insieme: un tocco aggiunge o toglie la testata, «Tutte» azzera la scelta
+  $('fontiFiltro').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const id = b.dataset.fonte;
+    ST.fonti = !id ? [] : ST.fonti.includes(id) ? ST.fonti.filter(x => x !== id) : [...ST.fonti, id];
+    mostrate = PER_PAGINA; disegna();
+  });
   $('argomenti').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.argomento = b.dataset.arg; mostrate = PER_PAGINA; disegna(); });
   $('periodo').addEventListener('change', e => { ST.periodo = e.target.value; mostrate = PER_PAGINA; disegna(); });
   $('soloNuove').addEventListener('change', e => { ST.soloNuove = e.target.checked; mostrate = PER_PAGINA; disegna(); });
   $('altre').addEventListener('click', () => { mostrate += PER_PAGINA; disegna(); });
-  $('azzera').addEventListener('click', () => { Object.assign(ST, { tipo: '', fonte: '', argomento: '', periodo: '', soloNuove: false }); mostrate = PER_PAGINA; disegna(); });
+  $('azzera').addEventListener('click', () => { Object.assign(ST, { tipo: '', fonti: [], argomento: '', periodo: '', soloNuove: false }); mostrate = PER_PAGINA; disegna(); });
   $('aggiorna').addEventListener('click', () => carica(true));
   $('copiaLink').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(location.href); $('copiaLink').textContent = 'Link copiato'; }
