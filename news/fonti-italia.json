@@ -1,0 +1,32 @@
+{
+  "nota": "Fonti lette dal server in Italia (scripts/notizie_italia.py): i siti di Regione e Consiglio regionale non rispondono ai computer fuori Italia, compresi quelli di GitHub. Stesso formato di news/fonti.json.",
+  "fonti": [
+    {
+      "id": "arc",
+      "gruppo": "arc",
+      "sigla": "ARC",
+      "nome": "ARC, Agenzia Regione Cronache (Giunta regionale)",
+      "indirizzo": "https://www.regione.fvg.it/rafvg/rss/comunicati.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#0B5CAD",
+      "argomento": "Politica"
+    },
+    {
+      "id": "acon-diretto",
+      "gruppo": "acon",
+      "sigla": "ACON",
+      "nome": "ACON, Agenzia Consiglio Notizie (Consiglio regionale)",
+      "indirizzo": "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeComunicati.aspx",
+      "metodo": "html",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#7A1F2B",
+      "argomento": "Politica",
+      "html": {
+        "filtroCollegamento": "comunicatiStampaDettaglio.aspx"
+      }
+    }
+  ]
+}

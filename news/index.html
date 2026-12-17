@@ -125,13 +125,13 @@
   <section class="riquadro" aria-labelledby="titoloFonti">
     <h2 id="titoloFonti">Fonti e ultimo aggiornamento</h2>
     <p class="nota">Le fonti si leggono ogni 15 minuti. Se una fonte non risponde, le altre continuano ad aggiornarsi e qui compare l'errore. Askanews non pubblica un feed.</p>
-    <p class="avviso" id="avvisoRegione" style="margin-top:10px" hidden>Il sito della Regione non risponde ai computer fuori Italia, compresi quelli di GitHub da cui parte l'aggiornamento: i comunicati ARC della Giunta per ora non arrivano, ma le notizie della Giunta ci sono comunque tramite ANSA FVG e le testate friulane. ARC torna da solo appena il sito risponde. La pagina prova anche a leggerlo direttamente da questo dispositivo: l'esito è nell'elenco qui sotto.</p>
+    <p class="avviso" id="avvisoRegione" style="margin-top:10px" hidden>Il sito della Regione non risponde ai computer fuori Italia, compresi quelli di GitHub da cui parte l'aggiornamento: i comunicati ARC della Giunta per ora non arrivano, ma le notizie della Giunta ci sono comunque tramite ANSA FVG e le testate friulane. ARC torna appena è attivo il server in Italia che lo legge.</p>
     <ul class="fonti" id="fonti"></ul>
   </section>
 
   <section class="riquadro" aria-labelledby="titoloMetodo">
     <h2 id="titoloMetodo">Come funziona</h2>
-    <p class="nota">Le notizie arrivano dai feed RSS pubblici delle fonti e, per la Camera, dalla pagina dei comunicati. Il Consiglio regionale (ACON) e il Senato arrivano tramite Google News, con qualche ora di ritardo, perché i loro siti non rispondono ai lettori automatici: il collegamento passa da Google e porta al comunicato originale. Chi visita la pagina dall'Italia può vedere ARC e ACON anche in diretta: la pagina prova a leggerli dal suo dispositivo, se i siti della Regione lo permettono. Titolo, data e prime righe sono quelli pubblicati dalla fonte; il testo completo è sul sito originale, che fa fede. Si tengono le notizie degli ultimi 7 giorni. La stessa notizia pubblicata in più sezioni della stessa testata compare una volta sola, con tutti i suoi argomenti; l'argomento è quello della sezione del feed, e le notizie delle testate friulane non hanno argomento. I filtri e la data dell'ultima visita restano su questo dispositivo e non vengono inviati a nessuno.</p>
+    <p class="nota">Le notizie arrivano dai feed RSS pubblici delle fonti e, per la Camera, dalla pagina dei comunicati. Il Consiglio regionale (ACON) e il Senato arrivano tramite Google News, con qualche ora di ritardo, perché i loro siti non rispondono ai lettori automatici: il collegamento passa da Google e porta al comunicato originale. ARC e ACON sono letti anche da un piccolo server in Italia ogni 15 minuti, perché i siti di Regione e Consiglio non rispondono ai computer fuori Italia; quando quel server è attivo, i comunicati ACON arrivano senza il ritardo di Google. Titolo, data e prime righe sono quelli pubblicati dalla fonte; il testo completo è sul sito originale, che fa fede. Si tengono le notizie degli ultimi 7 giorni. La stessa notizia pubblicata in più sezioni della stessa testata compare una volta sola, con tutti i suoi argomenti; l'argomento è quello della sezione del feed, e le notizie delle testate friulane non hanno argomento. I filtri e la data dell'ultima visita restano su questo dispositivo e non vengono inviati a nessuno.</p>
   </section>
 </main>
 <footer class="piede"><div class="piede-dentro">
@@ -284,92 +284,49 @@
   function disegnaFonti() {
     const st = D.stato || {};
     const ko = id => !!(st[id] && st[id].ultimoErrore && (!st[id].ultimoSuccesso || st[id].ultimoTentativo > st[id].ultimoSuccesso));
-    $('avvisoRegione').hidden = !ko('arc') || !!(ESITO_DIRETTO.arc && ESITO_DIRETTO.arc.ok);
+    const itArc = ITALIA && (ITALIA.stato || {}).arc;
+    const arcDaItalia = !!(itArc && itArc.ultimoSuccesso && Date.now() - itArc.ultimoSuccesso < 6 * 3600e3);
+    $('avvisoRegione').hidden = !ko('arc') || arcDaItalia;
     const ordine = { 'FVG': 0, 'Agenzie': 1, 'Istituzioni': 2 };
     $('fonti').innerHTML = D.fonti.filter(f => f.attiva && f.indirizzo).sort((a, b) => ordine[a.categoria] - ordine[b.categoria]).map(f => {
       const s = (D.stato || {})[f.id] || {};
       let riga;
       if (s.ultimoErrore && (!s.ultimoSuccesso || s.ultimoTentativo > s.ultimoSuccesso)) riga = `<span class="ko">Errore all'ultimo tentativo (${esc(quando(s.ultimoTentativo))}): ${esc(s.ultimoErrore)}</span>` + (s.ultimoSuccesso ? `<span class="nota">Ultima lettura riuscita: ${esc(quando(s.ultimoSuccesso))}</span>` : '');
       else riga = `<span class="ok">Aggiornata ${esc(quando(s.ultimoSuccesso))}</span>`;
-      const dir = ESITO_DIRETTO[f.id];
-      if (dir) riga += dir.ok ? `<span class="ok">Letta in diretta da questo dispositivo: ${dir.lette} notizie, ${dir.aggiunte} aggiunte</span>` : `<span class="nota">Lettura in diretta da questo dispositivo non riuscita: ${esc(dir.motivo)}</span>`;
+      const it = ITALIA && (ITALIA.stato || {})[f.id === 'acon' ? 'acon-diretto' : f.id];
+      if (it) riga = (f.id === 'arc' ? '' : riga) + (it.ultimoErrore && !(it.ultimoSuccesso >= it.ultimoTentativo)
+        ? `<span class="ko">Server in Italia, errore (${esc(quando(it.ultimoTentativo))}): ${esc(it.ultimoErrore)}</span>`
+        : `<span class="ok">Letta dal server in Italia ${esc(quando(it.ultimoSuccesso))}</span>`);
       const link = f.indirizzo ? ` · <a href="${esc(f.indirizzo)}" target="_blank" rel="noopener">${f.metodo === 'html' ? 'pagina' : f.googleNews ? 'feed di Google News' : 'feed'}</a>` : '';
       return `<li><span class="nome"><span class="sigla" style="background:${esc(f.colore)};color:${testoSu(f.colore)}">${esc(f.sigla)}</span>${esc(f.nome)}${f.argomento ? ' · ' + esc(f.argomento) : ''}</span><span class="nota">${esc(f.categoria)}${link}${f.nota ? ' · ' + esc(f.nota) : ''}</span>${riga}</li>`;
     }).join('');
   }
 
 
-  // Lettura diretta dal dispositivo di chi visita: i siti della Regione e del Consiglio non rispondono ai computer
-  // fuori Italia, ma possono rispondere al telefono o al PC del visitatore. Il navigatore però legge un altro sito
-  // solo se quel sito lo permette (intestazione CORS): se non lo permette, la lettura fallisce e resta tutto com'è.
-  const DIRETTE = [
-    { id: 'arc', url: 'https://www.regione.fvg.it/rafvg/rss/comunicati.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta', tipo: 'rss' },
-    { id: 'acon', url: 'https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeComunicati.aspx', tipo: 'html', filtro: 'comunicatistampadettaglio.aspx' }
-  ];
-  const ESITO_DIRETTO = {};
+  // ARC e ACON letti da un server in Italia (scripts/notizie_italia.py): i siti di Regione e Consiglio non rispondono
+  // ai computer fuori Italia. Il file è facoltativo: se manca o è vecchio, la pagina resta com'è.
+  const DATI_ITALIA = 'https://raw.githubusercontent.com/GuidoCostalonga/Atlante-FVG/notizie-italia/italia.json';
+  let ITALIA = null;
   const semplice = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-  function dataIt(t) {
-    const m = /(\d{1,2})[./](\d{1,2})[./](\d{4})(?:\D{1,8}(\d{1,2})[:.](\d{2}))?/.exec(t || '');
-    if (!m) return null;
-    // ora italiana: si costruisce in UTC e si corregge con lo scostamento di Roma in quel giorno
-    const utc = Date.UTC(+m[3], +m[2] - 1, +m[1], +(m[4] || 0), +(m[5] || 0));
-    const roma = new Date(new Date(utc).toLocaleString('en-US', { timeZone: 'Europe/Rome' }));
-    const gmt = new Date(new Date(utc).toLocaleString('en-US', { timeZone: 'UTC' }));
-    return utc - (roma - gmt);
-  }
-  function leggiRss(testo) {
-    const doc = new DOMParser().parseFromString(testo, 'text/xml');
-    return [...doc.querySelectorAll('item')].map(it => {
-      const v = sel => (it.querySelector(sel) || {}).textContent || '';
-      const tmp = document.createElement('div'); tmp.innerHTML = v('description');
-      return { titolo: v('title').trim(), testo: tmp.textContent.replace(/\s+/g, ' ').trim().slice(0, 300), collegamento: v('link').trim(), data: Date.parse(v('pubDate')) || dataIt(v('pubDate')) };
-    }).filter(n => n.titolo && n.collegamento);
-  }
-  function leggiPagina(testo, base, filtro) {
-    const doc = new DOMParser().parseFromString(testo, 'text/html'), visti = new Set(), out = [];
-    doc.querySelectorAll('a[href]').forEach(a => {
-      const href = a.getAttribute('href') || '';
-      if (!href.toLowerCase().includes(filtro)) return;
-      const link = new URL(href, base).href, titolo = a.textContent.replace(/\s+/g, ' ').trim();
-      if (titolo.length < 4 || /^(leggi tutto|continua)$/i.test(titolo) || visti.has(link)) return;
-      visti.add(link);
-      let blocco = a.parentElement;
-      for (let k = 0; k < 6 && blocco.parentElement; k++) {
-        const t = blocco.parentElement.textContent;
-        if (t.length > 1500 || blocco.parentElement.querySelectorAll('a[href]').length > 6) break;
-        blocco = blocco.parentElement;
-        if (dataIt(t)) break;
-      }
-      const tb = blocco.textContent.replace(/\s+/g, ' ').trim();
-      out.push({ titolo, testo: tb.replace(titolo, '').replace(/\d{1,2}[./]\d{1,2}[./]\d{4}|\b\d{1,2}[:.]\d{2}\b|leggi tutto/gi, '').replace(/\s+/g, ' ').trim().slice(0, 300), collegamento: link, data: dataIt(tb) });
-    });
-    return out;
-  }
-  async function leggiDirette() {
+  async function leggiItalia() {
+    try {
+      const r = await fetch(DATI_ITALIA + '?v=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+      if (!r.ok) return;
+      ITALIA = await r.json();
+    } catch (e) { return; }
+    const ids = new Set(D.notizie.map(n => n.id));
+    // ACON arriva anche da Google News, con un altro collegamento: doppioni riconosciuti dal titolo
+    const titoli = new Set(D.notizie.filter(n => n.fonte === 'acon').map(n => semplice(n.titolo)));
     const limite = Date.now() - 7 * 864e5;
-    await Promise.all(DIRETTE.map(async f => {
-      const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
-      try {
-        const r = await fetch(f.url, { signal: ctl.signal, cache: 'no-store' });
-        if (!r.ok) throw new Error('codice ' + r.status);
-        const testo = await r.text();
-        const lette = f.tipo === 'rss' ? leggiRss(testo) : leggiPagina(testo, r.url || f.url, f.filtro);
-        if (!lette.length) throw new Error('nessuna notizia nella risposta');
-        // doppioni: stesso titolo della stessa testata (ACON arriva anche da Google News con un altro collegamento)
-        const titoli = new Set(D.notizie.filter(n => n.fonte === f.id).map(n => semplice(n.titolo)));
-        let aggiunte = 0;
-        lette.forEach(n => {
-          const data = n.data || Date.now();
-          if (data < limite || titoli.has(semplice(n.titolo))) return;
-          titoli.add(semplice(n.titolo));
-          D.notizie.push({ id: 'diretta-' + f.id + '-' + n.collegamento, fonte: f.id, argomenti: ['Politica'], titolo: n.titolo, testo: n.testo, collegamento: n.collegamento, data, salvata: data, diretta: true });
-          aggiunte++;
-        });
-        ESITO_DIRETTO[f.id] = { ok: true, lette: lette.length, aggiunte };
-      } catch (e) {
-        ESITO_DIRETTO[f.id] = { ok: false, motivo: e.name === 'AbortError' ? 'il sito non ha risposto entro 15 secondi' : e instanceof TypeError ? 'il sito non permette la lettura da altre pagine o non è raggiungibile da qui' : e.message };
-      } finally { clearTimeout(t); }
-    }));
+    (ITALIA.notizie || []).forEach(n => {
+      if (n.data < limite || ids.has(n.id)) return;
+      if (n.fonte === 'acon') {
+        const t = semplice(n.titolo);
+        if (titoli.has(t)) { D.notizie = D.notizie.filter(x => !(x.fonte === 'acon' && semplice(x.titolo) === t)); }
+        titoli.add(t);
+      }
+      D.notizie.push(n); ids.add(n.id);
+    });
     D.notizie.sort((a, b) => b.data - a.data);
     disegna(); disegnaFonti();
   }
@@ -384,7 +341,7 @@
       preparaGruppi();
       $('aggiornato').textContent = `Aggiornamento automatico ogni 15 minuti. Ultimo: ${quando(D.aggiornato)}.`;
       disegna(); disegnaFonti();
-      leggiDirette();
+      leggiItalia();
       if (manuale) $('esito').textContent += ' · aggiornate';
     } catch (e) {
       $('aggiornato').textContent = '';
