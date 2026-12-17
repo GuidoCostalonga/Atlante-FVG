@@ -48,8 +48,8 @@ def pulisci(testo):
         if '<' in t or '&' in t:
             t = BeautifulSoup(t, 'html.parser').get_text(' ')
     t = re.sub(r'\s+', ' ', t.replace('\xa0', ' ')).strip()
-    # coda aggiunta da alcuni feed WordPress: «L'articolo … proviene da Agenzia Dire.»
-    return re.sub(r"\s*L['’]articolo .{0,400}? proviene da [^.]{1,80}\s?\.?$", '', t).strip()
+    # coda aggiunta da alcuni feed WordPress: «L'articolo … proviene da Agenzia Dire.», «Questo articolo … proviene da LaPresse»
+    return re.sub(r"\s*(?:L['’]articolo|Questo articolo) .{0,400}? proviene da [^.]{1,80}\s?\.?$", '', t).strip()
 
 
 def taglia(testo, n=MASSIMO_TESTO):

@@ -1,5 +1,5 @@
 {
-  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. «googleNews»: feed di ricerca di Google News, usato per i siti che non rispondono ai lettori automatici (ACON, Senato); dal titolo si toglie il nome del sito e gli eventuali «togliDalTitolo». «nota» compare nella pagina. Askanews non pubblica un feed.",
+  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. «googleNews»: feed di ricerca di Google News, usato per i siti che non rispondono ai lettori automatici (ACON, Senato, Askanews, Agenzia Nova); dal titolo si toglie il nome del sito e gli eventuali «togliDalTitolo». «nota» compare nella pagina.",
   "fonti": [
     {
       "id": "arc",
@@ -262,6 +262,128 @@
       "categoria": "Agenzie",
       "attiva": true,
       "colore": "#0E7490"
+    },
+    {
+      "id": "lapresse-politica",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/politica/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Politica"
+    },
+    {
+      "id": "lapresse-cronaca",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/cronaca/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Cronaca"
+    },
+    {
+      "id": "lapresse-economia",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/economia/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Economia"
+    },
+    {
+      "id": "lapresse-esteri",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/esteri/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Esteri"
+    },
+    {
+      "id": "italpress-politica",
+      "gruppo": "italpress",
+      "sigla": "ITP",
+      "nome": "Italpress",
+      "indirizzo": "https://www.italpress.com/category/politica/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#6D28D9",
+      "argomento": "Politica"
+    },
+    {
+      "id": "italpress-cronaca",
+      "gruppo": "italpress",
+      "sigla": "ITP",
+      "nome": "Italpress",
+      "indirizzo": "https://www.italpress.com/category/cronaca/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#6D28D9",
+      "argomento": "Cronaca"
+    },
+    {
+      "id": "italpress-economia",
+      "gruppo": "italpress",
+      "sigla": "ITP",
+      "nome": "Italpress",
+      "indirizzo": "https://www.italpress.com/category/economia/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#6D28D9",
+      "argomento": "Economia"
+    },
+    {
+      "id": "italpress-esteri",
+      "gruppo": "italpress",
+      "sigla": "ITP",
+      "nome": "Italpress",
+      "indirizzo": "https://www.italpress.com/category/esteri/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#6D28D9",
+      "argomento": "Esteri"
+    },
+    {
+      "id": "askanews",
+      "gruppo": "askanews",
+      "sigla": "ASK",
+      "nome": "Askanews",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Aaskanews.it+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#BE185D",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito non pubblica un feed leggibile"
+    },
+    {
+      "id": "nova",
+      "gruppo": "nova",
+      "sigla": "NOVA",
+      "nome": "Agenzia Nova",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Aagenzianova.com+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0F766E",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito non pubblica un feed leggibile"
     },
     {
       "id": "camera",
