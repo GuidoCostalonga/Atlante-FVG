@@ -263,7 +263,15 @@ def leggi_fonte(f):
     corpo, finale, charset = scarica(f['indirizzo'])
     if f.get('metodo', 'rss') == 'html':
         return leggi_html(corpo, finale, charset, f.get('html') or {})
-    return leggi_rss(corpo, finale)
+    notizie = leggi_rss(corpo, finale)
+    if f.get('googleNews'):
+        # Google News: il titolo finisce con « - nome del sito», il sommario ripete il titolo
+        for n in notizie:
+            t = re.sub(r'\s+-\s+[^-]{3,120}$', '', n['titolo'])
+            for regola in f.get('togliDalTitolo', []):
+                t = re.sub(regola, '', t)
+            n['titolo'], n['testo'] = t.strip(), ''
+    return notizie
 
 
 # ---------------------------------------------------------------- giro completo
@@ -318,7 +326,7 @@ def main(precedente_file, nuovo_file):
     notizie = sorted((n for n in archivio.values() if n['data'] >= limite), key=lambda n: (-n['data'], -n['salvata']))
     risultato = {
         'aggiornato': ora,
-        'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva')} for f in fonti],
+        'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva', 'nota', 'googleNews')} for f in fonti],
         'stato': {k: v for k, v in stato.items() if any(f['id'] == k for f in fonti)},
         'notizie': notizie,
     }

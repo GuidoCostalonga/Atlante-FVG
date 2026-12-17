@@ -1,5 +1,5 @@
 {
-  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. Il Senato non c'è: il suo sito risponde vuoto a tutti i lettori automatici. Askanews non pubblica un feed.",
+  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. «googleNews»: feed di ricerca di Google News, usato per i siti che non rispondono ai lettori automatici (ACON, Senato); dal titolo si toglie il nome del sito e gli eventuali «togliDalTitolo». «nota» compare nella pagina. Askanews non pubblica un feed.",
   "fonti": [
     {
       "id": "arc",
@@ -11,22 +11,22 @@
       "categoria": "FVG",
       "attiva": true,
       "colore": "#0B5CAD",
-      "argomento": "Politica"
+      "argomento": "Politica",
+      "nota": "il sito della Regione non risponde ai computer fuori Italia: le notizie della Giunta arrivano da ANSA FVG e dalle testate friulane"
     },
     {
       "id": "acon",
       "gruppo": "acon",
       "sigla": "ACON",
       "nome": "ACON, Agenzia Consiglio Notizie (Consiglio regionale)",
-      "indirizzo": "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeComunicati.aspx",
-      "metodo": "html",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Aconsiglio.regione.fvg.it+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
       "categoria": "FVG",
       "attiva": true,
       "colore": "#7A1F2B",
       "argomento": "Politica",
-      "html": {
-        "filtroCollegamento": "comunicatiStampaDettaglio.aspx"
-      }
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito del Consiglio non risponde ai computer fuori Italia"
     },
     {
       "id": "ansa-fvg",
@@ -281,6 +281,23 @@
         "selettoreData": "div.date",
         "selettoreSommario": "p.text"
       }
+    },
+    {
+      "id": "senato",
+      "gruppo": "senato",
+      "sigla": "SEN",
+      "nome": "Senato della Repubblica, notizie",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Asenato.it%2Fattualita+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "Istituzioni",
+      "attiva": true,
+      "colore": "#9A3412",
+      "argomento": "Politica",
+      "googleNews": true,
+      "togliDalTitolo": [
+        "^Archivio delle notizie - "
+      ],
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito del Senato non risponde ai lettori automatici"
     },
     {
       "id": "governo",
