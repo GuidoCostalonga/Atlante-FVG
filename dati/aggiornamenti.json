@@ -1,8 +1,177 @@
 {
- "generato": "2026-12-16",
+ "generato": "2026-12-17",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-17",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo tutti del 17/12/2026",
+   "descrizione": "Gruppo da aggiornare: tutti\nGruppi da aggiornare: 1, 2, 3, 4\nNessun foglio cambiato (0 controllati, uguali alla fonte).\nATTENZIONE Farmacie: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Parafarmacie_2024: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Guardie_mediche: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Residenze_anziani: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Punti_WiFi: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Siti_inquinati_2025: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Protezione_civile: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Elezioni_comunali_2026: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Elezioni_comunali_2025: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Elezioni_comunali_2024: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Demanio_culturale: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Patrimonio_disponibile: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Patrimonio_indisponibile: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Partecipate_2024: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Turismo_comunale: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Affittacamere: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Bed_and_Breakfast: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Marina_Resort: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Campeggi: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Alloggi_agrituristici: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Ricettivita_sociale: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Alberghi_diffusi: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Alberghi_RTA: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Agriturismi_2017: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Fattorie_didattiche_2017: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Operatori_biologici_2020: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Udine: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Gemonese_2025: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Pravisdomini: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Chions: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Azzano: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Canal_Ferro: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Cordenons: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Tavagnacco: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Treppo_Grande: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Buja: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_Caneva: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_San_Daniele: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Centri_commerciali_2025: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Commercio_ambulante_2025: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Redditi_IRPEF_2018: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Occupati_2007_2018: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Disoccupati_2007_2018: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Export_2014_2018: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Import_2014_2018: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Autovetture_2020: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Veicoli_2017: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Radon_scuole_ARPA: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Parchi_e_giardini: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Rifugi_alpini: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Rifiuti_comunali: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Indicatori_rifiuti: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Impianti_rifiuti_2020: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Stazioni_idrometeo_2019: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Sensori_meteo_2019: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Ciclovie_2020: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Piste_ciclabili: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Rete_viaria: scaricamento non riuscito (HTTP Error 410: Gone)\nATTENZIONE Anagrafe degli amministratori: scaricamento non riuscito (<urlopen error [Errno 110] Connection timed out>)\nAutobus: nessuna novità (versione 20261123-0103+busone-provisional-20261217).\nOrari: versione 20261123-0103+busone-provisional-20261217, validi dal 20261124 al 20270228, 647 linee e 34257 corse; 0 file di linea riscritti, 0 tolti, indice aggiornato.\nOpere pubbliche: 56077 progetti, 64591 righe per comune, 33721 attivi; dati OpenCUP aggiornati al 2026-12-01.\nFonti da aggiornare a mano controllate: 40.\n\nFonti con una versione nuova (i fogli indicati vanno aggiornati a mano):\n- Rischio_idrogeologico_ISPRA: https://idrogeo.isprambiente.it/app/ (prima {\"Content-Length\": \"11423\", \"Last-Modified\": \"Mon, 09 Nov 2026 18:11:34 GMT\"}, ora {\"Last-Modified\": \"Fri, 13 Nov 2026 16:18:24 GMT\", \"Content-Length\": \"11423\"})\n- Sport_CONI_2026: https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html (prima {\"Last-Modified\": \"Mon, 30 Nov 2026 17:11:59 GMT\"}, ora {\"Last-Modified\": \"Thu, 17 Dec 2026 15:27:39 GMT\"})\n- Comuni: https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv (prima {\"Content-Length\": \"1126843\", \"ETag\": \"\\\"65b38a82-1131bb:dtagent10349261020121938M1rm:dtagent10349261020121938M1rm\\\"\", \"Last-Modified\": \"Fri, 26 Jan 2024 10:33:36 GMT\"}, ora {\"Last-Modified\": \"Fri, 26 Jan 2024 10:33:36 GMT\", \"ETag\": \"\\\"65b38a82-1131bb:dtagent10351261123132658gSqf:dtagent10351261123132658gSqf\\\"\", \"Content-Length\": \"1126843\"})\n- SIOPE_BI_ENTI, SIOPE_BI_CODICI_SPESE, SIOPE_BI_CODICI_ENTRATE: https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ANAGRAFICHE.zip (prima {\"Content-Length\": \"862260\", \"ETag\": \"\\\"d2834-661338edf3003\\\"\", \"Last-Modified\": \"Thu, 26 Nov 2026 20:12:08 GMT\"}, ora {\"Last-Modified\": \"Thu, 10 Dec 2026 20:22:43 GMT\", \"ETag\": \"\\\"d28db-6624d56862bca\\\"\", \"Content-Length\": \"862427\"})\n- SIOPE_BI_ENTRATE_2026: https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ENTRATE.2026.zip (prima {\"Content-Length\": \"36433428\", \"ETag\": \"\\\"22bee14-661338ee5e6c5\\\"\", \"Last-Modified\": \"Thu, 26 Nov 2026 20:12:08 GMT\"}, ora {\"Last-Modified\": \"Thu, 10 Dec 2026 20:22:44 GMT\", \"ETag\": \"\\\"268314f-6624d568e22da\\\"\", \"Content-Length\": \"40382799\"})\n- SIOPE_BI_SPESE_2025: https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2025.zip (prima {\"Content-Length\": \"78276462\", \"ETag\": \"\\\"4aa676e-661338eeb0b2e\\\"\", \"Last-Modified\": \"Thu, 26 Nov 2026 20:12:09 GMT\"}, ora {\"Last-Modified\": \"Thu, 10 Dec 2026 20:22:44 GMT\", \"ETag\": \"\\\"489f382-6624d5692d211\\\"\", \"Content-Length\": \"76149634\"})\n- SIOPE_BI_SPESE_2026: https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2026.zip (prima {\"Content-Length\": \"75640828\", \"ETag\": \"\\\"4822ffc-661338eed7077\\\"\", \"Last-Modified\": \"Thu, 26 Nov 2026 20:12:09 GMT\"}, ora {\"Last-Modified\": \"Thu, 10 Dec 2026 20:22:44 GMT\", \"ETag\": \"\\\"48881dc-6624d56953759\\\"\", \"Content-Length\": \"76055004\"})\n\nFonti che non hanno risposto:\n- MEDICI_SERVIZI, AMBULATORI: https://asfo.sanita.fvg.it/it/medici/ (risposta <urlopen error timed out>)\n- AGCOM_PROVINCE, AGCOM_DEFINIZIONI: https://geo.agcom.it/reportistica/desi/Survey_Italy_IT_DESI_2026_Data_2025_v2_pub.xlsx (risposta <urlopen error timed out>)\n- ENERGIA_AUE, ENERGIA_COMUNI, ENERGIA_VERTICI: https://serviziogc.regione.fvg.it/geoserver/RIS_ENERG/wfs?version=1.0.0&service=wfs&request=GetFeature&typeName=RIS_ENERG:imp_ftv_agriftv&outputFormat=application/json&srsName=EPSG:4326 (risposta <urlopen error timed out>)\n- Scuole_2026_27: https://usrfvg.regione.fvg.it/export/sites/default/it/home/menu/uffici/Direzione/allegati-direzione/allegati-direzione-2026/ELENCO-scuole-2026-2027.xlsx (risposta <urlopen error timed out>)\n- DRENCHIA25_PAGINE, DRENCHIA25_TABELLE, DRENCHIA25_ENTRATE, DRENCHIA25_SPESE: https://www.comune.drenchia.ud.it/media/files/030034/attachment/ALLEGATI_DELIBERA_CC_06.2026_APPROVAZIONE_CONSUNTIVO_2025.zip (risposta <urlopen error timed out>)\n- Consiglio_regionale: https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx (risposta <urlopen error timed out>)\n- PC_ASSOCIAZIONI: https://www.protezionecivile.fvg.it/en/associazioni (risposta <urlopen error timed out>)\n- NIDI_STRUTTURE, NIDI_COMUNI: https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA27/allegati/20261008_Strutture_per_registro_Regionale_Ottobre_26.xlsx (risposta <urlopen error timed out>)\n- Traffico_autostradale, C26_01_territorio, C26_02_ambiente, C26_03_trasporti, C26_04_operepubbliche, C26_05_energia, C26_06_agricoltura, C26_07_impreseeinnovazione, C26_08_credito, C26_09_commerciointerno, C26_10_commercioestero, C26_11_lavoro, C26_12_turismo, C26_13_contabilitaeconomic, C26_14_elezioni, C26_15_giustizia, C26_16_saluteprotezionesoc, C26_17_istruzione, C26_18_cultura, C26_19_popolazione, C26_20_comportamentifamigl, C26_21_comunitalinguistich, C26_22_confrontiinternazio, Catalogo_tavole_2026: https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/FOGLIA125/allegati/Tavole_e_grafici_2026.zip (risposta <urlopen error timed out>)\n\nFonti che non dichiarano data o versione (non verificabili in automatico):\n- MOP_PROGETTI, MOP_PAGAMENTI, MOP_COSTI, MOP_LOCALIZZAZIONI: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_mop_prg_mon_reg06_01_9999\n- SIOPE_ENTRATE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2024\n- SIOPE_ENTRATE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2025\n- SIOPE_ENTRATE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2026\n- SIOPE_SPESE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2024\n- SIOPE_SPESE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2025\n- SIOPE_SPESE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2026\n- APP_ENTI, APP_PROCEDURE, APP_LOTTI, APP_AGGIUDICAZIONI, APP_FORNITORI, APP_CONTRATTI, APP_TAPPE, APP_ESTRAZIONE: https://data.open-contracting.org/en/publication/117\n- INFANZIA_DATI, INFANZIA_0_2: https://demo.istat.it/app/?i=POS\n- ETA_2019: https://demo.istat.it/app/?i=POS&a=2019\n- ETA_2020: https://demo.istat.it/app/?i=POS&a=2020\n- ETA_2021: https://demo.istat.it/app/?i=POS&a=2021\n- ETA_2022: https://demo.istat.it/app/?i=POS&a=2022\n- ETA_2023: https://demo.istat.it/app/?i=POS&a=2023\n- ETA_2024: https://demo.istat.it/app/?i=POS&a=2024\n- ETA_2025: https://demo.istat.it/app/?i=POS&a=2025\n- ETA_2026: https://demo.istat.it/app/?i=POS&a=2026\n- BD18_S01, BD18_S02, BD18_S03, BD18_S04, BD18_S05, BD18_S06, BD18_S07, BD18_S09, BD18_S10, BD18_S11, BD18_S12, BD18_S13, BD18_S14, BD18_S15, BD18_S16, BD18_S17, BD18_S18, BD18_S19, BD18_S20, BD18_S22, BD18_S23, BD18_S24, BD18_S25, BD18_S26, BD18_S27, BD18_S28, BD18_S29, BD18_S31, BD18_S32, BD18_S33, BD18_S34, BD18_S35, BD18_S36, BD18_S37, BD18_S38, BD18_S39, BD18_S40, BD18_S41, BD18_S42, BD18_S43, BD19_S01, BD19_S03, BD19_S04, BD19_S05, BD19_S06, BD19_S07, BD19_S08, BD19_S09, BD19_S10, BD19_S11, BD19_S12, BD19_S14, BD19_S15, BD19_S16, BD19_S17, BD19_S18, BD19_S19, BD19_S20, BD19_S21, BD19_S22, BD19_S23, BD19_S24, BD19_S25, BD19_S27, BD19_S28, BD19_S29, BD19_S30, BD19_S31, BD19_S32, BD19_S33, BD19_S34, BD19_S36, BD19_S37, BD19_S38, BD19_S39, BD19_S40, BD19_S41, BD19_S42, BD19_S43, BD19_S44, BD19_S45, BD19_S46, BD19_S47, BD19_S48, BD19_S49, BD20_S01, BD20_S03, BD20_S04, BD20_S05, BD20_S06, BD20_S07, BD20_S08, BD20_S09, BD20_S10, BD20_S11, BD20_S12, BD20_S14, BD20_S15, BD20_S16, BD20_S17, BD20_S18, BD20_S19, BD20_S20, BD20_S21, BD20_S22, BD20_S23, BD20_S24, BD20_S25, BD20_S27, BD20_S28, BD20_S29, BD20_S30, BD20_S31, BD20_S32, BD20_S33, BD20_S34, BD20_S36, BD20_S37, BD20_S38, BD20_S39, BD20_S40, BD20_S41, BD20_S42, BD20_S43, BD20_S44, BD20_S45, BD20_S46, BD20_S47, BD20_S48, BD20_S49, BD21_S01, BD21_S03, BD21_S04, BD21_S05, BD21_S06, BD21_S07, BD21_S08, BD21_S09, BD21_S10, BD21_S11, BD21_S12, BD21_S14, BD21_S15, BD21_S16, BD21_S17, BD21_S18, BD21_S19, BD21_S20, BD21_S21, BD21_S22, BD21_S23, BD21_S24, BD21_S25, BD21_S27, BD21_S28, BD21_S29, BD21_S30, BD21_S31, BD21_S32, BD21_S33, BD21_S34, BD21_S36, BD21_S37, BD21_S38, BD21_S39, BD21_S40, BD21_S41, BD21_S42, BD21_S43, BD21_S44, BD21_S45, BD21_S46, BD21_S47, BD21_S48, BD21_S49, BD22_S01, BD22_S03, BD22_S04, BD22_S05, BD22_S06, BD22_S07, BD22_S08, BD22_S09, BD22_S10, BD22_S11, BD22_S12, BD22_S14, BD22_S15, BD22_S16, BD22_S17, BD22_S18, BD22_S19, BD22_S20, BD22_S21, BD22_S22, BD22_S23, BD22_S24, BD22_S25, BD22_S27, BD22_S28, BD22_S29, BD22_S30, BD22_S31, BD22_S32, BD22_S33, BD22_S34, BD22_S36, BD22_S37, BD22_S38, BD22_S39, BD22_S40, BD22_S41, BD22_S42, BD22_S43, BD22_S44, BD22_S45, BD22_S46, BD22_S47, BD22_S48, BD22_S49, BD23_S01, BD23_S03, BD23_S04, BD23_S05, BD23_S06, BD23_S07, BD23_S08, BD23_S09, BD23_S10, BD23_S11, BD23_S12, BD23_S14, BD23_S15, BD23_S16, BD23_S17, BD23_S18, BD23_S19, BD23_S20, BD23_S21, BD23_S22, BD23_S23, BD23_S24, BD23_S25, BD23_S27, BD23_S28, BD23_S29, BD23_S30, BD23_S31, BD23_S32, BD23_S33, BD23_S34, BD23_S36, BD23_S37, BD23_S38, BD23_S39, BD23_S40, BD23_S41, BD23_S42, BD23_S43, BD23_S44, BD23_S45, BD23_S46, BD23_S47, BD23_S48, BD23_S49, BD24_S01, BD24_S03, BD24_S04, BD24_S05, BD24_S06, BD24_S07, BD24_S08, BD24_S09, BD24_S10, BD24_S11, BD24_S12, BD24_S14, BD24_S15, BD24_S16, BD24_S17, BD24_S18, BD24_S19, BD24_S20, BD24_S21, BD24_S22, BD24_S23, BD24_S24, BD24_S25, BD24_S27, BD24_S28, BD24_S29, BD24_S30, BD24_S31, BD24_S32, BD24_S33, BD24_S34, BD24_S36, BD24_S37, BD24_S38, BD24_S39, BD24_S40, BD24_S41, BD24_S42, BD24_S43, BD24_S44, BD24_S45, BD24_S46, BD24_S47, BD24_S48, BD24_S49, BD24_I01, BD24_I03, BD24_I04, BD24_I07, BD25_S01, BD25_S03, BD25_S04, BD25_S05, BD25_S06, BD25_S07, BD25_S08, BD25_S09, BD25_S10, BD25_S11, BD25_S12, BD25_S14, BD25_S15, BD25_S16, BD25_S17, BD25_S18, BD25_S19, BD25_S20, BD25_S21, BD25_S22, BD25_S23, BD25_S24, BD25_S25, BD25_S27, BD25_S28, BD25_S29, BD25_S30, BD25_S31, BD25_S32, BD25_S33, BD25_S34, BD25_S36, BD25_S37, BD25_S38, BD25_S39, BD25_S40, BD25_S41, BD25_S42, BD25_S43, BD25_S44, BD25_S45, BD25_S46, BD25_S47, BD25_S48, BD25_S49, BD25_I01, BD25_I03, BD25_I04, BD25_I07: https://openbdap.rgs.mef.gov.it/it/FET/analizza\n- RUNTS_FVG: https://servizi.lavoro.gov.it/runts/it-it/Lista-enti\n- RUNTS_dettagli_set_2026: https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti\n- Sport_FIDAL: https://www.fidal.it/mappa.php?regione=FVG\n- OMI_COMUNI_FONTE, OMI_ZONE, OMI_QUOTAZIONI, OMI_CONTROLLI: https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Opere pubbliche OpenCUP",
+     "collegamento": "../?pagina=archivio&foglio=Opere_pubbliche_OpenCUP"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Opere pubbliche (OpenCUP)",
+     "misura": "progetti",
+     "prima": null,
+     "dopo": 56077,
+     "differenza": null,
+     "collegamento": "../?pagina=archivio&foglio=Opere_pubbliche_OpenCUP"
+    }
+   ],
+   "commit": "3d2438718d"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: aggiunte le testate regionali del Friuli Venezia Giulia",
+   "descrizione": "Messaggero Veneto, Il Piccolo, Il Gazzettino (Pordenone e Udine), TGR Rai FVG e\nPordenoneToday tramite Google News; UdineToday, TriestePrima, Nordest24, Diario di\nPordenone, Pordenone Oggi e Il Popolo dai loro feed. Nuovo campo «escludi» per\nscartare titoli come le edizioni del giornale radio.",
+   "interessa": [],
+   "valori": [],
+   "commit": "de0bd41d3a"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "metodo",
+   "automatico": false,
+   "titolo": "Notizie: niente stato vecchio per le fonti lette solo dal server in Italia",
+   "descrizione": "",
+   "interessa": [
+    {
+     "nome": "Metodo e fonti",
+     "collegamento": "../?pagina=metodo"
+    }
+   ],
+   "valori": [],
+   "commit": "c1ae341f52"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: ricerche di Google News una alla volta, con nuovo tentativo dopo l'errore 429",
+   "descrizione": "",
+   "interessa": [],
+   "valori": [],
+   "commit": "daddd26e3a"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: LaPresse letta dal server in Italia, Dire anche da lì come riserva",
+   "descrizione": "I computer di GitHub non ricevono risposta da LaPresse e a volte da Dire.\nLe fonti con «server»: «italia» non si leggono più da GitHub.",
+   "interessa": [
+    {
+     "nome": "Metodo e fonti",
+     "collegamento": "../?pagina=metodo"
+    }
+   ],
+   "valori": [],
+   "commit": "a617becb27"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: aggiunte LaPresse, Italpress, Askanews e Agenzia Nova",
+   "descrizione": "LaPresse e Italpress con i loro feed di politica, cronaca, economia ed esteri;\nAskanews e Agenzia Nova tramite Google News, perché non hanno un feed leggibile.\nTolta dai riassunti di LaPresse la coda «Questo articolo … proviene da LaPresse».",
+   "interessa": [],
+   "valori": [],
+   "commit": "7787abd95c"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: titoli corretti per i comunicati ACON letti dal server in Italia",
+   "descrizione": "Il testo del collegamento era generico («news 1»): ora il titolo si prende\ndall'intestazione o dalla prima frase in maiuscolo del comunicato, e le notizie\ngià archiviate vengono corrette alla lettura successiva.",
+   "interessa": [],
+   "valori": [],
+   "commit": "161631bc91"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: ARC e ACON letti da un server in Italia",
+   "descrizione": "Il navigatore non può leggere i siti di Regione e Consiglio (niente CORS) e i\ncomputer di GitHub non ricevono risposta: un piccolo server in Italia li legge\nogni 15 minuti e pubblica il ramo notizie-italia, che la pagina unisce alle\naltre notizie. Installazione con un solo comando\n(scripts/installa_notizie_italia.sh). Tolta la lettura dal navigatore.",
+   "interessa": [],
+   "valori": [],
+   "commit": "213e9a6a1f"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: lettura in diretta di ARC e ACON dal dispositivo di chi visita",
+   "descrizione": "Se i siti della Regione e del Consiglio permettono la lettura da altre pagine\n(CORS), chi apre il sito dall'Italia vede i loro comunicati in diretta, senza\ndoppioni con quelli arrivati da Google News; altrimenti la pagina mostra l'esito\nnell'elenco delle fonti e resta com'è.",
+   "interessa": [
+    {
+     "nome": "Metodo e fonti",
+     "collegamento": "../?pagina=metodo"
+    }
+   ],
+   "valori": [],
+   "commit": "639725a6a1"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: ACON e Senato tramite Google News",
+   "descrizione": "I siti del Consiglio regionale e del Senato non rispondono ai lettori\nautomatici: le loro notizie arrivano dal feed di ricerca di Google News, con\nqualche ora di ritardo. ARC resta fuori finché regione.fvg.it non risponde ai\ncomputer fuori Italia; la pagina lo spiega.",
+   "interessa": [],
+   "valori": [],
+   "commit": "8c9fee6ee0"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: secondo tentativo per i siti lenti, errori più chiari e avviso su ARC e ACON",
+   "descrizione": "",
+   "interessa": [],
+   "valori": [],
+   "commit": "0a4c49df61"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: tutte le notizie, sezione FVG e voce nel menù di tutte le pagine",
+   "descrizione": "- fonti allargate: sezione FVG (ARC, ACON, ANSA FVG, Telefriuli, Il Friuli,\n  Friuli Oggi), agenzie con politica, cronaca, economia ed esteri, Camera e\n  Governo; tolto il Senato, che risponde vuoto ai lettori automatici\n- doppioni riconosciuti per testata, argomenti uniti, archivio di 7 giorni\n- filtro per argomento; la pagina si chiama Notizie\n- voce Notizie nei menù delle pagine, negli script di Meteo e Stradario e\n  scheda nella pagina principale (tema Informazione)\n- il lavoro parte subito quando cambiano fonti o programma",
+   "interessa": [
+    {
+     "nome": "Orari degli autobus",
+     "collegamento": "../orari/"
+    }
+   ],
+   "valori": [],
+   "commit": "fae1cc2cc4"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Aggiunge la pagina Notizie politiche (atlantefvg.it/news)",
+   "descrizione": "Comunicati di Giunta e Consiglio regionale FVG, agenzie di stampa nazionali e\nCamera, Senato e Governo in un solo elenco, con filtri per tipo di fonte, per\nagenzia o fonte e per periodo. Le fonti si leggono ogni 15 minuti e il risultato\nva nel ramo notizie-dati, letto dalla pagina.",
+   "interessa": [
+    {
+     "nome": "Metodo e fonti",
+     "collegamento": "../?pagina=metodo"
+    }
+   ],
+   "valori": [],
+   "commit": "5c54c31101"
+  },
   {
    "data": "2026-12-16",
    "tipo": "dati",
@@ -16,7 +185,7 @@
     }
    ],
    "valori": [],
-   "commit": "2c911a28ed"
+   "commit": "fc66eb5520"
   },
   {
    "data": "2026-12-14",
@@ -8135,10 +8304,10 @@
    "id": "Opere_pubbliche_OpenCUP",
    "nome": "Opere pubbliche OpenCUP",
    "ambito": "Governo e settore pubblico",
-   "righe": 64356,
-   "consultazione": "2026-11-30",
+   "righe": 64591,
+   "consultazione": "2026-12-17",
    "periodo": null,
-   "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-11-15, licenza CC BY 4.0"
+   "fonte": "OpenCUP, Presidenza del Consiglio dei ministri (DIPE), open data Nord Est aggiornati al 2026-12-01, licenza CC BY 4.0"
   }
  ]
 }

@@ -26,7 +26,7 @@
  },
  "https://idrogeo.isprambiente.it/app/": {
   "Content-Length": "11423",
-  "Last-Modified": "Mon, 09 Nov 2026 18:11:34 GMT"
+  "Last-Modified": "Fri, 13 Nov 2026 16:18:24 GMT"
  },
  "https://openbdap.rgs.mef.gov.it/it/FET/analizza": {},
  "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti": {},
@@ -43,7 +43,7 @@
   "Last-Modified": "Thu, 08 Oct 2026 09:58:48 GMT"
  },
  "https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html": {
-  "Last-Modified": "Mon, 30 Nov 2026 17:11:59 GMT"
+  "Last-Modified": "Thu, 17 Dec 2026 15:27:39 GMT"
  },
  "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx": {},
  "https://www.fidal.it/mappa.php?regione=FVG": {},
@@ -58,7 +58,7 @@
  },
  "https://www.istat.it/storage/codici-unita-amministrative/Elenco-comuni-italiani.csv": {
   "Content-Length": "1126843",
-  "ETag": "\"65b38a82-1131bb:dtagent10349261020121938M1rm:dtagent10349261020121938M1rm\"",
+  "ETag": "\"65b38a82-1131bb:dtagent10351261123132658gSqf:dtagent10351261123132658gSqf\"",
   "Last-Modified": "Fri, 26 Jan 2024 10:33:36 GMT"
  },
  "https://www.protezionecivile.fvg.it/en/associazioni": {},
@@ -72,24 +72,24 @@
   "Last-Modified": "Mon, 21 Sep 2026 09:01:39 GMT"
  },
  "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ANAGRAFICHE.zip": {
-  "Content-Length": "862260",
-  "ETag": "\"d2834-661338edf3003\"",
-  "Last-Modified": "Thu, 26 Nov 2026 20:12:08 GMT"
+  "Content-Length": "862427",
+  "ETag": "\"d28db-6624d56862bca\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:22:43 GMT"
  },
  "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_ENTRATE.2026.zip": {
-  "Content-Length": "36433428",
-  "ETag": "\"22bee14-661338ee5e6c5\"",
-  "Last-Modified": "Thu, 26 Nov 2026 20:12:08 GMT"
+  "Content-Length": "40382799",
+  "ETag": "\"268314f-6624d568e22da\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:22:44 GMT"
  },
  "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2025.zip": {
-  "Content-Length": "78276462",
-  "ETag": "\"4aa676e-661338eeb0b2e\"",
-  "Last-Modified": "Thu, 26 Nov 2026 20:12:09 GMT"
+  "Content-Length": "76149634",
+  "ETag": "\"489f382-6624d5692d211\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:22:44 GMT"
  },
  "https://www.siope.it/Siope/documenti/siope2/open/last/SIOPE_USCITE.2026.zip": {
-  "Content-Length": "75640828",
-  "ETag": "\"4822ffc-661338eed7077\"",
-  "Last-Modified": "Thu, 26 Nov 2026 20:12:09 GMT"
+  "Content-Length": "76055004",
+  "ETag": "\"48881dc-6624d56953759\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:22:44 GMT"
  },
  "https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm": {}
 }
