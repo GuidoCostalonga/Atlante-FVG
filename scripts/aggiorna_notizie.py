@@ -152,9 +152,9 @@ def scarica(url):
         try:
             return _scarica(url)
         except IOError as e:
-            if tentativo or 'errore 4' in str(e):
+            if tentativo or ('errore 4' in str(e) and 'errore 429' not in str(e)):
                 raise
-            time.sleep(10)
+            time.sleep(30 if 'errore 429' in str(e) else 10)  # 429: troppe richieste (Google News), si aspetta di più
 
 
 def _scarica(url):
@@ -321,8 +321,15 @@ def main(precedente_file, nuovo_file):
 
     # le fonti con «server»: «italia» le legge solo il server in Italia (scripts/notizie_italia.py)
     attive = [f for f in fonti if f.get('attiva', True) and f.get('indirizzo') and f.get('server') != 'italia']
+    dirette = [f for f in attive if not f.get('googleNews')]
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
-        esiti = dict(zip([f['id'] for f in attive], pool.map(lambda f: _prova(leggi_fonte, f), attive)))
+        esiti = dict(zip([f['id'] for f in dirette], pool.map(lambda f: _prova(leggi_fonte, f), dirette)))
+    # Google News risponde 429 se riceve più ricerche insieme: una alla volta, con una pausa
+    for f in attive:
+        if f.get('googleNews'):
+            esiti[f['id']] = _prova(leggi_fonte, f)
+            time.sleep(5)
+    esiti = {f['id']: esiti[f['id']] for f in attive}
 
     righe_esito = []
     for f in attive:
