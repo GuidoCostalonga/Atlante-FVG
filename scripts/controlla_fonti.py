@@ -17,7 +17,7 @@ from pathlib import Path
 RADICE = Path(__file__).resolve().parent.parent
 STATO = RADICE / 'dati' / 'fonti_manuali.json'
 # fogli che i flussi automatici già aggiornano: non vanno controllati qui
-AUTOMATICI = re.compile(r'dati\.friuliveneziagiulia\.it/api/views|elezioniamministratori\.regione\.fvg\.it|busone|opencup|socrata', re.I)
+AUTOMATICI = re.compile(r'dati\.friuliveneziagiulia\.it/api/(v3/)?views|elezioniamministratori\.regione\.fvg\.it|busone|opencup|socrata', re.I)
 UA = {'User-Agent': 'AtlanteFVG/1.0 (+https://atlantefvg.it/)'}
 
 
