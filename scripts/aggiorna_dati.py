@@ -31,7 +31,9 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 PAGINA = RADICE / 'index.html'
-PORTALE = 'https://www.dati.friuliveneziagiulia.it/api/views/{}/rows.csv?accessType=DOWNLOAD'
+# Esportazione completa SODA3: il vecchio indirizzo /api/views/{id}/rows.csv (SODA1) è stato tolto dal portale
+# il 16/12/2026 e risponde 410; per i dati pubblici l'esportazione completa non chiede autenticazione.
+PORTALE = 'https://www.dati.friuliveneziagiulia.it/api/v3/views/{}/export.csv'
 ANAGRAFE = 'https://elezioniamministratori.regione.fvg.it/distribuzione/json/'
 
 # foglio: (collegamento ai comuni, gruppo); l'indirizzo sul portale è quello indicato come fonte nell'indice dei fogli
@@ -351,7 +353,7 @@ def main():
         if (foglio not in solo) if solo else (gruppo not in gruppi):
             continue
         f = indice.get(foglio)
-        ident = re.search(r'/api/views/([a-z0-9]{4}-[a-z0-9]{4})/', (f or {}).get('fonte') or '')
+        ident = re.search(r'/api/(?:v3/)?views/([a-z0-9]{4}-[a-z0-9]{4})/', (f or {}).get('fonte') or '')
         if not f or not ident:
             problemi.append(f'{foglio}: non è nell\'indice della pagina o non ha l\'indirizzo del portale')
             continue
