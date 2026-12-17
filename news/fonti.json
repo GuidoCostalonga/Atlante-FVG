@@ -1,5 +1,5 @@
 {
-  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. «googleNews»: feed di ricerca di Google News, usato per i siti che non rispondono ai lettori automatici (ACON, Senato, Askanews, Agenzia Nova); dal titolo si toglie il nome del sito e gli eventuali «togliDalTitolo». «nota» compare nella pagina.",
+  "nota": "Fonti della pagina Notizie (atlantefvg.it/news/). Ogni voce è un feed: «gruppo» riunisce i feed della stessa testata (stessa sigla e niente doppioni fra le sue sezioni), «argomento» alimenta il filtro per argomento, «categoria» è una di FVG, Agenzie, Istituzioni. «googleNews»: feed di ricerca di Google News, usato per i siti che non rispondono ai lettori automatici (ACON, Senato, Askanews, Agenzia Nova); dal titolo si toglie il nome del sito e gli eventuali «togliDalTitolo». «nota» compare nella pagina. «escludi»: espressioni regolari sui titoli da scartare.",
   "fonti": [
     {
       "id": "arc",
@@ -71,6 +71,155 @@
       "categoria": "FVG",
       "attiva": true,
       "colore": "#00639A"
+    },
+    {
+      "id": "messaggero",
+      "gruppo": "messaggero",
+      "sigla": "MV",
+      "nome": "Messaggero Veneto",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Amessaggeroveneto.it+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#1D4ED8",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito non pubblica un feed leggibile"
+    },
+    {
+      "id": "piccolo",
+      "gruppo": "piccolo",
+      "sigla": "PIC",
+      "nome": "Il Piccolo",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Ailpiccolo.it+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#334155",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito non pubblica un feed leggibile"
+    },
+    {
+      "id": "gazzettino-pordenone",
+      "gruppo": "gazzettino",
+      "sigla": "GAZ",
+      "nome": "Il Gazzettino · Pordenone",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Ailgazzettino.it%2Fnordest%2Fpordenone+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#A16207",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il feed del giornale mescola Veneto e Friuli"
+    },
+    {
+      "id": "gazzettino-udine",
+      "gruppo": "gazzettino",
+      "sigla": "GAZ",
+      "nome": "Il Gazzettino · Udine",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Ailgazzettino.it%2Fnordest%2Fudine+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#A16207",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il feed del giornale mescola Veneto e Friuli"
+    },
+    {
+      "id": "rai-fvg",
+      "gruppo": "rai-fvg",
+      "sigla": "TGR",
+      "nome": "TGR Rai Friuli Venezia Giulia",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Arainews.it%2Ftgr%2Ffvg+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#0369A1",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito non pubblica un feed leggibile",
+      "escludi": [
+        "^Edizione del ",
+        "^Risultati della Ricerca",
+        "^TGR Friuli Venezia Giulia$"
+      ]
+    },
+    {
+      "id": "udinetoday",
+      "gruppo": "udinetoday",
+      "sigla": "UDT",
+      "nome": "UdineToday",
+      "indirizzo": "https://www.udinetoday.it/rss",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#DC2626"
+    },
+    {
+      "id": "pordenonetoday",
+      "gruppo": "pordenonetoday",
+      "sigla": "PNT",
+      "nome": "PordenoneToday",
+      "indirizzo": "https://news.google.com/rss/search?q=site%3Apordenonetoday.it+when%3A7d&hl=it&gl=IT&ceid=IT%3Ait",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#E11D48",
+      "googleNews": true,
+      "nota": "tramite Google News, con qualche ora di ritardo: il sito rifiuta i lettori automatici"
+    },
+    {
+      "id": "triesteprima",
+      "gruppo": "triesteprima",
+      "sigla": "TSP",
+      "nome": "TriestePrima",
+      "indirizzo": "https://www.triesteprima.it/rss",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#EA580C"
+    },
+    {
+      "id": "nordest24",
+      "gruppo": "nordest24",
+      "sigla": "N24",
+      "nome": "Nordest24",
+      "indirizzo": "https://www.nordest24.it/feed.xml",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#15803D"
+    },
+    {
+      "id": "diario-pordenone",
+      "gruppo": "diario-pordenone",
+      "sigla": "DPN",
+      "nome": "Diario di Pordenone",
+      "indirizzo": "https://diariodipordenone.it/feed.xml",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#7C3AED"
+    },
+    {
+      "id": "pordenoneoggi",
+      "gruppo": "pordenoneoggi",
+      "sigla": "PNO",
+      "nome": "Pordenone Oggi",
+      "indirizzo": "https://pordenoneoggi.it/feed/",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#DB2777"
+    },
+    {
+      "id": "popolo-pordenone",
+      "gruppo": "popolo-pordenone",
+      "sigla": "POP",
+      "nome": "Il Popolo (settimanale diocesano di Pordenone)",
+      "indirizzo": "https://ilpopolopordenone.it/feed/",
+      "metodo": "rss",
+      "categoria": "FVG",
+      "attiva": true,
+      "colore": "#92400E"
     },
     {
       "id": "ansa-politica",

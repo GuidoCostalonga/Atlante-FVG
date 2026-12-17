@@ -302,6 +302,9 @@ def leggi_fonte(f):
             for regola in f.get('togliDalTitolo', []):
                 t = re.sub(regola, '', t)
             n['titolo'], n['testo'] = t.strip(), ''
+    # «escludi»: espressioni regolari sui titoli da scartare (per esempio le edizioni del giornale radio)
+    if f.get('escludi'):
+        notizie = [n for n in notizie if not any(re.search(r, n['titolo']) for r in f['escludi'])]
     return notizie
 
 
