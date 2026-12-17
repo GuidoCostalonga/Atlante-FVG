@@ -147,9 +147,20 @@ def impronta(fonte, guid, collegamento, titolo, data):
 # ---------------------------------------------------------------- lettura delle fonti
 
 def scarica(url):
+    # siti lenti (Regione): un secondo tentativo dopo una pausa, come nel lavoro dei Bandi
+    for tentativo in range(2):
+        try:
+            return _scarica(url)
+        except IOError as e:
+            if tentativo or 'errore 4' in str(e):
+                raise
+            time.sleep(10)
+
+
+def _scarica(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'it-IT,it;q=0.9'})
     try:
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=45) as r:
             corpo = r.read()
             if not corpo:
                 raise IOError(f'Il sito ha risposto senza contenuto (codice {r.status}): forse blocca i lettori automatici')
@@ -157,9 +168,16 @@ def scarica(url):
     except urllib.error.HTTPError as e:
         raise IOError(f'Il sito ha risposto con errore {e.code}') from None
     except urllib.error.URLError as e:
-        raise IOError(f'Sito non raggiungibile ({e.reason})') from None
+        motivo = str(e.reason)
+        if 'timed out' in motivo:
+            raise IOError('Il sito non ha risposto entro 45 secondi') from None
+        if 'reset' in motivo or 'refused' in motivo:
+            raise IOError('Il sito ha chiuso la connessione') from None
+        raise IOError(f'Sito non raggiungibile ({motivo})') from None
+    except ConnectionError:
+        raise IOError('Il sito ha chiuso la connessione') from None
     except TimeoutError:
-        raise IOError('Il sito non ha risposto entro 20 secondi') from None
+        raise IOError('Il sito non ha risposto entro 45 secondi') from None
 
 
 def leggi_rss(corpo, base):

@@ -125,6 +125,7 @@
   <section class="riquadro" aria-labelledby="titoloFonti">
     <h2 id="titoloFonti">Fonti e ultimo aggiornamento</h2>
     <p class="nota">Le fonti si leggono ogni 15 minuti. Se una fonte non risponde, le altre continuano ad aggiornarsi e qui compare l'errore. Il Senato non c'è perché il suo sito risponde vuoto a tutti i lettori automatici; Askanews non pubblica un feed.</p>
+    <p class="avviso" id="avvisoRegione" style="margin-top:10px" hidden>I siti della Regione (ARC) e del Consiglio regionale (ACON) in questo momento non rispondono ai computer di GitHub da cui parte l'aggiornamento automatico. Le notizie della Giunta e del Consiglio arrivano comunque da ANSA FVG e dalle testate friulane; ARC e ACON tornano da sole appena i siti rispondono.</p>
     <ul class="fonti" id="fonti"></ul>
   </section>
 
@@ -281,6 +282,9 @@
   }
 
   function disegnaFonti() {
+    const st = D.stato || {};
+    const ko = id => !!(st[id] && st[id].ultimoErrore && (!st[id].ultimoSuccesso || st[id].ultimoTentativo > st[id].ultimoSuccesso));
+    $('avvisoRegione').hidden = !(ko('arc') || ko('acon'));
     const ordine = { 'FVG': 0, 'Agenzie': 1, 'Istituzioni': 2 };
     $('fonti').innerHTML = D.fonti.filter(f => f.attiva && f.indirizzo).sort((a, b) => ordine[a.categoria] - ordine[b.categoria]).map(f => {
       const s = (D.stato || {})[f.id] || {};
