@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notizie politiche · Atlante FVG</title>
+<meta name="description" content="Le notizie politiche di Regione FVG, agenzie di stampa e istituzioni nazionali in un solo elenco, aggiornato ogni 15 minuti, con filtri per tipo di fonte e per agenzia.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://atlantefvg.it/news/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<meta name="theme-color" content="#0B3359">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Atlante FVG">
+<meta property="og:url" content="https://atlantefvg.it/news/">
+<meta property="og:title" content="Notizie politiche · Atlante FVG">
+<meta property="og:description" content="Regione FVG, agenzie di stampa e istituzioni nazionali in un solo elenco, aggiornato ogni 15 minuti.">
+<meta property="og:image" content="https://atlantefvg.it/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Atlante FVG con la scritta: i 215 comuni del Friuli Venezia Giulia">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlante FVG","item":"https://atlantefvg.it/"},{"@type":"ListItem","position":2,"name":"Notizie politiche","item":"https://atlantefvg.it/news/"}]}</script>
+<script data-goatcounter="https://guidocostalonga.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="/consenso.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../pagine.css">
+<style>
+  .gruppo + .gruppo { margin-top: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .chips button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #CBD8E6; background: #fff; font: inherit; font-size: 14px; font-weight: 600; color: var(--blu-medio); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .chips button:hover { background: var(--blu-tenue); }
+  .chips button[aria-pressed="true"] { background: var(--blu); border-color: var(--blu); color: #fff; }
+  .chips button .n { font-size: 12px; font-weight: 500; opacity: .8; }
+  .chips button .punto { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+  .riga-filtri { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 14px; }
+  @media (min-width: 640px) { .riga-filtri { grid-template-columns: minmax(0, 16rem) minmax(0, 1fr); align-items: end; } }
+  .scelta { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; cursor: pointer; }
+  .scelta input { width: 20px; height: 20px; accent-color: var(--blu-chiaro); }
+  .esito { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+  .giorno { font-family: var(--serif); font-size: 1.05rem; color: var(--blu); margin: 18px 0 8px; }
+  .giorno:first-child { margin-top: 4px; }
+  .elenco { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .notizia { background: var(--carta); border: 1px solid var(--linea); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+  .notizia.nuova { border-left: 4px solid var(--oro); }
+  .testa { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--testo-3); }
+  .sigla { display: inline-flex; align-items: center; border-radius: 6px; padding: 2px 8px; font-size: 12px; font-weight: 700; letter-spacing: .03em; }
+  .notizia h3 { font-family: var(--serif); font-size: 1.08rem; line-height: 1.35; font-weight: 600; }
+  .notizia h3 a { color: var(--blu); text-decoration: none; }
+  .notizia h3 a:hover { text-decoration: underline; }
+  .notizia p { margin: 0; color: var(--testo-2); font-size: 14.5px; }
+  .azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .azioni .btn { min-height: 40px; padding: 6px 12px; font-size: 13.5px; }
+  .vuoto { text-align: center; padding: 28px 16px; }
+  .vuoto p { margin: 0 0 12px; }
+  .altre { display: flex; justify-content: center; margin-top: 16px; }
+  .fonti { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 768px) { .fonti { grid-template-columns: 1fr 1fr; } }
+  .fonti li { border: 1px solid var(--linea); border-radius: 10px; padding: 10px 12px; font-size: 14px; display: flex; flex-direction: column; gap: 2px; }
+  .fonti .nome { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+  .fonti .ok { color: var(--verde); font-size: 13px; }
+  .fonti .ko { color: var(--rosso); font-size: 13px; }
+  .fonti .spenta { color: var(--testo-3); font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="testata"><div class="testata-dentro">
+  <a class="marchio" href="../" aria-label="Atlante FVG, pagina iniziale"><img src="../logo.webp" alt="Atlante FVG" width="113" height="40"></a>
+  <details class="menu-mob"><summary>Menù</summary><nav aria-label="Pagine dell'Atlante">
+    <a href="../">Inizio</a><a href="../?pagina=mappe">Mappe</a><a href="../?pagina=confronto">Confronto fra comuni</a><a href="../?pagina=comuni">Comuni</a><a href="../?pagina=archivio">Archivio dei dati</a><a href="../?pagina=autobus">Autobus in tempo reale</a><a href="../orari/">Orari degli autobus</a><a href="../?pagina=ambiente">Allerte e qualità dell'aria</a><a href="../meteo/">Meteo</a><a href="./" aria-current="page">Notizie politiche</a><a href="../bandi/">Bandi e avvisi</a><a href="../opere/">Opere pubbliche</a><a href="../pnrr/">PNRR</a><a href="../bilancio-regionale/">Bilancio della Regione</a><a href="../consiglio/">Consiglio regionale</a><a href="../finanziamenti/">Finanziamenti regionali</a><a href="../servizi/">Servizi sul territorio</a><a href="../strutture/">Strutture ricettive</a><a href="../stradario/">Stradario</a><a href="../catasto/">Catasto</a><a href="../aggiornamenti/">Cosa è cambiato</a><a href="../?pagina=metodo">Metodo e fonti</a>
+  </nav></details>
+</div></header>
+<main class="contenuto">
+  <nav class="percorso" aria-label="Percorso"><a href="../">Atlante FVG</a> › Notizie politiche</nav>
+  <section class="intro">
+    <h1>Notizie politiche</h1>
+    <p>I comunicati della Giunta e del Consiglio regionale del Friuli Venezia Giulia, le notizie politiche delle agenzie di stampa nazionali e i comunicati di Camera, Senato e Governo, in un solo elenco dal più recente. Ogni notizia rimanda al testo originale.</p>
+    <p class="nota" id="aggiornato" role="status" aria-live="polite"><span class="rotella" aria-hidden="true"></span> Lettura delle notizie in corso…</p>
+  </section>
+
+  <section class="riquadro" aria-labelledby="titoloFiltri">
+    <h2 id="titoloFiltri" class="sr-only">Filtri</h2>
+    <div class="gruppo">
+      <span class="etichetta" id="etTipo">Tipo di fonte</span>
+      <div class="chips" role="group" aria-labelledby="etTipo" id="tipi"></div>
+    </div>
+    <div class="gruppo">
+      <span class="etichetta" id="etFonte">Agenzia o fonte</span>
+      <div class="chips" role="group" aria-labelledby="etFonte" id="fontiFiltro"></div>
+    </div>
+    <div class="riga-filtri">
+      <div>
+        <label class="etichetta" for="periodo">Periodo</label>
+        <select id="periodo" class="campo">
+          <option value="oggi">Oggi</option>
+          <option value="2">Oggi e ieri</option>
+          <option value="7">Ultimi 7 giorni</option>
+          <option value="">Ultimi 30 giorni</option>
+        </select>
+      </div>
+      <div><label class="scelta"><input type="checkbox" id="soloNuove"> Solo le notizie arrivate dopo la mia ultima visita <span class="nota" id="nNuove"></span></label></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="titoloElenco">
+    <div class="esito">
+      <h2 id="titoloElenco">Notizie</h2>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <span class="nota" id="esito" aria-live="polite"></span>
+        <button type="button" class="btn btn-secondario" id="aggiorna">Aggiorna</button>
+        <button type="button" class="btn btn-secondario" id="copiaLink">Copia link</button>
+      </div>
+    </div>
+    <div id="elenco" style="margin-top:6px"></div>
+    <div class="altre" id="altreBox" hidden><button type="button" class="btn btn-secondario" id="altre">Mostra altre notizie</button></div>
+    <div class="riquadro vuoto" id="vuoto" hidden><p id="vuotoTesto"></p><button type="button" class="btn btn-primario" id="azzera">Mostra tutte le notizie</button></div>
+    <div class="errore" id="errore" hidden></div>
+  </section>
+
+  <section class="riquadro" aria-labelledby="titoloFonti">
+    <h2 id="titoloFonti">Fonti e ultimo aggiornamento</h2>
+    <p class="nota">Le fonti si leggono ogni 15 minuti. Se una fonte non risponde, le altre continuano ad aggiornarsi e qui compare l'errore.</p>
+    <ul class="fonti" id="fonti"></ul>
+  </section>
+
+  <section class="riquadro" aria-labelledby="titoloMetodo">
+    <h2 id="titoloMetodo">Come funziona</h2>
+    <p class="nota">Le notizie arrivano dai feed RSS pubblici delle fonti e, per il Consiglio regionale e la Camera, dalla pagina dei comunicati. Titolo, data e prime righe sono quelli pubblicati dalla fonte; il testo completo è sul sito originale, che fa fede. Si tengono le notizie degli ultimi 30 giorni; la stessa notizia ripresa due volte dalla stessa fonte compare una volta sola. I filtri e la data dell'ultima visita restano su questo dispositivo e non vengono inviati a nessuno.</p>
+  </section>
+</main>
+<footer class="piede"><div class="piede-dentro">
+  <div><strong>Atlante FVG</strong><br>I comuni del Friuli Venezia Giulia, con fonte e data di ogni dato.</div>
+  <div><a href="../">Pagina iniziale</a> · <a href="../bandi/">Bandi e avvisi</a> · <a href="../?pagina=metodo">Metodo e fonti</a></div>
+</div></footer>
+<script>
+(() => {
+  const DATI = 'https://raw.githubusercontent.com/GuidoCostalonga/Atlante-FVG/notizie-dati/notizie.json';
+  const PER_PAGINA = 40;
+  const TIPI = [['', 'Tutte'], ['Regione FVG', 'Regione FVG'], ['Agenzie', 'Agenzie di stampa'], ['Istituzioni', 'Istituzioni nazionali']];
+  const CHIAVE_VISITA = 'atlante-fvg:news-ultima-visita';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmtGiorno = new Intl.DateTimeFormat('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Rome' });
+  const fmtOra = new Intl.DateTimeFormat('it-IT', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome' });
+  const fmtData = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Europe/Rome' });
+  const giornoDi = ms => fmtData.format(new Date(ms));
+  const oggi = () => giornoDi(Date.now());
+  const ieri = () => giornoDi(Date.now() - 864e5);
+  function quando(ms) {
+    if (!ms) return 'mai';
+    const g = giornoDi(ms), ora = fmtOra.format(new Date(ms));
+    if (g === oggi()) return 'oggi alle ' + ora;
+    if (g === ieri()) return 'ieri alle ' + ora;
+    return fmtGiorno.format(new Date(ms)) + ' alle ' + ora;
+  }
+  // testo bianco o nero sul colore della fonte, scelto per il contrasto
+  function testoSu(hex) {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return '#fff';
+    const [r, g, b] = [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16) / 255).map(c => c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4);
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.4 ? '#111' : '#fff';
+  }
+
+  let D = null, mostrate = PER_PAGINA;
+  const ST = { tipo: '', fonte: '', periodo: '2', soloNuove: false };
+  let ultimaVisita = 0;
+  try { ultimaVisita = +localStorage.getItem(CHIAVE_VISITA) || 0; } catch (e) { /* memoria non disponibile */ }
+
+  function leggiURL() {
+    const p = new URLSearchParams(location.search);
+    ST.tipo = TIPI.some(t => t[0] === p.get('tipo')) ? p.get('tipo') : '';
+    ST.fonte = p.get('fonte') || '';
+    ST.periodo = ['oggi', '2', '7', ''].includes(p.get('periodo') ?? 'x') ? p.get('periodo') : '2';
+    ST.soloNuove = p.get('nuove') === '1';
+  }
+  function scriviURL() {
+    const u = new URL(location.href), p = u.searchParams;
+    ['tipo', 'fonte', 'periodo', 'nuove'].forEach(k => p.delete(k));
+    if (ST.tipo) p.set('tipo', ST.tipo);
+    if (ST.fonte) p.set('fonte', ST.fonte);
+    if (ST.periodo !== '2') p.set('periodo', ST.periodo);
+    if (ST.soloNuove) p.set('nuove', '1');
+    history.replaceState(null, '', u.pathname + (p.toString() ? '?' + p : '') + u.hash);
+  }
+
+  const fontiDi = () => (D ? D.fonti.filter(f => f.attiva && f.indirizzo) : []);
+  const fonteById = id => (D ? D.fonti.find(f => f.id === id) : null);
+  function dentroPeriodo(n) {
+    if (ST.periodo === '') return true;
+    if (ST.periodo === 'oggi') return giornoDi(n.data) === oggi();
+    return giornoDi(n.data) >= giornoDi(Date.now() - (+ST.periodo - 1) * 864e5);
+  }
+  function filtrate(ignora) {
+    return D.notizie.filter(n => {
+      const f = fonteById(n.fonte); if (!f) return false;
+      if (ignora !== 'tipo' && ST.tipo && f.categoria !== ST.tipo) return false;
+      if (ignora !== 'fonte' && ST.fonte && n.fonte !== ST.fonte) return false;
+      if (!dentroPeriodo(n)) return false;
+      if (ST.soloNuove && !(n.salvata > ultimaVisita)) return false;
+      return true;
+    });
+  }
+
+  function disegnaFiltri() {
+    const perTipo = filtrate('tipo');
+    $('tipi').innerHTML = TIPI.map(([v, et]) => {
+      const n = v ? perTipo.filter(x => (fonteById(x.fonte) || {}).categoria === v).length : perTipo.length;
+      return `<button type="button" data-tipo="${esc(v)}" aria-pressed="${ST.tipo === v}">${esc(et)} <span class="n num">${n}</span></button>`;
+    }).join('');
+    const perFonte = filtrate('fonte');
+    const visibili = fontiDi().filter(f => !ST.tipo || f.categoria === ST.tipo);
+    if (ST.fonte && !visibili.some(f => f.id === ST.fonte)) ST.fonte = '';
+    $('fontiFiltro').innerHTML = `<button type="button" data-fonte="" aria-pressed="${!ST.fonte}">Tutte <span class="n num">${perFonte.filter(x => !ST.tipo || (fonteById(x.fonte) || {}).categoria === ST.tipo).length}</span></button>` +
+      visibili.map(f => {
+        const n = perFonte.filter(x => x.fonte === f.id).length;
+        return `<button type="button" data-fonte="${esc(f.id)}" aria-pressed="${ST.fonte === f.id}" title="${esc(f.nome)}"><span class="punto" style="background:${esc(f.colore)}" aria-hidden="true"></span>${esc(f.sigla)} <span class="n num">${n}</span></button>`;
+      }).join('');
+    $('periodo').value = ST.periodo;
+    $('soloNuove').checked = ST.soloNuove;
+    const nuove = D.notizie.filter(n => ultimaVisita && n.salvata > ultimaVisita).length;
+    $('nNuove').textContent = ultimaVisita ? `(${nuove})` : '';
+  }
+
+  function scheda(n) {
+    const f = fonteById(n.fonte), nuova = ultimaVisita && n.salvata > ultimaVisita;
+    const testoCond = encodeURIComponent(`${n.titolo}\n${n.collegamento}`);
+    return `<li class="notizia${nuova ? ' nuova' : ''}">
+      <div class="testa"><span class="sigla" style="background:${esc(f.colore)};color:${testoSu(f.colore)}" title="${esc(f.nome)}">${esc(f.sigla)}</span>
+        <span class="num">${esc(fmtOra.format(new Date(n.data)))}</span><span>${esc(f.nome)}</span>${nuova ? '<span class="sr-only">, nuova</span>' : ''}</div>
+      <h3><a href="${esc(n.collegamento)}" target="_blank" rel="noopener">${esc(n.titolo)}</a></h3>
+      ${n.testo ? `<p>${esc(n.testo)}</p>` : ''}
+      <div class="azioni">
+        <a class="btn btn-secondario" href="${esc(n.collegamento)}" target="_blank" rel="noopener">Apri l'originale</a>
+        <a class="btn btn-secondario" href="https://wa.me/?text=${testoCond}" target="_blank" rel="noopener">Condividi su WhatsApp</a>
+      </div></li>`;
+  }
+
+  function disegna() {
+    disegnaFiltri();
+    const elenco = filtrate();
+    $('esito').textContent = elenco.length === 1 ? '1 notizia' : `${elenco.length.toLocaleString('it-IT')} notizie`;
+    $('vuoto').hidden = elenco.length > 0;
+    if (!elenco.length) {
+      $('vuotoTesto').textContent = ST.soloNuove ? 'Nessuna notizia nuova dopo la tua ultima visita con questi filtri.' : 'Nessuna notizia con questi filtri nel periodo scelto.';
+    }
+    let html = '', giorno = null, aperta = false;
+    elenco.slice(0, mostrate).forEach(n => {
+      const g = giornoDi(n.data);
+      if (g !== giorno) {
+        if (aperta) html += '</ul>';
+        const et = g === oggi() ? 'Oggi' : g === ieri() ? 'Ieri' : fmtGiorno.format(new Date(n.data));
+        html += `<h3 class="giorno">${esc(et.charAt(0).toUpperCase() + et.slice(1))}</h3><ul class="elenco">`;
+        giorno = g; aperta = true;
+      }
+      html += scheda(n);
+    });
+    if (aperta) html += '</ul>';
+    $('elenco').innerHTML = html;
+    $('altreBox').hidden = elenco.length <= mostrate;
+    scriviURL();
+  }
+
+  function disegnaFonti() {
+    const ordine = { 'Regione FVG': 0, 'Agenzie': 1, 'Istituzioni': 2 };
+    $('fonti').innerHTML = D.fonti.slice().sort((a, b) => ordine[a.categoria] - ordine[b.categoria]).map(f => {
+      const s = (D.stato || {})[f.id] || {};
+      let riga;
+      if (!f.attiva || !f.indirizzo) riga = '<span class="spenta">Non letta: indirizzo del feed non disponibile</span>';
+      else if (s.ultimoErrore && (!s.ultimoSuccesso || s.ultimoTentativo > s.ultimoSuccesso)) riga = `<span class="ko">Errore all'ultimo tentativo (${esc(quando(s.ultimoTentativo))}): ${esc(s.ultimoErrore)}</span>` + (s.ultimoSuccesso ? `<span class="nota">Ultima lettura riuscita: ${esc(quando(s.ultimoSuccesso))}</span>` : '');
+      else riga = `<span class="ok">Aggiornata ${esc(quando(s.ultimoSuccesso))}</span>`;
+      const link = f.indirizzo ? ` · <a href="${esc(f.indirizzo)}" target="_blank" rel="noopener">${f.metodo === 'html' ? 'pagina' : 'feed'}</a>` : '';
+      return `<li><span class="nome"><span class="sigla" style="background:${esc(f.colore)};color:${testoSu(f.colore)}">${esc(f.sigla)}</span>${esc(f.nome)}</span><span class="nota">${esc(f.categoria)}${link}</span>${riga}</li>`;
+    }).join('');
+  }
+
+  async function carica(manuale) {
+    $('errore').hidden = true;
+    try {
+      const r = await fetch(DATI + '?v=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+      if (r.status === 404) throw new Error('vuoto');
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      D = await r.json();
+      $('aggiornato').textContent = `Aggiornamento automatico ogni 15 minuti. Ultimo: ${quando(D.aggiornato)}.`;
+      disegna(); disegnaFonti();
+      if (manuale) $('esito').textContent += ' · aggiornate';
+    } catch (e) {
+      $('aggiornato').textContent = '';
+      $('errore').hidden = false;
+      $('errore').textContent = e.message === 'vuoto'
+        ? 'Le notizie non sono ancora pronte: arrivano con il primo aggiornamento automatico, entro mezz\'ora.'
+        : 'Non riesco a leggere le notizie in questo momento. Controlla la connessione e tocca «Aggiorna».';
+    }
+  }
+
+  $('tipi').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.tipo = b.dataset.tipo; mostrate = PER_PAGINA; disegna(); });
+  $('fontiFiltro').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.fonte = b.dataset.fonte; mostrate = PER_PAGINA; disegna(); });
+  $('periodo').addEventListener('change', e => { ST.periodo = e.target.value; mostrate = PER_PAGINA; disegna(); });
+  $('soloNuove').addEventListener('change', e => { ST.soloNuove = e.target.checked; mostrate = PER_PAGINA; disegna(); });
+  $('altre').addEventListener('click', () => { mostrate += PER_PAGINA; disegna(); });
+  $('azzera').addEventListener('click', () => { Object.assign(ST, { tipo: '', fonte: '', periodo: '', soloNuove: false }); mostrate = PER_PAGINA; disegna(); });
+  $('aggiorna').addEventListener('click', () => carica(true));
+  $('copiaLink').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(location.href); $('copiaLink').textContent = 'Link copiato'; }
+    catch (e) { $('copiaLink').textContent = 'Copia non riuscita'; }
+    setTimeout(() => { $('copiaLink').textContent = 'Copia link'; }, 2000);
+  });
+  // la data dell'ultima visita si aggiorna quando si lascia la pagina, così le notizie nuove restano segnate durante la lettura
+  addEventListener('pagehide', () => { try { localStorage.setItem(CHIAVE_VISITA, String(Date.now())); } catch (e) { /* memoria non disponibile */ } });
+  setInterval(() => { if (document.visibilityState === 'visible') carica(false); }, 5 * 60 * 1000);
+
+  leggiURL();
+  carica(false);
+})();
+</script>
+</body>
+</html>

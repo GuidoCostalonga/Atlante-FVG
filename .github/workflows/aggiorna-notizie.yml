@@ -1,0 +1,73 @@
+name: Notizie politiche
+
+# Ogni 15 minuti legge le fonti di news/fonti.json (Regione FVG, agenzie di stampa, istituzioni nazionali) con
+# scripts/aggiorna_notizie.py e pubblica le notizie degli ultimi 30 giorni nel ramo notizie-dati, che contiene un solo
+# file (notizie.json) riscritto a ogni giro: la storia di main e il registro «Cosa è cambiato» non si riempiono e il
+# sito non viene ripubblicato. La pagina news/ legge il file da raw.githubusercontent.com.
+# La programmazione di GitHub (schedule) parte spesso in ritardo o salta: come per il Monitor, ogni giro alla fine
+# attende che siano passati circa 15 minuti dal suo inizio e avvia da sé il giro successivo (workflow_dispatch).
+# Il cron resta come riavvio se la catena si interrompe; con «concurrency» resta in coda un solo giro.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: notizie-politiche
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Annota l'ora di inizio
+        run: echo "INIZIO_GIRO=$(date +%s)" >> "$GITHUB_ENV"
+
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            scripts
+            news
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Prepara le librerie
+        run: pip install --quiet feedparser beautifulsoup4
+
+      - name: Scarica le notizie del giro precedente
+        run: |
+          if git fetch --quiet --depth=1 origin notizie-dati 2>/dev/null; then
+            git show FETCH_HEAD:notizie.json > "$RUNNER_TEMP/precedente.json" || true
+          fi
+
+      - name: Legge le fonti
+        run: python scripts/aggiorna_notizie.py "$RUNNER_TEMP/precedente.json" "$RUNNER_TEMP/notizie.json"
+
+      - name: Pubblica nel ramo notizie-dati
+        run: |
+          if [ ! -s "$RUNNER_TEMP/notizie.json" ]; then echo "Niente da pubblicare."; exit 0; fi
+          cartella="$RUNNER_TEMP/ramo"; mkdir -p "$cartella"; cp "$RUNNER_TEMP/notizie.json" "$cartella/notizie.json"
+          cd "$cartella"
+          git init --quiet -b notizie-dati
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notizie.json
+          git commit --quiet -m "Notizie politiche del $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" notizie-dati
+
+      # Anche se un passo è fallito (non se il giro è annullato a mano): la catena non si interrompe per un giro andato male.
+      - name: Avvia il giro successivo dopo circa 15 minuti
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          attesa=$(( INIZIO_GIRO + 14 * 60 - $(date +%s) ))
+          if [ "$attesa" -gt 0 ]; then echo "Attesa di $attesa secondi prima del giro successivo."; sleep "$attesa"; fi
+          gh workflow run aggiorna-notizie.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"

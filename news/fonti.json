@@ -1,0 +1,116 @@
+{
+  "versione": 1,
+  "nota": "Fonti della pagina Notizie politiche (atlantefvg.it/news/). Stesso formato del file sources.json dell'app Android Politichese.",
+  "fonti": [
+    {
+      "id": "arc",
+      "nome": "ARC, Agenzia Regione Cronache (Giunta regionale FVG)",
+      "sigla": "ARC",
+      "indirizzo": "https://www.regione.fvg.it/rafvg/rss/comunicati.act?dir=/rafvg/cms/RAFVG/notiziedallagiunta/",
+      "metodo": "rss",
+      "categoria": "Regione FVG",
+      "attiva": true,
+      "colore": "#0B5CAD"
+    },
+    {
+      "id": "acon",
+      "nome": "ACON, Agenzia Consiglio Notizie (Consiglio regionale FVG)",
+      "sigla": "ACON",
+      "indirizzo": "https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeComunicati.aspx",
+      "metodo": "html",
+      "categoria": "Regione FVG",
+      "attiva": true,
+      "colore": "#7A1F2B",
+      "html": {
+        "filtroCollegamento": "comunicatiStampaDettaglio.aspx"
+      }
+    },
+    {
+      "id": "ansa",
+      "nome": "ANSA Politica",
+      "sigla": "ANSA",
+      "indirizzo": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#1E6B3A"
+    },
+    {
+      "id": "agi",
+      "nome": "AGI Politica",
+      "sigla": "AGI",
+      "indirizzo": "https://www.agi.it/politica/rss",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#C2410C"
+    },
+    {
+      "id": "adnkronos",
+      "nome": "Adnkronos Politica",
+      "sigla": "ADN",
+      "indirizzo": "https://www.adnkronos.com/RSS_Politica.xml",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B91C1C"
+    },
+    {
+      "id": "askanews",
+      "nome": "Askanews Politica",
+      "sigla": "ASK",
+      "indirizzo": "",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": false,
+      "colore": "#6D28D9"
+    },
+    {
+      "id": "dire",
+      "nome": "Agenzia Dire Politica",
+      "sigla": "DIRE",
+      "indirizzo": "https://www.dire.it/category/politica/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0E7490"
+    },
+    {
+      "id": "camera",
+      "nome": "Camera dei deputati, comunicati stampa",
+      "sigla": "CAM",
+      "indirizzo": "https://comunicazione.camera.it/comunicati-stampa",
+      "metodo": "html",
+      "categoria": "Istituzioni",
+      "attiva": true,
+      "colore": "#4D7C0F",
+      "html": {
+        "selettoreElemento": "ul.news-list > li",
+        "selettoreTitolo": "h2.title",
+        "selettoreCollegamento": "a[href]",
+        "selettoreData": "div.date",
+        "selettoreSommario": "p.text"
+      }
+    },
+    {
+      "id": "senato",
+      "nome": "Senato, comunicati di fine seduta dell'Aula",
+      "sigla": "SEN",
+      "indirizzo": "http://www.senato.it/senato/feeds/1/1252.xml",
+      "metodo": "rss",
+      "categoria": "Istituzioni",
+      "attiva": true,
+      "colore": "#9A3412"
+    },
+    {
+      "id": "governo",
+      "nome": "Palazzo Chigi, Governo (comunicati e Consiglio dei ministri)",
+      "sigla": "GOV",
+      "indirizzo": "https://www.governo.it/feed/rss",
+      "metodo": "rss",
+      "categoria": "Istituzioni",
+      "attiva": true,
+      "colore": "#1F3A5F"
+    }
+  ]
+}
