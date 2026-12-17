@@ -1,7 +1,7 @@
-name: Notizie politiche
+name: Notizie
 
-# Ogni 15 minuti legge le fonti di news/fonti.json (Regione FVG, agenzie di stampa, istituzioni nazionali) con
-# scripts/aggiorna_notizie.py e pubblica le notizie degli ultimi 30 giorni nel ramo notizie-dati, che contiene un solo
+# Ogni 15 minuti legge le fonti di news/fonti.json (FVG, agenzie di stampa, istituzioni nazionali) con
+# scripts/aggiorna_notizie.py e pubblica le notizie degli ultimi 7 giorni nel ramo notizie-dati, che contiene un solo
 # file (notizie.json) riscritto a ogni giro: la storia di main e il registro «Cosa è cambiato» non si riempiono e il
 # sito non viene ripubblicato. La pagina news/ legge il file da raw.githubusercontent.com.
 # La programmazione di GitHub (schedule) parte spesso in ritardo o salta: come per il Monitor, ogni giro alla fine
@@ -11,6 +11,13 @@ on:
   schedule:
     - cron: '7,37 * * * *'
   workflow_dispatch:
+  # parte subito quando cambiano le fonti o il programma di lettura
+  push:
+    branches: [main]
+    paths:
+      - news/fonti.json
+      - scripts/aggiorna_notizie.py
+      - .github/workflows/aggiorna-notizie.yml
 
 permissions:
   contents: write
@@ -59,7 +66,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add notizie.json
-          git commit --quiet -m "Notizie politiche del $(date -u +%Y-%m-%dT%H:%MZ)"
+          git commit --quiet -m "Notizie del $(date -u +%Y-%m-%dT%H:%MZ)"
           git push --quiet --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" notizie-dati
 
       # Anche se un passo è fallito (non se il giro è annullato a mano): la catena non si interrompe per un giro andato male.

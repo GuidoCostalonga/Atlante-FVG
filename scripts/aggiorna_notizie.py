@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Notizie politiche (atlantefvg.it/news/): raccolta delle fonti.
+"""Notizie (atlantefvg.it/news/): raccolta delle fonti.
 
-Legge le fonti di news/fonti.json (feed RSS o Atom e pagine HTML), riconosce i doppioni, tiene le notizie degli
+Legge i feed di news/fonti.json (RSS o Atom e pagine HTML), riconosce i doppioni anche fra le sezioni della stessa
+testata («gruppo»: la notizia compare una volta, con tutti i suoi argomenti), tiene le notizie degli
 ultimi GIORNI giorni e scrive un solo file JSON, pubblicato dal lavoro nel ramo notizie-dati e letto dalla pagina.
 Una fonte che non risponde non ferma le altre: il suo errore resta nel file e la pagina lo mostra.
 
@@ -28,8 +29,8 @@ QUI = os.path.dirname(os.path.abspath(__file__))
 FONTI = os.path.join(QUI, '..', 'news', 'fonti.json')
 UA = 'Politichese/1.0 (+https://atlantefvg.it/news/; lettore di notizie istituzionali)'
 ROMA = ZoneInfo('Europe/Rome')
-GIORNI = 30
-MASSIMO_TESTO = 400
+GIORNI = 7
+MASSIMO_TESTO = 300
 
 MESI = {m: i + 1 for i, m in enumerate(['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio',
                                         'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'])}
@@ -256,7 +257,8 @@ def main(precedente_file, nuovo_file):
     except (OSError, ValueError):
         prima = {}
     stato = prima.get('stato', {})
-    archivio = {n['id']: n for n in prima.get('notizie', [])}
+    # le notizie del vecchio formato (senza argomenti) si rileggono da capo
+    archivio = {n['id']: n for n in prima.get('notizie', []) if 'argomenti' in n}
     ora = int(time.time() * 1000)
     limite = ora - GIORNI * 864e5
 
@@ -271,7 +273,7 @@ def main(precedente_file, nuovo_file):
         s['ultimoTentativo'] = ora
         if errore:
             s['ultimoErrore'] = errore
-            righe_esito.append(f"{f['sigla']}: errore, {errore}")
+            righe_esito.append(f"{f['sigla']} {f.get('argomento') or ''}: errore, {errore}")
             stato[f['id']] = s
             continue
         nuove = 0
@@ -279,21 +281,27 @@ def main(precedente_file, nuovo_file):
             data = min(n['data'] or ora, ora + 2 * 3600e3)
             if data < limite:
                 continue
-            idn = impronta(f['id'], n['guid'], n['collegamento'], n['titolo'], data)
+            gruppo = f.get('gruppo') or f['id']
+            idn = impronta(gruppo, n['guid'], n['collegamento'], n['titolo'], data)
+            argomento = f.get('argomento')
             if idn in archivio:
+                vecchia = archivio[idn]
+                if argomento and argomento not in vecchia.get('argomenti', []):
+                    vecchia['argomenti'] = sorted(vecchia.get('argomenti', []) + [argomento])
                 continue
             nuove += 1
-            archivio[idn] = {'id': idn, 'fonte': f['id'], 'titolo': n['titolo'], 'testo': taglia(n['testo']),
+            archivio[idn] = {'id': idn, 'fonte': gruppo, 'argomenti': [argomento] if argomento else [],
+                             'titolo': n['titolo'], 'testo': taglia(n['testo']),
                              'collegamento': n['collegamento'], 'data': int(data), 'salvata': ora}
         s.update(ultimoSuccesso=ora, ultimoErrore=None if notizie else 'Nessuna notizia nella risposta')
         stato[f['id']] = s
-        righe_esito.append(f"{f['sigla']}: {len(notizie)} lette, {nuove} nuove")
+        righe_esito.append(f"{f['sigla']} {f.get('argomento') or ''}: {len(notizie)} lette, {nuove} nuove")
 
     notizie = sorted((n for n in archivio.values() if n['data'] >= limite), key=lambda n: (-n['data'], -n['salvata']))
     risultato = {
         'aggiornato': ora,
-        'fonti': [{k: f.get(k) for k in ('id', 'nome', 'sigla', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva')} for f in fonti],
-        'stato': stato,
+        'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva')} for f in fonti],
+        'stato': {k: v for k, v in stato.items() if any(f['id'] == k for f in fonti)},
         'notizie': notizie,
     }
     with open(nuovo_file, 'w', encoding='utf-8') as out:
