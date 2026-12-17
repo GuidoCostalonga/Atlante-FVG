@@ -89,6 +89,9 @@ def main():
                     continue
                 gruppo = f.get('gruppo') or f['id']
                 idn = an.impronta(gruppo, n['guid'], n['collegamento'], n['titolo'], data)
+                if idn in archivio:  # titolo e testo si aggiornano: una correzione della lettura vale anche per il passato
+                    archivio[idn].update(titolo=n['titolo'], testo=an.taglia(n['testo']))
+                    continue
                 if idn not in archivio:
                     nuove += 1
                     archivio[idn] = {'id': idn, 'fonte': gruppo, 'argomenti': [f['argomento']] if f.get('argomento') else [],

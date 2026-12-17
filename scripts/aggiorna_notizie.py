@@ -230,16 +230,19 @@ def leggi_html(corpo, base, charset, regole):
             if filtro not in a['href'].lower():
                 continue
             link = urllib.parse.urljoin(base, a['href'])
-            titolo = pulisci(a.get_text(' ')) or pulisci(a.get('title', ''))
-            if len(titolo) < 4 or re.fullmatch(r'(?i)leggi tutto|leggi di più|continua', titolo):
-                continue
             chiave = normalizza_collegamento(link)
             if chiave in visti:
                 continue
+            # il testo del collegamento può essere generico («news 1», «leggi tutto»): si cercano altri collegamenti
+            # allo stesso indirizzo e, se serve, il titolo nel blocco che contiene il collegamento
+            testi = [pulisci(x.get_text(' ')) or pulisci(x.get('title', '')) for x in pagina.find_all('a', href=True)
+                     if normalizza_collegamento(urllib.parse.urljoin(base, x['href'])) == chiave]
+            buoni = [t for t in testi if not _generico(t)]
+            titolo = max(buoni, key=len) if buoni else ''
             visti.add(chiave)
             blocco = a.parent
             for _ in range(6):  # risale fino al blocco che contiene una data, senza prendere tutta la pagina
-                if blocco.parent is None:
+                if blocco.parent is None or data_italiana(blocco.get_text(' ')):
                     break
                 testo_padre = blocco.parent.get_text(' ')
                 if len(testo_padre) > 1500 or len({x['href'] for x in blocco.parent.find_all('a', href=True)}) > 3:
@@ -248,6 +251,12 @@ def leggi_html(corpo, base, charset, regole):
                 if data_italiana(testo_padre):
                     break
             testo_blocco = pulisci(blocco.get_text(' '))
+            if not titolo:
+                titolo = _titolo_dal_blocco(blocco, testo_blocco, testi)
+            if not titolo:
+                continue
+            for t in testi:  # toglie dal sommario i testi generici dei collegamenti
+                testo_blocco = testo_blocco.replace(t, ' ') if _generico(t) else testo_blocco
             sommario = testo_blocco.replace(titolo, '')
             sommario = re.sub(r'\d{1,2}[./]\d{1,2}[./]\d{4}|(?<!\d)([01]?\d|2[0-3])[:.][0-5]\d(?!\d)|(?i:leggi tutto)', '', sommario)
             notizie.append({'titolo': titolo, 'testo': re.sub(r'\s+', ' ', sommario).strip(' -|'),
@@ -257,6 +266,28 @@ def leggi_html(corpo, base, charset, regole):
     if not notizie:
         raise IOError('Nessuna notizia trovata nella pagina: forse il sito ha cambiato aspetto')
     return notizie
+
+
+def _generico(t):
+    t = (t or '').strip()
+    return len(t) < 12 or bool(re.fullmatch(r'(?i)(news|notizi[ae]|comunicato|leggi( tutto| di più)?|continua|dettaglio|vai|apri|altro)\W*\d*', t))
+
+
+def _titolo_dal_blocco(blocco, testo_blocco, generici):
+    """Titolo da un'intestazione del blocco oppure dalla prima frase in maiuscolo (stile dei comunicati ACON)."""
+    for tag in blocco.find_all(['h1', 'h2', 'h3', 'h4', 'h5', 'strong', 'b']):
+        t = pulisci(tag.get_text(' '))
+        if not _generico(t) and t not in generici:
+            return t
+    t = testo_blocco
+    for g in generici:
+        t = t.replace(g, ' ')
+    t = re.sub(r'\d{1,2}[./]\d{1,2}[./]\d{4}|(?<!\d)([01]?\d|2[0-3])[:.][0-5]\d(?!\d)', ' ', t)
+    t = re.sub(r'\s+', ' ', t).strip()
+    m = re.match(r'([^a-zà-ÿ]{12,}?)(?=\s+\(?[A-ZÀ-Ý]?[a-zà-ÿ]|\s*\(ACON\)|$)', t)
+    if m and sum(c.isalpha() for c in m.group(1)) >= 8:
+        return m.group(1).strip(' -|')
+    return ''
 
 
 def leggi_fonte(f):
