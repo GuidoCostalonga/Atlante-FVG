@@ -294,7 +294,7 @@
       if (s.ultimoErrore && (!s.ultimoSuccesso || s.ultimoTentativo > s.ultimoSuccesso)) riga = `<span class="ko">Errore all'ultimo tentativo (${esc(quando(s.ultimoTentativo))}): ${esc(s.ultimoErrore)}</span>` + (s.ultimoSuccesso ? `<span class="nota">Ultima lettura riuscita: ${esc(quando(s.ultimoSuccesso))}</span>` : '');
       else riga = `<span class="ok">Aggiornata ${esc(quando(s.ultimoSuccesso))}</span>`;
       const it = ITALIA && (ITALIA.stato || {})[f.id === 'acon' ? 'acon-diretto' : f.id];
-      if (it) riga = (f.id === 'arc' ? '' : riga) + (it.ultimoErrore && !(it.ultimoSuccesso >= it.ultimoTentativo)
+      if (it) riga = (f.id === 'arc' || f.server === 'italia' ? '' : riga) + (it.ultimoErrore && !(it.ultimoSuccesso >= it.ultimoTentativo)
         ? `<span class="ko">Server in Italia, errore (${esc(quando(it.ultimoTentativo))}): ${esc(it.ultimoErrore)}</span>`
         : `<span class="ok">Letta dal server in Italia ${esc(quando(it.ultimoSuccesso))}</span>`);
       const link = f.indirizzo ? ` · <a href="${esc(f.indirizzo)}" target="_blank" rel="noopener">${f.metodo === 'html' ? 'pagina' : f.googleNews ? 'feed di Google News' : 'feed'}</a>` : '';

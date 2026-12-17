@@ -1,5 +1,5 @@
 {
-  "nota": "Fonti lette dal server in Italia (scripts/notizie_italia.py): i siti di Regione e Consiglio regionale non rispondono ai computer fuori Italia, compresi quelli di GitHub. Stesso formato di news/fonti.json.",
+  "nota": "Fonti lette dal server in Italia (scripts/notizie_italia.py): i siti di Regione e Consiglio regionale non rispondono ai computer fuori Italia, compresi quelli di GitHub; LaPresse non risponde a GitHub; Dire si legge anche da qui come riserva. Stesso formato di news/fonti.json.",
   "fonti": [
     {
       "id": "arc",
@@ -27,6 +27,101 @@
       "html": {
         "filtroCollegamento": "comunicatiStampaDettaglio.aspx"
       }
+    },
+    {
+      "id": "dire-politica",
+      "gruppo": "dire",
+      "sigla": "DIRE",
+      "nome": "Agenzia Dire",
+      "indirizzo": "https://www.dire.it/category/politica/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0E7490",
+      "argomento": "Politica"
+    },
+    {
+      "id": "dire-cronaca",
+      "gruppo": "dire",
+      "sigla": "DIRE",
+      "nome": "Agenzia Dire",
+      "indirizzo": "https://www.dire.it/category/cronaca/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0E7490",
+      "argomento": "Cronaca"
+    },
+    {
+      "id": "dire-esteri",
+      "gruppo": "dire",
+      "sigla": "DIRE",
+      "nome": "Agenzia Dire",
+      "indirizzo": "https://www.dire.it/category/mondo/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0E7490",
+      "argomento": "Esteri"
+    },
+    {
+      "id": "dire-tutte",
+      "gruppo": "dire",
+      "sigla": "DIRE",
+      "nome": "Agenzia Dire",
+      "indirizzo": "https://www.dire.it/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#0E7490"
+    },
+    {
+      "id": "lapresse-politica",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/politica/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Politica"
+    },
+    {
+      "id": "lapresse-cronaca",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/cronaca/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Cronaca"
+    },
+    {
+      "id": "lapresse-economia",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/economia/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Economia"
+    },
+    {
+      "id": "lapresse-esteri",
+      "gruppo": "lapresse",
+      "sigla": "LAP",
+      "nome": "LaPresse",
+      "indirizzo": "https://www.lapresse.it/esteri/feed/",
+      "metodo": "rss",
+      "categoria": "Agenzie",
+      "attiva": true,
+      "colore": "#B45309",
+      "argomento": "Esteri"
     }
   ]
 }

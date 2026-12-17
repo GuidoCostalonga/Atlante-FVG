@@ -319,7 +319,8 @@ def main(precedente_file, nuovo_file):
     ora = int(time.time() * 1000)
     limite = ora - GIORNI * 864e5
 
-    attive = [f for f in fonti if f.get('attiva', True) and f.get('indirizzo')]
+    # le fonti con «server»: «italia» le legge solo il server in Italia (scripts/notizie_italia.py)
+    attive = [f for f in fonti if f.get('attiva', True) and f.get('indirizzo') and f.get('server') != 'italia']
     with cf.ThreadPoolExecutor(max_workers=8) as pool:
         esiti = dict(zip([f['id'] for f in attive], pool.map(lambda f: _prova(leggi_fonte, f), attive)))
 
@@ -357,7 +358,7 @@ def main(precedente_file, nuovo_file):
     notizie = sorted((n for n in archivio.values() if n['data'] >= limite), key=lambda n: (-n['data'], -n['salvata']))
     risultato = {
         'aggiornato': ora,
-        'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva', 'nota', 'googleNews')} for f in fonti],
+        'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva', 'nota', 'googleNews', 'server')} for f in fonti],
         'stato': {k: v for k, v in stato.items() if any(f['id'] == k for f in fonti)},
         'notizie': notizie,
     }

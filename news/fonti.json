@@ -273,7 +273,9 @@
       "categoria": "Agenzie",
       "attiva": true,
       "colore": "#B45309",
-      "argomento": "Politica"
+      "argomento": "Politica",
+      "server": "italia",
+      "nota": "letta dal server in Italia: il sito non risponde ai computer di GitHub"
     },
     {
       "id": "lapresse-cronaca",
@@ -285,7 +287,9 @@
       "categoria": "Agenzie",
       "attiva": true,
       "colore": "#B45309",
-      "argomento": "Cronaca"
+      "argomento": "Cronaca",
+      "server": "italia",
+      "nota": "letta dal server in Italia: il sito non risponde ai computer di GitHub"
     },
     {
       "id": "lapresse-economia",
@@ -297,7 +301,9 @@
       "categoria": "Agenzie",
       "attiva": true,
       "colore": "#B45309",
-      "argomento": "Economia"
+      "argomento": "Economia",
+      "server": "italia",
+      "nota": "letta dal server in Italia: il sito non risponde ai computer di GitHub"
     },
     {
       "id": "lapresse-esteri",
@@ -309,7 +315,9 @@
       "categoria": "Agenzie",
       "attiva": true,
       "colore": "#B45309",
-      "argomento": "Esteri"
+      "argomento": "Esteri",
+      "server": "italia",
+      "nota": "letta dal server in Italia: il sito non risponde ai computer di GitHub"
     },
     {
       "id": "italpress-politica",

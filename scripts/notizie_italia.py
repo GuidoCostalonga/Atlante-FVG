@@ -91,6 +91,8 @@ def main():
                 idn = an.impronta(gruppo, n['guid'], n['collegamento'], n['titolo'], data)
                 if idn in archivio:  # titolo e testo si aggiornano: una correzione della lettura vale anche per il passato
                     archivio[idn].update(titolo=n['titolo'], testo=an.taglia(n['testo']))
+                    if f.get('argomento') and f['argomento'] not in archivio[idn].setdefault('argomenti', []):
+                        archivio[idn]['argomenti'].append(f['argomento'])
                     continue
                 if idn not in archivio:
                     nuove += 1
