@@ -1,8 +1,617 @@
 {
- "generato": "2026-12-17",
+ "generato": "2026-12-18",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-18",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo tutti del 18/12/2026",
+   "descrizione": "Gruppo da aggiornare: tutti\nGruppi da aggiornare: 1, 2, 3, 4\nFogli aggiornati:\n  Farmacie: 417 righe (prima 417)\n  Parafarmacie_2024: 201 righe (prima 201)\n  Punti_WiFi: 749 righe (prima 749)\n  Partecipate_2024: 40 righe (prima 40)\n  Turismo_comunale: 41664 righe (prima 41664)\n  Operatori_biologici_2020: 1016 righe (prima 1016)\n  Commercio_Gemonese_2025: 602 righe (prima 602)\n  Commercio_Canal_Ferro: 2406 righe (prima 2406)\n  Commercio_ambulante_2025: 20 righe (prima 20)\n  Radon_scuole_ARPA: 1394 righe (prima 1394)\n  Rifiuti_comunali: 73462 righe (prima 73462)\n  Indicatori_rifiuti: 53152 righe (prima 53152)\n  Impianti_rifiuti_2020: 389 righe (prima 389)\n  Sensori_meteo_2019: 223 righe (prima 223)\n  Ciclovie_2020: 1174 righe (prima 1174)\n  Rete_viaria: 76349 righe (prima 76349)\nUguali alla fonte: 42 fogli.\nATTENZIONE Anagrafe degli amministratori: scaricamento non riuscito (<urlopen error [Errno 110] Connection timed out>)\nAutobus: nessuna novità (versione 20261123-0103+busone-provisional-20261218).\nOrari: versione 20261123-0103+busone-provisional-20261218, validi dal 20261124 al 20270228, 647 linee e 34257 corse; 0 file di linea riscritti, 0 tolti, indice aggiornato.\nOpere pubbliche: dati non aggiornati (Remote end closed connection without response). Resta la versione precedente.\nFonti da aggiornare a mano controllate: 40.\n\nFonti con una versione nuova (i fogli indicati vanno aggiornati a mano):\n- Sport_CONI_2026: https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html (prima {\"Last-Modified\": \"Thu, 17 Dec 2026 15:27:39 GMT\"}, ora {\"Last-Modified\": \"Fri, 18 Dec 2026 13:51:00 GMT\"})\n\nFonti che non hanno risposto:\n- MEDICI_SERVIZI, AMBULATORI: https://asfo.sanita.fvg.it/it/medici/ (risposta <urlopen error timed out>)\n- AGCOM_PROVINCE, AGCOM_DEFINIZIONI: https://geo.agcom.it/reportistica/desi/Survey_Italy_IT_DESI_2026_Data_2025_v2_pub.xlsx (risposta <urlopen error timed out>)\n- ENERGIA_AUE, ENERGIA_COMUNI, ENERGIA_VERTICI: https://serviziogc.regione.fvg.it/geoserver/RIS_ENERG/wfs?version=1.0.0&service=wfs&request=GetFeature&typeName=RIS_ENERG:imp_ftv_agriftv&outputFormat=application/json&srsName=EPSG:4326 (risposta <urlopen error timed out>)\n- Scuole_2026_27: https://usrfvg.regione.fvg.it/export/sites/default/it/home/menu/uffici/Direzione/allegati-direzione/allegati-direzione-2026/ELENCO-scuole-2026-2027.xlsx (risposta <urlopen error timed out>)\n- DRENCHIA25_PAGINE, DRENCHIA25_TABELLE, DRENCHIA25_ENTRATE, DRENCHIA25_SPESE: https://www.comune.drenchia.ud.it/media/files/030034/attachment/ALLEGATI_DELIBERA_CC_06.2026_APPROVAZIONE_CONSUNTIVO_2025.zip (risposta <urlopen error timed out>)\n- Consiglio_regionale: https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx (risposta <urlopen error timed out>)\n- PC_ASSOCIAZIONI: https://www.protezionecivile.fvg.it/en/associazioni (risposta <urlopen error timed out>)\n- NIDI_STRUTTURE, NIDI_COMUNI: https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA27/allegati/20261008_Strutture_per_registro_Regionale_Ottobre_26.xlsx (risposta <urlopen error timed out>)\n- Traffico_autostradale, C26_01_territorio, C26_02_ambiente, C26_03_trasporti, C26_04_operepubbliche, C26_05_energia, C26_06_agricoltura, C26_07_impreseeinnovazione, C26_08_credito, C26_09_commerciointerno, C26_10_commercioestero, C26_11_lavoro, C26_12_turismo, C26_13_contabilitaeconomic, C26_14_elezioni, C26_15_giustizia, C26_16_saluteprotezionesoc, C26_17_istruzione, C26_18_cultura, C26_19_popolazione, C26_20_comportamentifamigl, C26_21_comunitalinguistich, C26_22_confrontiinternazio, Catalogo_tavole_2026: https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/FOGLIA125/allegati/Tavole_e_grafici_2026.zip (risposta <urlopen error timed out>)\n\nFonti che non dichiarano data o versione (non verificabili in automatico):\n- MOP_PROGETTI, MOP_PAGAMENTI, MOP_COSTI, MOP_LOCALIZZAZIONI: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_mop_prg_mon_reg06_01_9999\n- SIOPE_ENTRATE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2024\n- SIOPE_ENTRATE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2025\n- SIOPE_ENTRATE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2026\n- SIOPE_SPESE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2024\n- SIOPE_SPESE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2025\n- SIOPE_SPESE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2026\n- APP_ENTI, APP_PROCEDURE, APP_LOTTI, APP_AGGIUDICAZIONI, APP_FORNITORI, APP_CONTRATTI, APP_TAPPE, APP_ESTRAZIONE: https://data.open-contracting.org/en/publication/117\n- INFANZIA_DATI, INFANZIA_0_2: https://demo.istat.it/app/?i=POS\n- ETA_2019: https://demo.istat.it/app/?i=POS&a=2019\n- ETA_2020: https://demo.istat.it/app/?i=POS&a=2020\n- ETA_2021: https://demo.istat.it/app/?i=POS&a=2021\n- ETA_2022: https://demo.istat.it/app/?i=POS&a=2022\n- ETA_2023: https://demo.istat.it/app/?i=POS&a=2023\n- ETA_2024: https://demo.istat.it/app/?i=POS&a=2024\n- ETA_2025: https://demo.istat.it/app/?i=POS&a=2025\n- ETA_2026: https://demo.istat.it/app/?i=POS&a=2026\n- BD18_S01, BD18_S02, BD18_S03, BD18_S04, BD18_S05, BD18_S06, BD18_S07, BD18_S09, BD18_S10, BD18_S11, BD18_S12, BD18_S13, BD18_S14, BD18_S15, BD18_S16, BD18_S17, BD18_S18, BD18_S19, BD18_S20, BD18_S22, BD18_S23, BD18_S24, BD18_S25, BD18_S26, BD18_S27, BD18_S28, BD18_S29, BD18_S31, BD18_S32, BD18_S33, BD18_S34, BD18_S35, BD18_S36, BD18_S37, BD18_S38, BD18_S39, BD18_S40, BD18_S41, BD18_S42, BD18_S43, BD19_S01, BD19_S03, BD19_S04, BD19_S05, BD19_S06, BD19_S07, BD19_S08, BD19_S09, BD19_S10, BD19_S11, BD19_S12, BD19_S14, BD19_S15, BD19_S16, BD19_S17, BD19_S18, BD19_S19, BD19_S20, BD19_S21, BD19_S22, BD19_S23, BD19_S24, BD19_S25, BD19_S27, BD19_S28, BD19_S29, BD19_S30, BD19_S31, BD19_S32, BD19_S33, BD19_S34, BD19_S36, BD19_S37, BD19_S38, BD19_S39, BD19_S40, BD19_S41, BD19_S42, BD19_S43, BD19_S44, BD19_S45, BD19_S46, BD19_S47, BD19_S48, BD19_S49, BD20_S01, BD20_S03, BD20_S04, BD20_S05, BD20_S06, BD20_S07, BD20_S08, BD20_S09, BD20_S10, BD20_S11, BD20_S12, BD20_S14, BD20_S15, BD20_S16, BD20_S17, BD20_S18, BD20_S19, BD20_S20, BD20_S21, BD20_S22, BD20_S23, BD20_S24, BD20_S25, BD20_S27, BD20_S28, BD20_S29, BD20_S30, BD20_S31, BD20_S32, BD20_S33, BD20_S34, BD20_S36, BD20_S37, BD20_S38, BD20_S39, BD20_S40, BD20_S41, BD20_S42, BD20_S43, BD20_S44, BD20_S45, BD20_S46, BD20_S47, BD20_S48, BD20_S49, BD21_S01, BD21_S03, BD21_S04, BD21_S05, BD21_S06, BD21_S07, BD21_S08, BD21_S09, BD21_S10, BD21_S11, BD21_S12, BD21_S14, BD21_S15, BD21_S16, BD21_S17, BD21_S18, BD21_S19, BD21_S20, BD21_S21, BD21_S22, BD21_S23, BD21_S24, BD21_S25, BD21_S27, BD21_S28, BD21_S29, BD21_S30, BD21_S31, BD21_S32, BD21_S33, BD21_S34, BD21_S36, BD21_S37, BD21_S38, BD21_S39, BD21_S40, BD21_S41, BD21_S42, BD21_S43, BD21_S44, BD21_S45, BD21_S46, BD21_S47, BD21_S48, BD21_S49, BD22_S01, BD22_S03, BD22_S04, BD22_S05, BD22_S06, BD22_S07, BD22_S08, BD22_S09, BD22_S10, BD22_S11, BD22_S12, BD22_S14, BD22_S15, BD22_S16, BD22_S17, BD22_S18, BD22_S19, BD22_S20, BD22_S21, BD22_S22, BD22_S23, BD22_S24, BD22_S25, BD22_S27, BD22_S28, BD22_S29, BD22_S30, BD22_S31, BD22_S32, BD22_S33, BD22_S34, BD22_S36, BD22_S37, BD22_S38, BD22_S39, BD22_S40, BD22_S41, BD22_S42, BD22_S43, BD22_S44, BD22_S45, BD22_S46, BD22_S47, BD22_S48, BD22_S49, BD23_S01, BD23_S03, BD23_S04, BD23_S05, BD23_S06, BD23_S07, BD23_S08, BD23_S09, BD23_S10, BD23_S11, BD23_S12, BD23_S14, BD23_S15, BD23_S16, BD23_S17, BD23_S18, BD23_S19, BD23_S20, BD23_S21, BD23_S22, BD23_S23, BD23_S24, BD23_S25, BD23_S27, BD23_S28, BD23_S29, BD23_S30, BD23_S31, BD23_S32, BD23_S33, BD23_S34, BD23_S36, BD23_S37, BD23_S38, BD23_S39, BD23_S40, BD23_S41, BD23_S42, BD23_S43, BD23_S44, BD23_S45, BD23_S46, BD23_S47, BD23_S48, BD23_S49, BD24_S01, BD24_S03, BD24_S04, BD24_S05, BD24_S06, BD24_S07, BD24_S08, BD24_S09, BD24_S10, BD24_S11, BD24_S12, BD24_S14, BD24_S15, BD24_S16, BD24_S17, BD24_S18, BD24_S19, BD24_S20, BD24_S21, BD24_S22, BD24_S23, BD24_S24, BD24_S25, BD24_S27, BD24_S28, BD24_S29, BD24_S30, BD24_S31, BD24_S32, BD24_S33, BD24_S34, BD24_S36, BD24_S37, BD24_S38, BD24_S39, BD24_S40, BD24_S41, BD24_S42, BD24_S43, BD24_S44, BD24_S45, BD24_S46, BD24_S47, BD24_S48, BD24_S49, BD24_I01, BD24_I03, BD24_I04, BD24_I07, BD25_S01, BD25_S03, BD25_S04, BD25_S05, BD25_S06, BD25_S07, BD25_S08, BD25_S09, BD25_S10, BD25_S11, BD25_S12, BD25_S14, BD25_S15, BD25_S16, BD25_S17, BD25_S18, BD25_S19, BD25_S20, BD25_S21, BD25_S22, BD25_S23, BD25_S24, BD25_S25, BD25_S27, BD25_S28, BD25_S29, BD25_S30, BD25_S31, BD25_S32, BD25_S33, BD25_S34, BD25_S36, BD25_S37, BD25_S38, BD25_S39, BD25_S40, BD25_S41, BD25_S42, BD25_S43, BD25_S44, BD25_S45, BD25_S46, BD25_S47, BD25_S48, BD25_S49, BD25_I01, BD25_I03, BD25_I04, BD25_I07: https://openbdap.rgs.mef.gov.it/it/FET/analizza\n- RUNTS_FVG: https://servizi.lavoro.gov.it/runts/it-it/Lista-enti\n- RUNTS_dettagli_set_2026: https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti\n- Sport_FIDAL: https://www.fidal.it/mappa.php?regione=FVG\n- OMI_COMUNI_FONTE, OMI_ZONE, OMI_QUOTAZIONI, OMI_CONTROLLI: https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Ciclovie 2020",
+     "collegamento": "../?pagina=archivio&foglio=Ciclovie_2020"
+    },
+    {
+     "nome": "Commercio Canal Ferro",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "nome": "Commercio Gemonese 2025",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "nome": "Commercio ambulante 2025",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_ambulante_2025"
+    },
+    {
+     "nome": "Farmacie",
+     "collegamento": "../?pagina=archivio&foglio=Farmacie"
+    },
+    {
+     "nome": "Impianti rifiuti 2020",
+     "collegamento": "../?pagina=archivio&foglio=Impianti_rifiuti_2020"
+    },
+    {
+     "nome": "Indicatori rifiuti",
+     "collegamento": "../?pagina=archivio&foglio=Indicatori_rifiuti"
+    },
+    {
+     "nome": "Operatori biologici 2020",
+     "collegamento": "../?pagina=archivio&foglio=Operatori_biologici_2020"
+    },
+    {
+     "nome": "Parafarmacie 2024",
+     "collegamento": "../?pagina=archivio&foglio=Parafarmacie_2024"
+    },
+    {
+     "nome": "Partecipate 2024",
+     "collegamento": "../?pagina=archivio&foglio=Partecipate_2024"
+    },
+    {
+     "nome": "Punti WiFi",
+     "collegamento": "../?pagina=archivio&foglio=Punti_WiFi"
+    },
+    {
+     "nome": "Radon scuole ARPA",
+     "collegamento": "../?pagina=archivio&foglio=Radon_scuole_ARPA"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Farmacie",
+     "misura": "righe",
+     "prima": 417,
+     "dopo": 417,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Farmacie"
+    },
+    {
+     "cosa": "Parafarmacie_2024",
+     "misura": "righe",
+     "prima": 201,
+     "dopo": 201,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Parafarmacie_2024"
+    },
+    {
+     "cosa": "Punti_WiFi",
+     "misura": "righe",
+     "prima": 749,
+     "dopo": 749,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Punti_WiFi"
+    },
+    {
+     "cosa": "Partecipate_2024",
+     "misura": "righe",
+     "prima": 40,
+     "dopo": 40,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Partecipate_2024"
+    },
+    {
+     "cosa": "Turismo_comunale",
+     "misura": "righe",
+     "prima": 41664,
+     "dopo": 41664,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Turismo_comunale"
+    },
+    {
+     "cosa": "Operatori_biologici_2020",
+     "misura": "righe",
+     "prima": 1016,
+     "dopo": 1016,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Operatori_biologici_2020"
+    },
+    {
+     "cosa": "Commercio_Gemonese_2025",
+     "misura": "righe",
+     "prima": 602,
+     "dopo": 602,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "cosa": "Commercio_Canal_Ferro",
+     "misura": "righe",
+     "prima": 2406,
+     "dopo": 2406,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "cosa": "Commercio_ambulante_2025",
+     "misura": "righe",
+     "prima": 20,
+     "dopo": 20,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_ambulante_2025"
+    },
+    {
+     "cosa": "Radon_scuole_ARPA",
+     "misura": "righe",
+     "prima": 1394,
+     "dopo": 1394,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Radon_scuole_ARPA"
+    },
+    {
+     "cosa": "Rifiuti_comunali",
+     "misura": "righe",
+     "prima": 73462,
+     "dopo": 73462,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Rifiuti_comunali"
+    },
+    {
+     "cosa": "Indicatori_rifiuti",
+     "misura": "righe",
+     "prima": 53152,
+     "dopo": 53152,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Indicatori_rifiuti"
+    },
+    {
+     "cosa": "Impianti_rifiuti_2020",
+     "misura": "righe",
+     "prima": 389,
+     "dopo": 389,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Impianti_rifiuti_2020"
+    },
+    {
+     "cosa": "Sensori_meteo_2019",
+     "misura": "righe",
+     "prima": 223,
+     "dopo": 223,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Sensori_meteo_2019"
+    },
+    {
+     "cosa": "Ciclovie_2020",
+     "misura": "righe",
+     "prima": 1174,
+     "dopo": 1174,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Ciclovie_2020"
+    },
+    {
+     "cosa": "Rete_viaria",
+     "misura": "righe",
+     "prima": 76349,
+     "dopo": 76349,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Rete_viaria"
+    }
+   ],
+   "commit": "fa220d6dac"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Dati aperti regionali: valori grezzi da SODA2 e guardia sul formato dei numeri",
+   "descrizione": "L'esportazione SODA3 applica la formattazione della vista (numeri all'italiana): il\ngiro del 18/12 aveva trasformato 1517 in 1.517 e le coordinate in testo (ripristinato\ncon b190c0e9f). Ora i fogli si scaricano da /resource/{id}.csv (SODA2, valori grezzi,\na pagine da 50000 righe) e le intestazioni prendono i nomi delle colonne dai metadati\ndella vista. Un foglio non si aggiorna se una colonna numerica arriva come testo.",
+   "interessa": [],
+   "valori": [],
+   "commit": "647778f19e"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "dati",
+   "automatico": false,
+   "titolo": "Ripristina i dati prima del giro del 18/12/2026",
+   "descrizione": "L'esportazione SODA3 del portale regionale restituisce i numeri nel formato italiano\n(punto per le migliaia, virgola per i decimali): 1517 diventava 1.517 e le coordinate\ndiventavano testo. Si torna ai dati precedenti finché lo scaricamento non legge i valori\ngrezzi.",
+   "interessa": [
+    {
+     "nome": "Bed and Breakfast",
+     "collegamento": "../?pagina=archivio&foglio=Bed_and_Breakfast"
+    },
+    {
+     "nome": "Centri commerciali 2025",
+     "collegamento": "../?pagina=archivio&foglio=Centri_commerciali_2025"
+    },
+    {
+     "nome": "Ciclovie 2020",
+     "collegamento": "../?pagina=archivio&foglio=Ciclovie_2020"
+    },
+    {
+     "nome": "Commercio Azzano",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Azzano"
+    },
+    {
+     "nome": "Commercio Buja",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Buja"
+    },
+    {
+     "nome": "Commercio Canal Ferro",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "nome": "Commercio Chions",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Chions"
+    },
+    {
+     "nome": "Commercio Cordenons",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Cordenons"
+    },
+    {
+     "nome": "Commercio Gemonese 2025",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "nome": "Commercio Pravisdomini",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Pravisdomini"
+    },
+    {
+     "nome": "Commercio San Daniele",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_San_Daniele"
+    },
+    {
+     "nome": "Commercio Tavagnacco",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Tavagnacco"
+    }
+   ],
+   "valori": [],
+   "commit": "b190c0e9fc"
+  },
+  {
+   "data": "2026-12-18",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo tutti del 18/12/2026",
+   "descrizione": "Gruppo da aggiornare: tutti\nGruppi da aggiornare: 1, 2, 3, 4\nFogli aggiornati:\n  Farmacie: 417 righe (prima 417)\n  Guardie_mediche: 35 righe (prima 35)\n  Residenze_anziani: 169 righe (prima 169)\n  Elezioni_comunali_2026: 23 righe (prima 23)\n  Elezioni_comunali_2025: 11 righe (prima 11)\n  Turismo_comunale: 41664 righe (prima 41664)\n  Bed_and_Breakfast: 712 righe (prima 712)\n  Commercio_Udine: 17899 righe (prima 17899)\n  Commercio_Gemonese_2025: 602 righe (prima 602)\n  Commercio_Pravisdomini: 28 righe (prima 28)\n  Commercio_Chions: 96 righe (prima 96)\n  Commercio_Azzano: 246 righe (prima 246)\n  Commercio_Canal_Ferro: 2406 righe (prima 2406)\n  Commercio_Cordenons: 2358 righe (prima 2358)\n  Commercio_Tavagnacco: 3154 righe (prima 3154)\n  Commercio_Treppo_Grande: 64 righe (prima 64)\n  Commercio_Buja: 1000 righe (prima 1000)\n  Commercio_San_Daniele: 1521 righe (prima 1521)\n  Centri_commerciali_2025: 25 righe (prima 25)\n  Redditi_IRPEF_2018: 215 righe (prima 215)\n  Occupati_2007_2018: 15 righe (prima 15)\n  Disoccupati_2007_2018: 15 righe (prima 15)\n  Export_2014_2018: 15 righe (prima 15)\n  Import_2014_2018: 15 righe (prima 15)\n  Veicoli_2017: 221 righe (prima 221)\n  Parchi_e_giardini: 226 righe (prima 226)\n  Rifiuti_comunali: 73462 righe (prima 73462)\n  Indicatori_rifiuti: 53152 righe (prima 53152)\n  Impianti_rifiuti_2020: 389 righe (prima 389)\n  Stazioni_idrometeo_2019: 304 righe (prima 304)\n  Sensori_meteo_2019: 223 righe (prima 223)\n  Ciclovie_2020: 1174 righe (prima 1174)\n  Piste_ciclabili: 486 righe (prima 486)\n  Rete_viaria: 76349 righe (prima 76349)\nUguali alla fonte: 24 fogli.\nATTENZIONE Anagrafe degli amministratori: scaricamento non riuscito (<urlopen error [Errno 110] Connection timed out>)\nAutobus: nessuna novità (versione 20261123-0103+busone-provisional-20261218).\nOrari: versione 20261123-0103+busone-provisional-20261218, validi dal 20261124 al 20270228, 647 linee e 34257 corse; 0 file di linea riscritti, 0 tolti, indice aggiornato.\nOpere pubbliche: dati non aggiornati (Remote end closed connection without response). Resta la versione precedente.\nFonti da aggiornare a mano controllate: 40.\n\nFonti con una versione nuova (i fogli indicati vanno aggiornati a mano):\n- Sport_CONI_2026: https://www.coni.it/it/registro-societa-sportive/home/registro-2-0/registro.html (prima {\"Last-Modified\": \"Thu, 17 Dec 2026 15:27:39 GMT\"}, ora {\"Last-Modified\": \"Fri, 18 Dec 2026 11:47:02 GMT\"})\n\nFonti che non hanno risposto:\n- MEDICI_SERVIZI, AMBULATORI: https://asfo.sanita.fvg.it/it/medici/ (risposta <urlopen error timed out>)\n- AGCOM_PROVINCE, AGCOM_DEFINIZIONI: https://geo.agcom.it/reportistica/desi/Survey_Italy_IT_DESI_2026_Data_2025_v2_pub.xlsx (risposta <urlopen error timed out>)\n- ENERGIA_AUE, ENERGIA_COMUNI, ENERGIA_VERTICI: https://serviziogc.regione.fvg.it/geoserver/RIS_ENERG/wfs?version=1.0.0&service=wfs&request=GetFeature&typeName=RIS_ENERG:imp_ftv_agriftv&outputFormat=application/json&srsName=EPSG:4326 (risposta <urlopen error timed out>)\n- Scuole_2026_27: https://usrfvg.regione.fvg.it/export/sites/default/it/home/menu/uffici/Direzione/allegati-direzione/allegati-direzione-2026/ELENCO-scuole-2026-2027.xlsx (risposta <urlopen error timed out>)\n- DRENCHIA25_PAGINE, DRENCHIA25_TABELLE, DRENCHIA25_ENTRATE, DRENCHIA25_SPESE: https://www.comune.drenchia.ud.it/media/files/030034/attachment/ALLEGATI_DELIBERA_CC_06.2026_APPROVAZIONE_CONSUNTIVO_2025.zip (risposta <urlopen error timed out>)\n- Consiglio_regionale: https://www.consiglio.regione.fvg.it/pagineinterne/Portale/HomeConsiglieri.aspx (risposta <urlopen error timed out>)\n- PC_ASSOCIAZIONI: https://www.protezionecivile.fvg.it/en/associazioni (risposta <urlopen error timed out>)\n- NIDI_STRUTTURE, NIDI_COMUNI: https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/FOGLIA27/allegati/20261008_Strutture_per_registro_Regionale_Ottobre_26.xlsx (risposta <urlopen error timed out>)\n- Traffico_autostradale, C26_01_territorio, C26_02_ambiente, C26_03_trasporti, C26_04_operepubbliche, C26_05_energia, C26_06_agricoltura, C26_07_impreseeinnovazione, C26_08_credito, C26_09_commerciointerno, C26_10_commercioestero, C26_11_lavoro, C26_12_turismo, C26_13_contabilitaeconomic, C26_14_elezioni, C26_15_giustizia, C26_16_saluteprotezionesoc, C26_17_istruzione, C26_18_cultura, C26_19_popolazione, C26_20_comportamentifamigl, C26_21_comunitalinguistich, C26_22_confrontiinternazio, Catalogo_tavole_2026: https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/GEN/statistica/FOGLIA125/allegati/Tavole_e_grafici_2026.zip (risposta <urlopen error timed out>)\n\nFonti che non dichiarano data o versione (non verificabili in automatico):\n- MOP_PROGETTI, MOP_PAGAMENTI, MOP_COSTI, MOP_LOCALIZZAZIONI: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_mop_prg_mon_reg06_01_9999\n- SIOPE_ENTRATE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2024\n- SIOPE_ENTRATE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2025\n- SIOPE_ENTRATE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_ent_sio_reg06_01_2026\n- SIOPE_SPESE_2024: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2024\n- SIOPE_SPESE_2025: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2025\n- SIOPE_SPESE_2026: https://bdap-opendata.rgs.mef.gov.it/opendata/spd_rnd_spe_sio_reg06_01_2026\n- APP_ENTI, APP_PROCEDURE, APP_LOTTI, APP_AGGIUDICAZIONI, APP_FORNITORI, APP_CONTRATTI, APP_TAPPE, APP_ESTRAZIONE: https://data.open-contracting.org/en/publication/117\n- INFANZIA_DATI, INFANZIA_0_2: https://demo.istat.it/app/?i=POS\n- ETA_2019: https://demo.istat.it/app/?i=POS&a=2019\n- ETA_2020: https://demo.istat.it/app/?i=POS&a=2020\n- ETA_2021: https://demo.istat.it/app/?i=POS&a=2021\n- ETA_2022: https://demo.istat.it/app/?i=POS&a=2022\n- ETA_2023: https://demo.istat.it/app/?i=POS&a=2023\n- ETA_2024: https://demo.istat.it/app/?i=POS&a=2024\n- ETA_2025: https://demo.istat.it/app/?i=POS&a=2025\n- ETA_2026: https://demo.istat.it/app/?i=POS&a=2026\n- BD18_S01, BD18_S02, BD18_S03, BD18_S04, BD18_S05, BD18_S06, BD18_S07, BD18_S09, BD18_S10, BD18_S11, BD18_S12, BD18_S13, BD18_S14, BD18_S15, BD18_S16, BD18_S17, BD18_S18, BD18_S19, BD18_S20, BD18_S22, BD18_S23, BD18_S24, BD18_S25, BD18_S26, BD18_S27, BD18_S28, BD18_S29, BD18_S31, BD18_S32, BD18_S33, BD18_S34, BD18_S35, BD18_S36, BD18_S37, BD18_S38, BD18_S39, BD18_S40, BD18_S41, BD18_S42, BD18_S43, BD19_S01, BD19_S03, BD19_S04, BD19_S05, BD19_S06, BD19_S07, BD19_S08, BD19_S09, BD19_S10, BD19_S11, BD19_S12, BD19_S14, BD19_S15, BD19_S16, BD19_S17, BD19_S18, BD19_S19, BD19_S20, BD19_S21, BD19_S22, BD19_S23, BD19_S24, BD19_S25, BD19_S27, BD19_S28, BD19_S29, BD19_S30, BD19_S31, BD19_S32, BD19_S33, BD19_S34, BD19_S36, BD19_S37, BD19_S38, BD19_S39, BD19_S40, BD19_S41, BD19_S42, BD19_S43, BD19_S44, BD19_S45, BD19_S46, BD19_S47, BD19_S48, BD19_S49, BD20_S01, BD20_S03, BD20_S04, BD20_S05, BD20_S06, BD20_S07, BD20_S08, BD20_S09, BD20_S10, BD20_S11, BD20_S12, BD20_S14, BD20_S15, BD20_S16, BD20_S17, BD20_S18, BD20_S19, BD20_S20, BD20_S21, BD20_S22, BD20_S23, BD20_S24, BD20_S25, BD20_S27, BD20_S28, BD20_S29, BD20_S30, BD20_S31, BD20_S32, BD20_S33, BD20_S34, BD20_S36, BD20_S37, BD20_S38, BD20_S39, BD20_S40, BD20_S41, BD20_S42, BD20_S43, BD20_S44, BD20_S45, BD20_S46, BD20_S47, BD20_S48, BD20_S49, BD21_S01, BD21_S03, BD21_S04, BD21_S05, BD21_S06, BD21_S07, BD21_S08, BD21_S09, BD21_S10, BD21_S11, BD21_S12, BD21_S14, BD21_S15, BD21_S16, BD21_S17, BD21_S18, BD21_S19, BD21_S20, BD21_S21, BD21_S22, BD21_S23, BD21_S24, BD21_S25, BD21_S27, BD21_S28, BD21_S29, BD21_S30, BD21_S31, BD21_S32, BD21_S33, BD21_S34, BD21_S36, BD21_S37, BD21_S38, BD21_S39, BD21_S40, BD21_S41, BD21_S42, BD21_S43, BD21_S44, BD21_S45, BD21_S46, BD21_S47, BD21_S48, BD21_S49, BD22_S01, BD22_S03, BD22_S04, BD22_S05, BD22_S06, BD22_S07, BD22_S08, BD22_S09, BD22_S10, BD22_S11, BD22_S12, BD22_S14, BD22_S15, BD22_S16, BD22_S17, BD22_S18, BD22_S19, BD22_S20, BD22_S21, BD22_S22, BD22_S23, BD22_S24, BD22_S25, BD22_S27, BD22_S28, BD22_S29, BD22_S30, BD22_S31, BD22_S32, BD22_S33, BD22_S34, BD22_S36, BD22_S37, BD22_S38, BD22_S39, BD22_S40, BD22_S41, BD22_S42, BD22_S43, BD22_S44, BD22_S45, BD22_S46, BD22_S47, BD22_S48, BD22_S49, BD23_S01, BD23_S03, BD23_S04, BD23_S05, BD23_S06, BD23_S07, BD23_S08, BD23_S09, BD23_S10, BD23_S11, BD23_S12, BD23_S14, BD23_S15, BD23_S16, BD23_S17, BD23_S18, BD23_S19, BD23_S20, BD23_S21, BD23_S22, BD23_S23, BD23_S24, BD23_S25, BD23_S27, BD23_S28, BD23_S29, BD23_S30, BD23_S31, BD23_S32, BD23_S33, BD23_S34, BD23_S36, BD23_S37, BD23_S38, BD23_S39, BD23_S40, BD23_S41, BD23_S42, BD23_S43, BD23_S44, BD23_S45, BD23_S46, BD23_S47, BD23_S48, BD23_S49, BD24_S01, BD24_S03, BD24_S04, BD24_S05, BD24_S06, BD24_S07, BD24_S08, BD24_S09, BD24_S10, BD24_S11, BD24_S12, BD24_S14, BD24_S15, BD24_S16, BD24_S17, BD24_S18, BD24_S19, BD24_S20, BD24_S21, BD24_S22, BD24_S23, BD24_S24, BD24_S25, BD24_S27, BD24_S28, BD24_S29, BD24_S30, BD24_S31, BD24_S32, BD24_S33, BD24_S34, BD24_S36, BD24_S37, BD24_S38, BD24_S39, BD24_S40, BD24_S41, BD24_S42, BD24_S43, BD24_S44, BD24_S45, BD24_S46, BD24_S47, BD24_S48, BD24_S49, BD24_I01, BD24_I03, BD24_I04, BD24_I07, BD25_S01, BD25_S03, BD25_S04, BD25_S05, BD25_S06, BD25_S07, BD25_S08, BD25_S09, BD25_S10, BD25_S11, BD25_S12, BD25_S14, BD25_S15, BD25_S16, BD25_S17, BD25_S18, BD25_S19, BD25_S20, BD25_S21, BD25_S22, BD25_S23, BD25_S24, BD25_S25, BD25_S27, BD25_S28, BD25_S29, BD25_S30, BD25_S31, BD25_S32, BD25_S33, BD25_S34, BD25_S36, BD25_S37, BD25_S38, BD25_S39, BD25_S40, BD25_S41, BD25_S42, BD25_S43, BD25_S44, BD25_S45, BD25_S46, BD25_S47, BD25_S48, BD25_S49, BD25_I01, BD25_I03, BD25_I04, BD25_I07: https://openbdap.rgs.mef.gov.it/it/FET/analizza\n- RUNTS_FVG: https://servizi.lavoro.gov.it/runts/it-it/Lista-enti\n- RUNTS_dettagli_set_2026: https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti\n- Sport_FIDAL: https://www.fidal.it/mappa.php?regione=FVG\n- OMI_COMUNI_FONTE, OMI_ZONE, OMI_QUOTAZIONI, OMI_CONTROLLI: https://www1.agenziaentrate.gov.it/servizi/Consultazione/ricerca.htm\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Bed and Breakfast",
+     "collegamento": "../?pagina=archivio&foglio=Bed_and_Breakfast"
+    },
+    {
+     "nome": "Centri commerciali 2025",
+     "collegamento": "../?pagina=archivio&foglio=Centri_commerciali_2025"
+    },
+    {
+     "nome": "Ciclovie 2020",
+     "collegamento": "../?pagina=archivio&foglio=Ciclovie_2020"
+    },
+    {
+     "nome": "Commercio Azzano",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Azzano"
+    },
+    {
+     "nome": "Commercio Buja",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Buja"
+    },
+    {
+     "nome": "Commercio Canal Ferro",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "nome": "Commercio Chions",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Chions"
+    },
+    {
+     "nome": "Commercio Cordenons",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Cordenons"
+    },
+    {
+     "nome": "Commercio Gemonese 2025",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "nome": "Commercio Pravisdomini",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Pravisdomini"
+    },
+    {
+     "nome": "Commercio San Daniele",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_San_Daniele"
+    },
+    {
+     "nome": "Commercio Tavagnacco",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Tavagnacco"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Farmacie",
+     "misura": "righe",
+     "prima": 417,
+     "dopo": 417,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Farmacie"
+    },
+    {
+     "cosa": "Guardie_mediche",
+     "misura": "righe",
+     "prima": 35,
+     "dopo": 35,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Guardie_mediche"
+    },
+    {
+     "cosa": "Residenze_anziani",
+     "misura": "righe",
+     "prima": 169,
+     "dopo": 169,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Residenze_anziani"
+    },
+    {
+     "cosa": "Elezioni_comunali_2026",
+     "misura": "righe",
+     "prima": 23,
+     "dopo": 23,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Elezioni_comunali_2026"
+    },
+    {
+     "cosa": "Elezioni_comunali_2025",
+     "misura": "righe",
+     "prima": 11,
+     "dopo": 11,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Elezioni_comunali_2025"
+    },
+    {
+     "cosa": "Turismo_comunale",
+     "misura": "righe",
+     "prima": 41664,
+     "dopo": 41664,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Turismo_comunale"
+    },
+    {
+     "cosa": "Bed_and_Breakfast",
+     "misura": "righe",
+     "prima": 712,
+     "dopo": 712,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Bed_and_Breakfast"
+    },
+    {
+     "cosa": "Commercio_Udine",
+     "misura": "righe",
+     "prima": 17899,
+     "dopo": 17899,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Udine"
+    },
+    {
+     "cosa": "Commercio_Gemonese_2025",
+     "misura": "righe",
+     "prima": 602,
+     "dopo": 602,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "cosa": "Commercio_Pravisdomini",
+     "misura": "righe",
+     "prima": 28,
+     "dopo": 28,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Pravisdomini"
+    },
+    {
+     "cosa": "Commercio_Chions",
+     "misura": "righe",
+     "prima": 96,
+     "dopo": 96,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Chions"
+    },
+    {
+     "cosa": "Commercio_Azzano",
+     "misura": "righe",
+     "prima": 246,
+     "dopo": 246,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Azzano"
+    },
+    {
+     "cosa": "Commercio_Canal_Ferro",
+     "misura": "righe",
+     "prima": 2406,
+     "dopo": 2406,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "cosa": "Commercio_Cordenons",
+     "misura": "righe",
+     "prima": 2358,
+     "dopo": 2358,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Cordenons"
+    },
+    {
+     "cosa": "Commercio_Tavagnacco",
+     "misura": "righe",
+     "prima": 3154,
+     "dopo": 3154,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Tavagnacco"
+    },
+    {
+     "cosa": "Commercio_Treppo_Grande",
+     "misura": "righe",
+     "prima": 64,
+     "dopo": 64,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Treppo_Grande"
+    },
+    {
+     "cosa": "Commercio_Buja",
+     "misura": "righe",
+     "prima": 1000,
+     "dopo": 1000,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Buja"
+    },
+    {
+     "cosa": "Commercio_San_Daniele",
+     "misura": "righe",
+     "prima": 1521,
+     "dopo": 1521,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_San_Daniele"
+    },
+    {
+     "cosa": "Centri_commerciali_2025",
+     "misura": "righe",
+     "prima": 25,
+     "dopo": 25,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Centri_commerciali_2025"
+    },
+    {
+     "cosa": "Redditi_IRPEF_2018",
+     "misura": "righe",
+     "prima": 215,
+     "dopo": 215,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Redditi_IRPEF_2018"
+    },
+    {
+     "cosa": "Occupati_2007_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Occupati_2007_2018"
+    },
+    {
+     "cosa": "Disoccupati_2007_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Disoccupati_2007_2018"
+    },
+    {
+     "cosa": "Export_2014_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Export_2014_2018"
+    },
+    {
+     "cosa": "Import_2014_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Import_2014_2018"
+    },
+    {
+     "cosa": "Veicoli_2017",
+     "misura": "righe",
+     "prima": 221,
+     "dopo": 221,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Veicoli_2017"
+    },
+    {
+     "cosa": "Parchi_e_giardini",
+     "misura": "righe",
+     "prima": 226,
+     "dopo": 226,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Parchi_e_giardini"
+    },
+    {
+     "cosa": "Rifiuti_comunali",
+     "misura": "righe",
+     "prima": 73462,
+     "dopo": 73462,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Rifiuti_comunali"
+    },
+    {
+     "cosa": "Indicatori_rifiuti",
+     "misura": "righe",
+     "prima": 53152,
+     "dopo": 53152,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Indicatori_rifiuti"
+    },
+    {
+     "cosa": "Impianti_rifiuti_2020",
+     "misura": "righe",
+     "prima": 389,
+     "dopo": 389,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Impianti_rifiuti_2020"
+    },
+    {
+     "cosa": "Stazioni_idrometeo_2019",
+     "misura": "righe",
+     "prima": 304,
+     "dopo": 304,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Stazioni_idrometeo_2019"
+    },
+    {
+     "cosa": "Sensori_meteo_2019",
+     "misura": "righe",
+     "prima": 223,
+     "dopo": 223,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Sensori_meteo_2019"
+    },
+    {
+     "cosa": "Ciclovie_2020",
+     "misura": "righe",
+     "prima": 1174,
+     "dopo": 1174,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Ciclovie_2020"
+    },
+    {
+     "cosa": "Piste_ciclabili",
+     "misura": "righe",
+     "prima": 486,
+     "dopo": 486,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Piste_ciclabili"
+    },
+    {
+     "cosa": "Rete_viaria",
+     "misura": "righe",
+     "prima": 76349,
+     "dopo": 76349,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Rete_viaria"
+    }
+   ],
+   "commit": "a0fadc2345"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Dati aperti regionali: scaricamento dall'esportazione SODA3 del portale",
+   "descrizione": "Il portale dati.friuliveneziagiulia.it ha tolto il 16/12/2026 l'indirizzo SODA1\n/api/views/{id}/rows.csv, che ora risponde 410: il giro del 17/12 non ha potuto\nscaricare 58 fogli. Lo scaricamento usa ora /api/v3/views/{id}/export.csv, che per i\ndati pubblici non chiede autenticazione.",
+   "interessa": [],
+   "valori": [],
+   "commit": "707171c009"
+  },
+  {
+   "data": "2026-12-17",
+   "tipo": "funzione",
+   "automatico": false,
+   "titolo": "Notizie: si possono scegliere più testate insieme",
+   "descrizione": "Un tocco aggiunge o toglie la testata, «Tutte» azzera la scelta; la scelta resta\nnel collegamento (fonte=messaggero,pordenonetoday).",
+   "interessa": [],
+   "valori": [],
+   "commit": "b4b45c8b6c"
+  },
   {
    "data": "2026-12-17",
    "tipo": "dati",
@@ -25,7 +634,7 @@
      "collegamento": "../?pagina=archivio&foglio=Opere_pubbliche_OpenCUP"
     }
    ],
-   "commit": "3d2438718d"
+   "commit": "47fc82424e"
   },
   {
    "data": "2026-12-17",
@@ -3274,7 +3883,7 @@
    "nome": "Partecipate 2024",
    "ambito": "Governo e settore pubblico",
    "righe": 40,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2024-12-03",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/beh8-i3jj/rows.csv?accessType=DOWNLOAD"
   },
@@ -3292,7 +3901,7 @@
    "nome": "Turismo comunale",
    "ambito": "Istruzione, cultura e sport",
    "righe": 41664,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2026-07-31",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/7eps-cpgr/rows.csv?accessType=DOWNLOAD"
   },
@@ -3301,7 +3910,7 @@
    "nome": "Commercio Gemonese 2025",
    "ambito": "Economia e Finanze",
    "righe": 602,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/gpw2-v5zm/rows.csv?accessType=DOWNLOAD"
   },
@@ -3346,7 +3955,7 @@
    "nome": "Commercio Canal Ferro",
    "ambito": "Economia e Finanze",
    "righe": 2406,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/jc9t-nxmk/rows.csv?accessType=DOWNLOAD"
   },
@@ -3418,7 +4027,7 @@
    "nome": "Commercio ambulante 2025",
    "ambito": "Economia e Finanze",
    "righe": 20,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/gejj-7nht/rows.csv?accessType=DOWNLOAD"
   },
@@ -3436,7 +4045,7 @@
    "nome": "Operatori biologici 2020",
    "ambito": "Agricoltura, pesca, silvicoltura e prodotti alimentari",
    "righe": 1016,
-   "consultazione": "2026-10-06",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2020-06-11",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/8fxx-smd5/rows.csv?accessType=DOWNLOAD"
   },
@@ -3526,7 +4135,7 @@
    "nome": "Farmacie",
    "ambito": "Salute",
    "righe": 417,
-   "consultazione": "2026-12-07",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2026-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/jbxd-m6xe/rows.csv?accessType=DOWNLOAD"
   },
@@ -3535,7 +4144,7 @@
    "nome": "Parafarmacie 2024",
    "ambito": "Salute",
    "righe": 201,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2024-12-03",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/b3xh-hm8p/rows.csv?accessType=DOWNLOAD"
   },
@@ -3571,7 +4180,7 @@
    "nome": "Impianti rifiuti 2020",
    "ambito": "Ambiente",
    "righe": 389,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2020-01-07",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/q58c-v69s/rows.csv?accessType=DOWNLOAD"
   },
@@ -3580,7 +4189,7 @@
    "nome": "Indicatori rifiuti",
    "ambito": "Ambiente",
    "righe": 53152,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2018-12-20",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/j5hn-9qge/rows.csv?accessType=DOWNLOAD"
   },
@@ -3589,7 +4198,7 @@
    "nome": "Rifiuti comunali",
    "ambito": "Ambiente",
    "righe": 73462,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2020-01-09",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/xh58-mpaz/rows.csv?accessType=DOWNLOAD"
   },
@@ -3607,7 +4216,7 @@
    "nome": "Sensori meteo 2019",
    "ambito": "Ambiente",
    "righe": 223,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2019-04-03",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/498i-2j88/rows.csv?accessType=DOWNLOAD"
   },
@@ -3616,7 +4225,7 @@
    "nome": "Punti WiFi",
    "ambito": "Governo e settore pubblico",
    "righe": 749,
-   "consultazione": "2026-10-12",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2026-10-05",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/53ur-f9mj/rows.csv?accessType=DOWNLOAD"
   },
@@ -3625,7 +4234,7 @@
    "nome": "Ciclovie 2020",
    "ambito": "Trasporti",
    "righe": 1174,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2020-01-22",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/38yx-qk7a/rows.csv?accessType=DOWNLOAD"
   },
@@ -3643,7 +4252,7 @@
    "nome": "Rete viaria",
    "ambito": "Trasporti",
    "righe": 76349,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-18",
    "periodo": "dati aggiornati dalla fonte al 2026-10-01",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/4tby-g59n/rows.csv?accessType=DOWNLOAD"
   },
@@ -4363,7 +4972,7 @@
    "nome": "Radon scuole ARPA",
    "ambito": "Ambiente",
    "righe": 1394,
-   "consultazione": "2026-10-07",
+   "consultazione": "2026-12-18",
    "periodo": null,
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/k8yw-gcpj/rows.csv?accessType=DOWNLOAD"
   },
