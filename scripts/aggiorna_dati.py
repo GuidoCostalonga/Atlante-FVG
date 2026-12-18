@@ -31,9 +31,12 @@ from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
 PAGINA = RADICE / 'index.html'
-# Esportazione completa SODA3: il vecchio indirizzo /api/views/{id}/rows.csv (SODA1) è stato tolto dal portale
-# il 16/12/2026 e risponde 410; per i dati pubblici l'esportazione completa non chiede autenticazione.
-PORTALE = 'https://www.dati.friuliveneziagiulia.it/api/v3/views/{}/export.csv'
+# Il vecchio indirizzo /api/views/{id}/rows.csv (SODA1) è stato tolto dal portale il 16/12/2026 e risponde 410.
+# L'esportazione SODA3 /api/v3/views/{id}/export.csv non va bene: applica la formattazione della vista (1517 diventa
+# «1.517», le coordinate «45,68»). Si usa SODA2 /resource/{id}.csv, che dà i valori grezzi con i nomi dei campi
+# nell'intestazione; i nomi delle colonne mostrati (quelli dell'archivio) vengono dai metadati della vista.
+SITO_PORTALE = 'https://www.dati.friuliveneziagiulia.it'
+PAGINA_PORTALE = 50000
 ANAGRAFE = 'https://elezioniamministratori.regione.fvg.it/distribuzione/json/'
 
 # foglio: (collegamento ai comuni, gruppo); l'indirizzo sul portale è quello indicato come fonte nell'indice dei fogli
@@ -200,6 +203,41 @@ def scarica(url):
     raise errore
 
 
+def scarica_portale(ident):
+    """CSV di un foglio del portale con i valori grezzi e i nomi delle colonne come nella vista."""
+    meta = None
+    for via in ('/api/views/{}.json', '/api/v3/views/{}.json'):
+        try:
+            meta = json.loads(scarica(SITO_PORTALE + via.format(ident)))
+            break
+        except Exception as e:  # si prova l'altro indirizzo dei metadati
+            errore = e
+    if meta is None:
+        raise RuntimeError(f'metadati non letti ({errore})')
+    nomi = {c['fieldName']: c['name'] for c in meta.get('columns', []) if c.get('fieldName') and c.get('name')}
+    intest, righe, offset = None, [], 0
+    while True:
+        url = f'{SITO_PORTALE}/resource/{ident}.csv?$limit={PAGINA_PORTALE}&$offset={offset}&$order=:id'
+        parte = list(csv.reader(io.StringIO(scarica(url))))
+        if not parte:
+            break
+        if intest is None:
+            intest = parte[0]
+        elif parte[0] != intest:
+            raise RuntimeError('le pagine del portale hanno intestazioni diverse')
+        righe += parte[1:]
+        if len(parte) - 1 < PAGINA_PORTALE:
+            break
+        offset += PAGINA_PORTALE
+    if intest is None:
+        return ''
+    uscita = io.StringIO()
+    w = csv.writer(uscita)
+    w.writerow([nomi.get(h, h) for h in intest])
+    w.writerows(righe)
+    return uscita.getvalue()
+
+
 def spazi(c):
     """Nome di colonna confrontabile: la fonte a volte aggiunge o toglie spazi."""
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', c)).strip()
@@ -358,7 +396,7 @@ def main():
             problemi.append(f'{foglio}: non è nell\'indice della pagina o non ha l\'indirizzo del portale')
             continue
         try:
-            testo = scarica(PORTALE.format(ident.group(1)))
+            testo = scarica_portale(ident.group(1))
         except Exception as e:
             problemi.append(f'{foglio}: scaricamento non riuscito ({e})')
             continue
@@ -421,6 +459,23 @@ def main():
             chiavi = None
         if len(nuove) < 0.5 * f['righe']:
             problemi.append(f'{foglio}: {len(nuove)} righe contro {f["righe"]} attese, foglio lasciato com\'è')
+            continue
+        # guardia sul formato: una colonna che nell'archivio è numerica non deve diventare testo
+        # (per esempio «1.517» o «45,68» quando la fonte formatta i numeri all'italiana)
+        diventate_testo = []
+        for n, c in enumerate(f['cols']):
+            if testo_col[n]:
+                continue
+            v_old = [r[n] for r in vecchie if n < len(r) and r[n] is not None]
+            v_new = [r[n] for r in nuove if r[n] is not None]
+            if not v_old or not v_new:
+                continue
+            q_old = sum(isinstance(v, str) for v in v_old) / len(v_old)
+            q_new = sum(isinstance(v, str) for v in v_new) / len(v_new)
+            if q_new > q_old + 0.2:
+                diventate_testo.append(c)
+        if diventate_testo:
+            problemi.append(f'{foglio}: le colonne numeriche {", ".join(diventate_testo)} arrivano come testo, foglio lasciato com\'è')
             continue
         scrivi_foglio(foglio, f, nuove, chiavi, vecchie, vecchie_k)
 
