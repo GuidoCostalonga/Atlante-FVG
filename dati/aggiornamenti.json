@@ -1,8 +1,228 @@
 {
- "generato": "2026-12-18",
+ "generato": "2026-12-21",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-21",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i dati del gruppo 3 del 21/12/2026",
+   "descrizione": "Gruppo da aggiornare: 3\nGruppo da aggiornare: 3\nFogli aggiornati:\n  Commercio_Udine: 17899 righe (prima 17899)\n  Commercio_Gemonese_2025: 602 righe (prima 602)\n  Commercio_Pravisdomini: 28 righe (prima 28)\n  Commercio_Chions: 96 righe (prima 96)\n  Commercio_Azzano: 246 righe (prima 246)\n  Commercio_Canal_Ferro: 2406 righe (prima 2406)\n  Commercio_Cordenons: 2358 righe (prima 2358)\n  Commercio_Tavagnacco: 3154 righe (prima 3154)\n  Commercio_Treppo_Grande: 64 righe (prima 64)\n  Commercio_Buja: 1000 righe (prima 1000)\n  Commercio_San_Daniele: 1521 righe (prima 1521)\n  Centri_commerciali_2025: 25 righe (prima 25)\n  Redditi_IRPEF_2018: 215 righe (prima 215)\n  Occupati_2007_2018: 15 righe (prima 15)\n  Disoccupati_2007_2018: 15 righe (prima 15)\n  Export_2014_2018: 15 righe (prima 15)\n  Import_2014_2018: 15 righe (prima 15)\n  Veicoli_2017: 221 righe (prima 221)\nUguali alla fonte: 3 fogli.\nAutobus: rete aggiornata alla versione 20261122-2230+busone-provisional-20261221: 7949 fermate e 647 percorsi (prima 7949 fermate e 647 percorsi).\nOrari: versione 20261122-2230+busone-provisional-20261221, validi dal 20261122 al 20270228, 647 linee e 37028 corse; 516 file di linea riscritti, 0 tolti, indice aggiornato.\nPagine: 215 comuni, 4 province, 7 argomenti; indice delle sitemap con 241 indirizzi in 3 file",
+   "interessa": [
+    {
+     "nome": "Centri commerciali 2025",
+     "collegamento": "../?pagina=archivio&foglio=Centri_commerciali_2025"
+    },
+    {
+     "nome": "Commercio Azzano",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Azzano"
+    },
+    {
+     "nome": "Commercio Buja",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Buja"
+    },
+    {
+     "nome": "Commercio Canal Ferro",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "nome": "Commercio Chions",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Chions"
+    },
+    {
+     "nome": "Commercio Cordenons",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Cordenons"
+    },
+    {
+     "nome": "Commercio Gemonese 2025",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "nome": "Commercio Pravisdomini",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Pravisdomini"
+    },
+    {
+     "nome": "Commercio San Daniele",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_San_Daniele"
+    },
+    {
+     "nome": "Commercio Tavagnacco",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Tavagnacco"
+    },
+    {
+     "nome": "Commercio Treppo Grande",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Treppo_Grande"
+    },
+    {
+     "nome": "Commercio Udine",
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Udine"
+    }
+   ],
+   "valori": [
+    {
+     "cosa": "Commercio_Udine",
+     "misura": "righe",
+     "prima": 17899,
+     "dopo": 17899,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Udine"
+    },
+    {
+     "cosa": "Commercio_Gemonese_2025",
+     "misura": "righe",
+     "prima": 602,
+     "dopo": 602,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Gemonese_2025"
+    },
+    {
+     "cosa": "Commercio_Pravisdomini",
+     "misura": "righe",
+     "prima": 28,
+     "dopo": 28,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Pravisdomini"
+    },
+    {
+     "cosa": "Commercio_Chions",
+     "misura": "righe",
+     "prima": 96,
+     "dopo": 96,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Chions"
+    },
+    {
+     "cosa": "Commercio_Azzano",
+     "misura": "righe",
+     "prima": 246,
+     "dopo": 246,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Azzano"
+    },
+    {
+     "cosa": "Commercio_Canal_Ferro",
+     "misura": "righe",
+     "prima": 2406,
+     "dopo": 2406,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Canal_Ferro"
+    },
+    {
+     "cosa": "Commercio_Cordenons",
+     "misura": "righe",
+     "prima": 2358,
+     "dopo": 2358,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Cordenons"
+    },
+    {
+     "cosa": "Commercio_Tavagnacco",
+     "misura": "righe",
+     "prima": 3154,
+     "dopo": 3154,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Tavagnacco"
+    },
+    {
+     "cosa": "Commercio_Treppo_Grande",
+     "misura": "righe",
+     "prima": 64,
+     "dopo": 64,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Treppo_Grande"
+    },
+    {
+     "cosa": "Commercio_Buja",
+     "misura": "righe",
+     "prima": 1000,
+     "dopo": 1000,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_Buja"
+    },
+    {
+     "cosa": "Commercio_San_Daniele",
+     "misura": "righe",
+     "prima": 1521,
+     "dopo": 1521,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Commercio_San_Daniele"
+    },
+    {
+     "cosa": "Centri_commerciali_2025",
+     "misura": "righe",
+     "prima": 25,
+     "dopo": 25,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Centri_commerciali_2025"
+    },
+    {
+     "cosa": "Redditi_IRPEF_2018",
+     "misura": "righe",
+     "prima": 215,
+     "dopo": 215,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Redditi_IRPEF_2018"
+    },
+    {
+     "cosa": "Occupati_2007_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Occupati_2007_2018"
+    },
+    {
+     "cosa": "Disoccupati_2007_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Disoccupati_2007_2018"
+    },
+    {
+     "cosa": "Export_2014_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Export_2014_2018"
+    },
+    {
+     "cosa": "Import_2014_2018",
+     "misura": "righe",
+     "prima": 15,
+     "dopo": 15,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Import_2014_2018"
+    },
+    {
+     "cosa": "Veicoli_2017",
+     "misura": "righe",
+     "prima": 221,
+     "dopo": 221,
+     "differenza": 0,
+     "collegamento": "../?pagina=archivio&foglio=Veicoli_2017"
+    },
+    {
+     "cosa": "Rete degli autobus (GTFS 20261122-2230+busone-provisional-20261221)",
+     "misura": "fermate",
+     "prima": 7949,
+     "dopo": 7949,
+     "differenza": 0,
+     "collegamento": "../?pagina=autobus"
+    },
+    {
+     "cosa": "Rete degli autobus (GTFS 20261122-2230+busone-provisional-20261221)",
+     "misura": "percorsi",
+     "prima": 647,
+     "dopo": 647,
+     "differenza": 0,
+     "collegamento": "../?pagina=autobus"
+    }
+   ],
+   "commit": "4f23e74c1c"
+  },
   {
    "data": "2026-12-18",
    "tipo": "dati",
@@ -16,7 +236,7 @@
     }
    ],
    "valori": [],
-   "commit": "2dd68dc4db"
+   "commit": "c1a5f022e6"
   },
   {
    "data": "2026-12-18",
@@ -3727,7 +3947,7 @@
    "nome": "Commercio Gemonese 2025",
    "ambito": "Economia e Finanze",
    "righe": 602,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/gpw2-v5zm/rows.csv?accessType=DOWNLOAD"
   },
@@ -3736,7 +3956,7 @@
    "nome": "Commercio Pravisdomini",
    "ambito": "Economia e Finanze",
    "righe": 28,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/8959-ynew/rows.csv?accessType=DOWNLOAD"
   },
@@ -3745,7 +3965,7 @@
    "nome": "Commercio Chions",
    "ambito": "Economia e Finanze",
    "righe": 96,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/7m8r-6s76/rows.csv?accessType=DOWNLOAD"
   },
@@ -3754,7 +3974,7 @@
    "nome": "Commercio Azzano",
    "ambito": "Economia e Finanze",
    "righe": 246,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/n5i6-ug28/rows.csv?accessType=DOWNLOAD"
   },
@@ -3763,7 +3983,7 @@
    "nome": "Commercio Udine",
    "ambito": "Economia e Finanze",
    "righe": 17899,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/nqb3-7fg7/rows.csv?accessType=DOWNLOAD"
   },
@@ -3772,7 +3992,7 @@
    "nome": "Commercio Canal Ferro",
    "ambito": "Economia e Finanze",
    "righe": 2406,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/jc9t-nxmk/rows.csv?accessType=DOWNLOAD"
   },
@@ -3781,7 +4001,7 @@
    "nome": "Commercio Cordenons",
    "ambito": "Economia e Finanze",
    "righe": 2358,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/7dv7-zhrr/rows.csv?accessType=DOWNLOAD"
   },
@@ -3790,7 +4010,7 @@
    "nome": "Commercio Tavagnacco",
    "ambito": "Economia e Finanze",
    "righe": 3154,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/2z68-t8q3/rows.csv?accessType=DOWNLOAD"
   },
@@ -3799,7 +4019,7 @@
    "nome": "Commercio Treppo Grande",
    "ambito": "Economia e Finanze",
    "righe": 64,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/tr9u-8znt/rows.csv?accessType=DOWNLOAD"
   },
@@ -3808,7 +4028,7 @@
    "nome": "Commercio Buja",
    "ambito": "Economia e Finanze",
    "righe": 1000,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/uc5t-fw39/rows.csv?accessType=DOWNLOAD"
   },
@@ -3826,7 +4046,7 @@
    "nome": "Commercio San Daniele",
    "ambito": "Economia e Finanze",
    "righe": 1521,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2024-10-04",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/pjhz-bz7c/rows.csv?accessType=DOWNLOAD"
   },
@@ -3835,7 +4055,7 @@
    "nome": "Centri commerciali 2025",
    "ambito": "Economia e Finanze",
    "righe": 25,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2025-07-25",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/5q55-6mjh/rows.csv?accessType=DOWNLOAD"
   },
@@ -4078,7 +4298,7 @@
    "nome": "Redditi IRPEF 2018",
    "ambito": "Economia e Finanze",
    "righe": 215,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2020-01-16",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/xtnj-8xsp/rows.csv?accessType=DOWNLOAD"
   },
@@ -4087,7 +4307,7 @@
    "nome": "Occupati 2007 2018",
    "ambito": "Economia e Finanze",
    "righe": 15,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2020-01-16",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/e7yi-2twc/rows.csv?accessType=DOWNLOAD"
   },
@@ -4096,7 +4316,7 @@
    "nome": "Disoccupati 2007 2018",
    "ambito": "Economia e Finanze",
    "righe": 15,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2020-01-16",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/h2sf-8xyr/rows.csv?accessType=DOWNLOAD"
   },
@@ -4105,7 +4325,7 @@
    "nome": "Export 2014 2018",
    "ambito": "Economia e Finanze",
    "righe": 15,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2020-01-17",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/5wd4-fgzs/rows.csv?accessType=DOWNLOAD"
   },
@@ -4114,7 +4334,7 @@
    "nome": "Import 2014 2018",
    "ambito": "Economia e Finanze",
    "righe": 15,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2020-01-17",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/vkye-mqht/rows.csv?accessType=DOWNLOAD"
   },
@@ -4132,7 +4352,7 @@
    "nome": "Veicoli 2017",
    "ambito": "Trasporti",
    "righe": 221,
-   "consultazione": "2026-10-05",
+   "consultazione": "2026-12-21",
    "periodo": "dati aggiornati dalla fonte al 2018-09-05",
    "fonte": "https://www.dati.friuliveneziagiulia.it/api/views/dhap-nnxn/rows.csv?accessType=DOWNLOAD"
   },
