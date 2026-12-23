@@ -234,10 +234,9 @@
  "fonte": "https://amministrazionetrasparente.regione.fvg.it/AmministrazioneTrasparente/ricerca.html",
  "generato": "2026-12-03",
  "ultimaLettura": {
-  "data": "2026-12-18",
+  "data": "2026-12-23",
   "esito": "fonte non raggiungibile: dati non aggiornati",
   "problemi": [
-   "esportazione non riuscita per 2026-11-08-2026-11-12",
    "esportazione non riuscita per 2026-11-13-2026-11-17",
    "esportazione non riuscita per 2026-11-18-2026-11-22",
    "esportazione non riuscita per 2026-11-23-2026-11-27",
@@ -245,7 +244,8 @@
    "esportazione non riuscita per 2026-12-03-2026-12-07",
    "esportazione non riuscita per 2026-12-08-2026-12-12",
    "esportazione non riuscita per 2026-12-13-2026-12-17",
-   "esportazione non riuscita per 2026-12-18-2026-12-18"
+   "esportazione non riuscita per 2026-12-18-2026-12-22",
+   "esportazione non riuscita per 2026-12-23-2026-12-23"
   ]
  },
  "enti": {

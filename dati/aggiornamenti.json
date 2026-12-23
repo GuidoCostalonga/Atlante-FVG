@@ -1,8 +1,23 @@
 {
- "generato": "2026-12-21",
+ "generato": "2026-12-23",
  "prima_versione": "2026-10-06",
  "nota": "Registro ricavato dalla storia del repository GuidoCostalonga/Atlante-FVG: ogni voce corrisponde a una modifica pubblicata e verificabile. Prima della prima versione non esiste cronologia.",
  "voci": [
+  {
+   "data": "2026-12-23",
+   "tipo": "dati",
+   "automatico": true,
+   "titolo": "Aggiorna i finanziamenti regionali del 23/12/2026",
+   "descrizione": "Finanziamenti: il portale non ha risposto, restano i dati di prima.",
+   "interessa": [
+    {
+     "nome": "Finanziamenti regionali",
+     "collegamento": "../finanziamenti/"
+    }
+   ],
+   "valori": [],
+   "commit": "50e4c74725"
+  },
   {
    "data": "2026-12-21",
    "tipo": "dati",
@@ -221,7 +236,7 @@
      "collegamento": "../?pagina=autobus"
     }
    ],
-   "commit": "4f23e74c1c"
+   "commit": "c29b907dfa"
   },
   {
    "data": "2026-12-18",
