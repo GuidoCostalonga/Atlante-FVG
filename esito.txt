@@ -1,0 +1,13 @@
+{
+ "id": "15eeddd76523714f",
+ "modalita": "incrementale",
+ "esito": "riuscita",
+ "durata": 62,
+ "totali": {
+  "rilevazioni": 14727,
+  "coda": 4173,
+  "istituti": 1483
+ },
+ "errori": [],
+ "storicoFinito": true
+}
