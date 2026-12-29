@@ -583,6 +583,24 @@ scelta nei filtri. Nella stessa revisione è stata corretta la regola di stile c
 e scarico della pagina, e corregge i riferimenti al documento. Limite: una parola d'ordine breve resiste poco a un attacco a forza
 bruta condotto fuori dal browser; la protezione serve a tenere la sezione fuori dalla consultazione pubblica, non a custodire segreti.
 
+## Sezione riservata «Legge di stabilità 2027 e Legge collegata» (29 dicembre 2026)
+
+La pagina `stabilita2027/` ospita il cruscotto delle leggi regionali 28 dicembre 2026, n. 15 (Legge collegata alla manovra di
+bilancio 2027-2029) e n. 16 (Legge di stabilità 2027), costruito sui testi dei supplementi ordinari n. 35 e n. 36 al Bollettino
+ufficiale della Regione (BUR) del 29 dicembre 2026: articolato completo, analisi di ogni comma, contributi e trasferimenti con importi
+e scadenze, tabelle N e O Comune per Comune. Come per `elezioni/`, il contenuto non sta in chiaro nel repository:
+`stabilita2027/contenuto.json` è il cruscotto compresso e cifrato con `scripts/cifra_pagina.js`. A differenza di `elezioni/`, il
+cruscotto è una pagina completa con un suo stile: dopo la decifratura viene mostrato in un riquadro isolato (`iframe` su indirizzo
+`blob:`), senza toccare lo stile dell'Atlante. La chiave resta in `sessionStorage` (`atlante-fvg:stabilita2027-chiave`) finché la
+scheda è aperta. La pagina è `noindex`, non è nella sitemap e non è collegata dai menu: si raggiunge solo dall'indirizzo.
+
+Come aggiornare il contenuto (il file sorgente in chiaro non va mai pubblicato):
+```
+PAROLA='…' node scripts/cifra_pagina.js <cruscotto.html> stabilita2027/contenuto.json
+```
+Vale lo stesso limite delle altre sezioni riservate: una parola d'ordine breve tiene la sezione fuori dalla consultazione pubblica,
+ma non resiste a un attacco a forza bruta condotto fuori dal browser.
+
 ## Sezione riservata «Monitor della percezione pubblica» (10 ottobre 2026)
 
 La pagina `monitor/` ospita il cruscotto che misura il tono di testate e social su politici, partiti e temi del Friuli Venezia
