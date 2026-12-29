@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Notizie · Atlante FVG</title>
-<meta name="description" content="Le notizie del Friuli Venezia Giulia, delle agenzie di stampa e delle istituzioni nazionali in un solo elenco, aggiornato ogni 15 minuti, con filtri per sezione, testata e argomento.">
+<meta name="description" content="Le notizie del Friuli Venezia Giulia, delle agenzie di stampa e delle istituzioni nazionali in un solo elenco, aggiornato ogni 15 minuti, con filtri per parola chiave, sezione, testata e argomento.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://atlantefvg.it/news/">
 <link rel="icon" href="../favicon.ico" sizes="any">
@@ -64,6 +64,7 @@
   .fonti .ko { color: var(--rosso); font-size: 13px; }
   .fonti .spenta { color: var(--testo-3); font-size: 13px; }
 .etichetta .suggerimento { font-weight: 400; }
+  #q { margin-top: 6px; max-width: 32rem; }
 </style>
 </head>
 <body>
@@ -83,6 +84,10 @@
 
   <section class="riquadro" aria-labelledby="titoloFiltri">
     <h2 id="titoloFiltri" class="sr-only">Filtri</h2>
+    <div class="gruppo">
+      <label class="etichetta" for="q">Parola chiave <span class="suggerimento">(nel titolo, nel testo e nel nome della testata)</span></label>
+      <input id="q" class="campo" type="search" autocomplete="off" enterkeyhint="search" placeholder="Per esempio: sanità, Pordenone, bilancio" aria-describedby="esito">
+    </div>
     <div class="gruppo">
       <span class="etichetta" id="etTipo">Tipo di fonte</span>
       <div class="chips" role="group" aria-labelledby="etTipo" id="tipi"></div>
@@ -169,13 +174,14 @@
   }
 
   let D = null, mostrate = PER_PAGINA;
-  const ST = { tipo: '', fonti: [], argomento: '', periodo: '2', soloNuove: false };
+  const ST = { q: '', tipo: '', fonti: [], argomento: '', periodo: '2', soloNuove: false };
   let GRUPPI = {};
   let ultimaVisita = 0;
   try { ultimaVisita = +localStorage.getItem(CHIAVE_VISITA) || 0; } catch (e) { /* memoria non disponibile */ }
 
   function leggiURL() {
     const p = new URLSearchParams(location.search);
+    ST.q = p.get('q') || '';
     ST.tipo = TIPI.some(t => t[0] === p.get('tipo')) ? p.get('tipo') : '';
     ST.fonti = (p.get('fonte') || '').split(',').filter(Boolean);
     ST.argomento = ARGOMENTI.includes(p.get('argomento')) ? p.get('argomento') : '';
@@ -184,7 +190,8 @@
   }
   function scriviURL() {
     const u = new URL(location.href), p = u.searchParams;
-    ['tipo', 'fonte', 'argomento', 'periodo', 'nuove'].forEach(k => p.delete(k));
+    ['q', 'tipo', 'fonte', 'argomento', 'periodo', 'nuove'].forEach(k => p.delete(k));
+    if (ST.q.trim()) p.set('q', ST.q.trim());
     if (ST.tipo) p.set('tipo', ST.tipo);
     if (ST.fonti.length) p.set('fonte', ST.fonti.join(','));
     if (ST.argomento) p.set('argomento', ST.argomento);
@@ -208,9 +215,17 @@
     if (ST.periodo === 'oggi') return giornoDi(n.data) === oggi();
     return giornoDi(n.data) >= giornoDi(Date.now() - (+ST.periodo - 1) * 864e5);
   }
+  // parola chiave: tutte le parole scritte devono comparire nel titolo, nel testo o nel nome della testata, senza badare ad accenti e maiuscole
+  const TESTI = new WeakMap();
+  function testoDi(n, f) {
+    if (!TESTI.has(n)) TESTI.set(n, semplice([n.titolo, n.testo, f.nome, f.sigla].join(' ')));
+    return TESTI.get(n);
+  }
   function filtrate(ignora) {
+    const parole = semplice(ST.q).split(' ').filter(Boolean);
     return D.notizie.filter(n => {
       const f = fonteById(n.fonte); if (!f) return false;
+      if (parole.length) { const t = testoDi(n, f); if (!parole.every(w => t.includes(w))) return false; }
       if (ignora !== 'tipo' && ST.tipo && f.categoria !== ST.tipo) return false;
       if (ignora !== 'fonte' && ST.fonti.length && !ST.fonti.includes(n.fonte)) return false;
       if (ignora !== 'argomento' && ST.argomento && !(n.argomenti || []).includes(ST.argomento)) return false;
@@ -263,7 +278,7 @@
     $('esito').textContent = elenco.length === 1 ? '1 notizia' : `${elenco.length.toLocaleString('it-IT')} notizie`;
     $('vuoto').hidden = elenco.length > 0;
     if (!elenco.length) {
-      $('vuotoTesto').textContent = ST.soloNuove ? 'Nessuna notizia nuova dopo la tua ultima visita con questi filtri.' : 'Nessuna notizia con questi filtri nel periodo scelto.';
+      $('vuotoTesto').textContent = ST.soloNuove ? 'Nessuna notizia nuova dopo la tua ultima visita con questi filtri.' : ST.q.trim() ? `Nessuna notizia con «${ST.q.trim()}» e questi filtri nel periodo scelto.` : 'Nessuna notizia con questi filtri nel periodo scelto.';
     }
     let html = '', giorno = null, aperta = false;
     elenco.slice(0, mostrate).forEach(n => {
@@ -353,6 +368,8 @@
     }
   }
 
+  $('q').addEventListener('input', e => { ST.q = e.target.value; mostrate = PER_PAGINA; disegna(); });
+  $('q').addEventListener('keydown', e => { if (e.key === 'Escape' && ST.q) { ST.q = ''; e.target.value = ''; mostrate = PER_PAGINA; disegna(); } });
   $('tipi').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; ST.tipo = b.dataset.tipo; mostrate = PER_PAGINA; disegna(); });
   // più testate insieme: un tocco aggiunge o toglie la testata, «Tutte» azzera la scelta
   $('fontiFiltro').addEventListener('click', e => {
@@ -365,7 +382,7 @@
   $('periodo').addEventListener('change', e => { ST.periodo = e.target.value; mostrate = PER_PAGINA; disegna(); });
   $('soloNuove').addEventListener('change', e => { ST.soloNuove = e.target.checked; mostrate = PER_PAGINA; disegna(); });
   $('altre').addEventListener('click', () => { mostrate += PER_PAGINA; disegna(); });
-  $('azzera').addEventListener('click', () => { Object.assign(ST, { tipo: '', fonti: [], argomento: '', periodo: '', soloNuove: false }); mostrate = PER_PAGINA; disegna(); });
+  $('azzera').addEventListener('click', () => { $('q').value = ''; Object.assign(ST, { q: '', tipo: '', fonti: [], argomento: '', periodo: '', soloNuove: false }); mostrate = PER_PAGINA; disegna(); });
   $('aggiorna').addEventListener('click', () => carica(true));
   $('copiaLink').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(location.href); $('copiaLink').textContent = 'Link copiato'; }
@@ -377,6 +394,7 @@
   setInterval(() => { if (document.visibilityState === 'visible') carica(false); }, 5 * 60 * 1000);
 
   leggiURL();
+  $('q').value = ST.q;
   carica(false);
 })();
 </script>
