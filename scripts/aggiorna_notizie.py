@@ -366,6 +366,21 @@ def main(precedente_file, nuovo_file):
         righe_esito.append(f"{f['sigla']} {f.get('argomento') or ''}: {len(notizie)} lette, {nuove} nuove")
 
     notizie = sorted((n for n in archivio.values() if n['data'] >= limite), key=lambda n: (-n['data'], -n['salvata']))
+    # pulizia dell'archivio: le regole «escludi» valgono anche per le notizie già salvate (Google News a volte propone
+    # documenti PDF e pagine di servizio del sito al posto dei comunicati) e, per le fonti lette tramite Google News,
+    # lo stesso titolo arrivato con due collegamenti diversi si tiene una volta sola, nella copia salvata per prima
+    escludi = {}
+    for f in fonti:
+        escludi.setdefault(f.get('gruppo') or f['id'], []).extend(f.get('escludi') or [])
+    da_google = {f.get('gruppo') or f['id'] for f in fonti if f.get('googleNews')}
+    notizie = [n for n in notizie if not any(re.search(r, n['titolo']) for r in escludi.get(n['fonte'], []))]
+    prime = {}
+    for n in notizie:
+        if n['fonte'] in da_google:
+            chiave = (n['fonte'], ' '.join(n['titolo'].lower().split()))
+            if chiave not in prime or n['salvata'] < prime[chiave]['salvata']:
+                prime[chiave] = n
+    notizie = [n for n in notizie if n['fonte'] not in da_google or prime[(n['fonte'], ' '.join(n['titolo'].lower().split()))] is n]
     risultato = {
         'aggiornato': ora,
         'fonti': [{k: f.get(k) for k in ('id', 'gruppo', 'nome', 'sigla', 'argomento', 'indirizzo', 'metodo', 'categoria', 'colore', 'attiva', 'nota', 'googleNews', 'server')} for f in fonti],
